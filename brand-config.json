@@ -1,0 +1,112 @@
+{
+  "name": "Make It Happen",
+  "taglines": {
+    "primary": "Redefine your limits.",
+    "secondary": "Make yourself proud.",
+    "short": "REDEFINE LIMITS"
+  },
+  "subBrands": {
+    "fitmen": {
+      "name": "FITMEN",
+      "tagline": "Redefine Limits",
+      "target": "men"
+    },
+    "businessBros": {
+      "name": "Business Bro's",
+      "tagline": "Win samen, groei samen",
+      "target": "men"
+    },
+    "gymBros": {
+      "name": "Gym Bro's",
+      "tagline": "Train harder, groei sterker",
+      "target": "men"
+    },
+    "buildingHer": {
+      "name": "BuildingHER",
+      "tagline": "Female Founded",
+      "target": "women"
+    },
+    "businessBesties": {
+      "name": "Business Besties",
+      "target": "women"
+    },
+    "gymBesties": {
+      "name": "Gym Besties",
+      "target": "women"
+    }
+  },
+  "colors": {
+    "primary": {
+      "romanceWhite": "#FEFEFE",
+      "platinum": "#E8E6E5",
+      "starDust": "#A1A09D",
+      "midnightBlack": "#000000"
+    },
+    "secondary": {
+      "burgundy": "#620E06"
+    },
+    "accent": {
+      "mineralGreen": "#425C59",
+      "softAmber": "#D5CBBA"
+    }
+  },
+  "colorUsage": {
+    "background": {
+      "dark": "#000000",
+      "light": "#FEFEFE",
+      "subtle": "#E8E6E5"
+    },
+    "text": {
+      "onDark": "#FEFEFE",
+      "onLight": "#000000",
+      "muted": "#A1A09D"
+    },
+    "accent": {
+      "primary": "#620E06",
+      "secondary": "#425C59",
+      "warm": "#D5CBBA"
+    },
+    "button": {
+      "primary": "#620E06",
+      "primaryText": "#FEFEFE",
+      "secondary": "#425C59",
+      "secondaryText": "#FEFEFE"
+    }
+  },
+  "typography": {
+    "headline": {
+      "family": "'Bebas Neue', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif",
+      "weight": "700",
+      "style": "uppercase"
+    },
+    "subtitle": {
+      "family": "'Playfair Display', 'IvyPresto Display', Georgia, serif",
+      "weight": "400",
+      "style": "normal"
+    },
+    "body": {
+      "family": "'Red Hat Display', 'Inter', -apple-system, sans-serif",
+      "weight": "400"
+    },
+    "accent": {
+      "family": "'Caveat', 'Holiday', cursive",
+      "weight": "400",
+      "note": "Avoid ALL CAPS with accent font"
+    }
+  },
+  "coreValues": [
+    "STRONG, SEXY, POWERFUL",
+    "OWN YOUR POWER",
+    "HIGH-VALUE ENERGY",
+    "ELITE MINDSET",
+    "CREATE, DON'T WAIT",
+    "COMMAND THE ROOM",
+    "NO PLAN B",
+    "MOVE WITH PURPOSE",
+    "UNAPOLOGETICALLY BOLD",
+    "MAGNETIC PRESENCE"
+  ],
+  "css": {
+    "variables": "--color-bg-dark: #000000; --color-bg-light: #FEFEFE; --color-bg-subtle: #E8E6E5; --color-text-light: #FEFEFE; --color-text-dark: #000000; --color-text-muted: #A1A09D; --color-burgundy: #620E06; --color-green: #425C59; --color-amber: #D5CBBA; --font-headline: 'Bebas Neue', sans-serif; --font-subtitle: 'Playfair Display', serif; --font-body: 'Red Hat Display', sans-serif;"
+  }
+}

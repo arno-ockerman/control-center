@@ -1,0 +1,1840 @@
+[2026-02-16 14:09:24] 🔍 Dashboard watchdog started
+[2026-02-16 14:09:24] ⚠️  Dashboard server is niet actief
+[2026-02-16 14:09:24] 🚀 Starting dashboard server...
+[2026-02-16 14:09:28] ✅ Dashboard server is ready (PID: 4896)
+[2026-02-16 14:09:28] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-16 14:09:28] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 14:09:28] ✅ Watchdog check compleet
+[2026-02-16 14:14:01] 🔍 Dashboard watchdog started
+[2026-02-16 14:14:01] ⚠️  PID file bestaat maar proces niet
+[2026-02-16 14:14:01] ⚠️  Dashboard server is niet actief
+[2026-02-16 14:14:01] 🚀 Starting dashboard server...
+[2026-02-16 14:14:05] ✅ Dashboard server is ready (PID: 5000)
+[2026-02-16 14:14:05] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-16 14:14:05] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 14:14:05] ✅ Watchdog check compleet
+[2026-02-16 14:14:44] 🔍 Dashboard watchdog started
+[2026-02-16 14:14:44] ✅ Dashboard is gezond
+[2026-02-16 14:14:44] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 14:14:44] ✅ Watchdog check compleet
+[2026-02-16 14:25:05] 🔍 Dashboard watchdog started
+[2026-02-16 14:25:05] ✅ Dashboard is gezond
+[2026-02-16 14:25:05] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 14:25:05] ✅ Watchdog check compleet
+[2026-02-16 14:34:49] 🔍 Dashboard watchdog started
+[2026-02-16 14:34:49] ⚠️  PID file bestaat maar proces niet
+[2026-02-16 14:34:49] ⚠️  Dashboard server is niet actief
+[2026-02-16 14:34:49] 🚀 Starting dashboard server...
+[2026-02-16 14:34:53] ✅ Dashboard server is ready (PID: 5291)
+[2026-02-16 14:34:53] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-16 14:34:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 14:34:53] ✅ Watchdog check compleet
+[2026-02-16 14:40:50] 🔍 Dashboard watchdog started
+[2026-02-16 14:40:50] ✅ Dashboard is gezond
+[2026-02-16 14:40:50] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 14:40:50] ✅ Watchdog check compleet
+[2026-02-16 14:46:01] 🔍 Dashboard watchdog started
+[2026-02-16 14:46:01] ✅ Dashboard is gezond
+[2026-02-16 14:46:01] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 14:46:01] ✅ Watchdog check compleet
+[2026-02-16 14:51:21] 🔍 Dashboard watchdog started
+[2026-02-16 14:51:21] ✅ Dashboard is gezond
+[2026-02-16 14:51:21] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 14:51:21] ✅ Watchdog check compleet
+[2026-02-16 15:01:57] 🔍 Dashboard watchdog started
+[2026-02-16 15:01:57] ✅ Dashboard is gezond
+[2026-02-16 15:01:57] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 15:01:57] ✅ Watchdog check compleet
+[2026-02-16 15:07:08] 🔍 Dashboard watchdog started
+[2026-02-16 15:07:08] ✅ Dashboard is gezond
+[2026-02-16 15:07:09] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 15:07:09] ✅ Watchdog check compleet
+[2026-02-16 15:12:30] 🔍 Dashboard watchdog started
+[2026-02-16 15:12:30] ✅ Dashboard is gezond
+[2026-02-16 15:12:30] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 15:12:30] ✅ Watchdog check compleet
+[2026-02-16 15:26:36] 🔍 Dashboard watchdog started
+[2026-02-16 15:26:36] ✅ Dashboard is gezond
+[2026-02-16 15:26:36] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 15:26:36] ✅ Watchdog check compleet
+[2026-02-16 15:37:02] 🔍 Dashboard watchdog started
+[2026-02-16 15:37:02] ✅ Dashboard is gezond
+[2026-02-16 15:37:02] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 15:37:02] ✅ Watchdog check compleet
+[2026-02-16 18:35:34] 🔍 Dashboard watchdog started
+[2026-02-16 18:35:34] ✅ Dashboard is gezond
+[2026-02-16 18:35:34] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 18:35:34] ✅ Watchdog check compleet
+[2026-02-16 18:45:59] 🔍 Dashboard watchdog started
+[2026-02-16 18:45:59] ✅ Dashboard is gezond
+[2026-02-16 18:45:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 18:45:59] ✅ Watchdog check compleet
+[2026-02-16 18:51:14] 🔍 Dashboard watchdog started
+[2026-02-16 18:51:14] ✅ Dashboard is gezond
+[2026-02-16 18:51:14] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 18:51:14] ✅ Watchdog check compleet
+[2026-02-16 18:56:23] 🔍 Dashboard watchdog started
+[2026-02-16 18:56:23] ✅ Dashboard is gezond
+[2026-02-16 18:56:23] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 18:56:23] ✅ Watchdog check compleet
+[2026-02-16 19:01:35] 🔍 Dashboard watchdog started
+[2026-02-16 19:01:35] ✅ Dashboard is gezond
+[2026-02-16 19:01:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 19:01:35] ✅ Watchdog check compleet
+[2026-02-16 19:06:46] 🔍 Dashboard watchdog started
+[2026-02-16 19:06:46] ✅ Dashboard is gezond
+[2026-02-16 19:06:46] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 19:06:46] ✅ Watchdog check compleet
+[2026-02-16 19:12:00] 🔍 Dashboard watchdog started
+[2026-02-16 19:12:00] ✅ Dashboard is gezond
+[2026-02-16 19:12:00] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 19:12:00] ✅ Watchdog check compleet
+[2026-02-16 19:17:11] 🔍 Dashboard watchdog started
+[2026-02-16 19:17:11] ✅ Dashboard is gezond
+[2026-02-16 19:17:11] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 19:17:11] ✅ Watchdog check compleet
+[2026-02-16 19:22:30] 🔍 Dashboard watchdog started
+[2026-02-16 19:22:30] ✅ Dashboard is gezond
+[2026-02-16 19:22:30] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 19:22:30] ✅ Watchdog check compleet
+[2026-02-16 19:27:47] 🔍 Dashboard watchdog started
+[2026-02-16 19:27:47] ✅ Dashboard is gezond
+[2026-02-16 19:27:47] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 19:27:47] ✅ Watchdog check compleet
+[2026-02-16 19:38:03] 🔍 Dashboard watchdog started
+[2026-02-16 19:38:03] ✅ Dashboard is gezond
+[2026-02-16 19:38:03] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 19:38:03] ✅ Watchdog check compleet
+[2026-02-16 19:46:43] 🔍 Dashboard watchdog started
+[2026-02-16 19:46:43] ⚠️  PID file bestaat maar proces niet
+[2026-02-16 19:46:43] ⚠️  Dashboard server is niet actief
+[2026-02-16 19:46:43] 🚀 Starting dashboard server...
+[2026-02-16 19:46:47] ✅ Dashboard server is ready (PID: 60)
+[2026-02-16 19:46:47] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-16 19:46:47] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 19:46:47] ✅ Watchdog check compleet
+[2026-02-16 20:23:42] 🔍 Dashboard watchdog started
+[2026-02-16 20:23:42] ⚠️  PID file bestaat maar proces niet
+[2026-02-16 20:23:42] ⚠️  Dashboard server is niet actief
+[2026-02-16 20:23:42] 🚀 Starting dashboard server...
+[2026-02-16 20:23:46] ✅ Dashboard server is ready (PID: 147)
+[2026-02-16 20:23:46] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-16 20:23:46] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 20:23:46] ✅ Watchdog check compleet
+[2026-02-16 20:28:56] 🔍 Dashboard watchdog started
+[2026-02-16 20:28:56] ✅ Dashboard is gezond
+[2026-02-16 20:28:56] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 20:28:56] ✅ Watchdog check compleet
+[2026-02-16 20:34:10] 🔍 Dashboard watchdog started
+[2026-02-16 20:34:10] ✅ Dashboard is gezond
+[2026-02-16 20:34:10] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 20:34:10] ✅ Watchdog check compleet
+[2026-02-16 20:39:22] 🔍 Dashboard watchdog started
+[2026-02-16 20:39:22] ✅ Dashboard is gezond
+[2026-02-16 20:39:22] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 20:39:22] ✅ Watchdog check compleet
+[2026-02-16 20:44:36] 🔍 Dashboard watchdog started
+[2026-02-16 20:44:36] ✅ Dashboard is gezond
+[2026-02-16 20:44:36] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 20:44:36] ✅ Watchdog check compleet
+[2026-02-16 20:49:44] 🔍 Dashboard watchdog started
+[2026-02-16 20:49:44] ✅ Dashboard is gezond
+[2026-02-16 20:49:44] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 20:49:44] ✅ Watchdog check compleet
+[2026-02-16 20:54:55] 🔍 Dashboard watchdog started
+[2026-02-16 20:54:55] ✅ Dashboard is gezond
+[2026-02-16 20:54:55] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 20:54:55] ✅ Watchdog check compleet
+[2026-02-16 21:00:05] 🔍 Dashboard watchdog started
+[2026-02-16 21:00:05] ✅ Dashboard is gezond
+[2026-02-16 21:00:05] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:00:05] ✅ Watchdog check compleet
+[2026-02-16 21:05:19] 🔍 Dashboard watchdog started
+[2026-02-16 21:05:19] ✅ Dashboard is gezond
+[2026-02-16 21:05:19] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:05:19] ✅ Watchdog check compleet
+[2026-02-16 21:10:29] 🔍 Dashboard watchdog started
+[2026-02-16 21:10:29] ✅ Dashboard is gezond
+[2026-02-16 21:10:29] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:10:29] ✅ Watchdog check compleet
+[2026-02-16 21:15:41] 🔍 Dashboard watchdog started
+[2026-02-16 21:15:41] ✅ Dashboard is gezond
+[2026-02-16 21:15:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:15:41] ✅ Watchdog check compleet
+[2026-02-16 21:22:48] 🔍 Dashboard watchdog started
+[2026-02-16 21:22:48] ✅ Dashboard is gezond
+[2026-02-16 21:22:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:22:48] ✅ Watchdog check compleet
+[2026-02-16 21:28:07] 🔍 Dashboard watchdog started
+[2026-02-16 21:28:07] ⚠️  PID file bestaat maar proces niet
+[2026-02-16 21:28:07] ⚠️  Dashboard server is niet actief
+[2026-02-16 21:28:07] 🚀 Starting dashboard server...
+[2026-02-16 21:28:11] ✅ Dashboard server is ready (PID: 72)
+[2026-02-16 21:28:11] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-16 21:28:11] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:28:11] ✅ Watchdog check compleet
+[2026-02-16 21:35:20] 🔍 Dashboard watchdog started
+[2026-02-16 21:35:20] ⚠️  PID file bestaat maar proces niet
+[2026-02-16 21:35:20] ⚠️  Dashboard server is niet actief
+[2026-02-16 21:35:20] 🚀 Starting dashboard server...
+[2026-02-16 21:35:24] ✅ Dashboard server is ready (PID: 60)
+[2026-02-16 21:35:24] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-16 21:35:24] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:35:24] ✅ Watchdog check compleet
+[2026-02-16 21:40:34] 🔍 Dashboard watchdog started
+[2026-02-16 21:40:34] ✅ Dashboard is gezond
+[2026-02-16 21:40:34] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:40:34] ✅ Watchdog check compleet
+[2026-02-16 21:45:45] 🔍 Dashboard watchdog started
+[2026-02-16 21:45:45] ✅ Dashboard is gezond
+[2026-02-16 21:45:45] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:45:45] ✅ Watchdog check compleet
+[2026-02-16 21:50:56] 🔍 Dashboard watchdog started
+[2026-02-16 21:50:56] ✅ Dashboard is gezond
+[2026-02-16 21:50:56] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:50:56] ✅ Watchdog check compleet
+[2026-02-16 21:56:06] 🔍 Dashboard watchdog started
+[2026-02-16 21:56:06] ✅ Dashboard is gezond
+[2026-02-16 21:56:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 21:56:06] ✅ Watchdog check compleet
+[2026-02-16 22:01:22] 🔍 Dashboard watchdog started
+[2026-02-16 22:01:22] ✅ Dashboard is gezond
+[2026-02-16 22:01:22] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:01:22] ✅ Watchdog check compleet
+[2026-02-16 22:06:33] 🔍 Dashboard watchdog started
+[2026-02-16 22:06:33] ✅ Dashboard is gezond
+[2026-02-16 22:06:33] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:06:33] ✅ Watchdog check compleet
+[2026-02-16 22:11:42] 🔍 Dashboard watchdog started
+[2026-02-16 22:11:42] ✅ Dashboard is gezond
+[2026-02-16 22:11:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:11:42] ✅ Watchdog check compleet
+[2026-02-16 22:16:53] 🔍 Dashboard watchdog started
+[2026-02-16 22:16:53] ✅ Dashboard is gezond
+[2026-02-16 22:16:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:16:53] ✅ Watchdog check compleet
+[2026-02-16 22:22:07] 🔍 Dashboard watchdog started
+[2026-02-16 22:22:07] ✅ Dashboard is gezond
+[2026-02-16 22:22:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:22:07] ✅ Watchdog check compleet
+[2026-02-16 22:27:20] 🔍 Dashboard watchdog started
+[2026-02-16 22:27:20] ✅ Dashboard is gezond
+[2026-02-16 22:27:20] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:27:20] ✅ Watchdog check compleet
+[2026-02-16 22:32:37] 🔍 Dashboard watchdog started
+[2026-02-16 22:32:37] ✅ Dashboard is gezond
+[2026-02-16 22:32:37] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:32:37] ✅ Watchdog check compleet
+[2026-02-16 22:37:46] 🔍 Dashboard watchdog started
+[2026-02-16 22:37:46] ✅ Dashboard is gezond
+[2026-02-16 22:37:46] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:37:46] ✅ Watchdog check compleet
+[2026-02-16 22:42:58] 🔍 Dashboard watchdog started
+[2026-02-16 22:42:58] ✅ Dashboard is gezond
+[2026-02-16 22:42:58] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:42:58] ✅ Watchdog check compleet
+[2026-02-16 22:48:09] 🔍 Dashboard watchdog started
+[2026-02-16 22:48:09] ✅ Dashboard is gezond
+[2026-02-16 22:48:09] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:48:09] ✅ Watchdog check compleet
+[2026-02-16 22:53:20] 🔍 Dashboard watchdog started
+[2026-02-16 22:53:20] ✅ Dashboard is gezond
+[2026-02-16 22:53:20] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:53:20] ✅ Watchdog check compleet
+[2026-02-16 22:58:29] 🔍 Dashboard watchdog started
+[2026-02-16 22:58:29] ✅ Dashboard is gezond
+[2026-02-16 22:58:29] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 22:58:29] ✅ Watchdog check compleet
+[2026-02-16 23:03:37] 🔍 Dashboard watchdog started
+[2026-02-16 23:03:37] ✅ Dashboard is gezond
+[2026-02-16 23:03:37] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:03:37] ✅ Watchdog check compleet
+[2026-02-16 23:08:50] 🔍 Dashboard watchdog started
+[2026-02-16 23:08:50] ✅ Dashboard is gezond
+[2026-02-16 23:08:50] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:08:50] ✅ Watchdog check compleet
+[2026-02-16 23:13:59] 🔍 Dashboard watchdog started
+[2026-02-16 23:13:59] ✅ Dashboard is gezond
+[2026-02-16 23:13:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:13:59] ✅ Watchdog check compleet
+[2026-02-16 23:19:11] 🔍 Dashboard watchdog started
+[2026-02-16 23:19:11] ✅ Dashboard is gezond
+[2026-02-16 23:19:11] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:19:11] ✅ Watchdog check compleet
+[2026-02-16 23:24:21] 🔍 Dashboard watchdog started
+[2026-02-16 23:24:21] ✅ Dashboard is gezond
+[2026-02-16 23:24:21] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:24:21] ✅ Watchdog check compleet
+[2026-02-16 23:29:31] 🔍 Dashboard watchdog started
+[2026-02-16 23:29:31] ✅ Dashboard is gezond
+[2026-02-16 23:29:31] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:29:31] ✅ Watchdog check compleet
+[2026-02-16 23:34:43] 🔍 Dashboard watchdog started
+[2026-02-16 23:34:43] ✅ Dashboard is gezond
+[2026-02-16 23:34:43] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:34:43] ✅ Watchdog check compleet
+[2026-02-16 23:39:56] 🔍 Dashboard watchdog started
+[2026-02-16 23:39:56] ✅ Dashboard is gezond
+[2026-02-16 23:39:56] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:39:56] ✅ Watchdog check compleet
+[2026-02-16 23:45:06] 🔍 Dashboard watchdog started
+[2026-02-16 23:45:06] ✅ Dashboard is gezond
+[2026-02-16 23:45:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:45:06] ✅ Watchdog check compleet
+[2026-02-16 23:50:25] 🔍 Dashboard watchdog started
+[2026-02-16 23:50:25] ✅ Dashboard is gezond
+[2026-02-16 23:50:25] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:50:25] ✅ Watchdog check compleet
+[2026-02-16 23:55:34] 🔍 Dashboard watchdog started
+[2026-02-16 23:55:34] ✅ Dashboard is gezond
+[2026-02-16 23:55:34] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-16 23:55:34] ✅ Watchdog check compleet
+[2026-02-17 00:00:45] 🔍 Dashboard watchdog started
+[2026-02-17 00:00:45] ✅ Dashboard is gezond
+[2026-02-17 00:00:45] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:00:45] ✅ Watchdog check compleet
+[2026-02-17 00:05:54] 🔍 Dashboard watchdog started
+[2026-02-17 00:05:54] ✅ Dashboard is gezond
+[2026-02-17 00:05:54] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:05:54] ✅ Watchdog check compleet
+[2026-02-17 00:11:05] 🔍 Dashboard watchdog started
+[2026-02-17 00:11:05] ✅ Dashboard is gezond
+[2026-02-17 00:11:05] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:11:05] ✅ Watchdog check compleet
+[2026-02-17 00:16:15] 🔍 Dashboard watchdog started
+[2026-02-17 00:16:15] ✅ Dashboard is gezond
+[2026-02-17 00:16:15] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:16:15] ✅ Watchdog check compleet
+[2026-02-17 00:21:25] 🔍 Dashboard watchdog started
+[2026-02-17 00:21:25] ✅ Dashboard is gezond
+[2026-02-17 00:21:25] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:21:25] ✅ Watchdog check compleet
+[2026-02-17 00:26:34] 🔍 Dashboard watchdog started
+[2026-02-17 00:26:34] ✅ Dashboard is gezond
+[2026-02-17 00:26:34] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:26:34] ✅ Watchdog check compleet
+[2026-02-17 00:31:42] 🔍 Dashboard watchdog started
+[2026-02-17 00:31:42] ✅ Dashboard is gezond
+[2026-02-17 00:31:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:31:42] ✅ Watchdog check compleet
+[2026-02-17 00:36:58] 🔍 Dashboard watchdog started
+[2026-02-17 00:36:58] ✅ Dashboard is gezond
+[2026-02-17 00:36:58] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:36:58] ✅ Watchdog check compleet
+[2026-02-17 00:42:07] 🔍 Dashboard watchdog started
+[2026-02-17 00:42:07] ✅ Dashboard is gezond
+[2026-02-17 00:42:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:42:07] ✅ Watchdog check compleet
+[2026-02-17 00:47:17] 🔍 Dashboard watchdog started
+[2026-02-17 00:47:17] ✅ Dashboard is gezond
+[2026-02-17 00:47:17] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:47:17] ✅ Watchdog check compleet
+[2026-02-17 00:52:26] 🔍 Dashboard watchdog started
+[2026-02-17 00:52:26] ✅ Dashboard is gezond
+[2026-02-17 00:52:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:52:26] ✅ Watchdog check compleet
+[2026-02-17 00:57:36] 🔍 Dashboard watchdog started
+[2026-02-17 00:57:36] ✅ Dashboard is gezond
+[2026-02-17 00:57:36] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 00:57:36] ✅ Watchdog check compleet
+[2026-02-17 01:02:50] 🔍 Dashboard watchdog started
+[2026-02-17 01:02:50] ✅ Dashboard is gezond
+[2026-02-17 01:02:50] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:02:50] ✅ Watchdog check compleet
+[2026-02-17 01:08:02] 🔍 Dashboard watchdog started
+[2026-02-17 01:08:02] ✅ Dashboard is gezond
+[2026-02-17 01:08:02] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:08:02] ✅ Watchdog check compleet
+[2026-02-17 01:13:16] 🔍 Dashboard watchdog started
+[2026-02-17 01:13:16] ✅ Dashboard is gezond
+[2026-02-17 01:13:16] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:13:16] ✅ Watchdog check compleet
+[2026-02-17 01:18:29] 🔍 Dashboard watchdog started
+[2026-02-17 01:18:29] ✅ Dashboard is gezond
+[2026-02-17 01:18:29] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:18:29] ✅ Watchdog check compleet
+[2026-02-17 01:23:41] 🔍 Dashboard watchdog started
+[2026-02-17 01:23:41] ✅ Dashboard is gezond
+[2026-02-17 01:23:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:23:41] ✅ Watchdog check compleet
+[2026-02-17 01:28:54] 🔍 Dashboard watchdog started
+[2026-02-17 01:28:54] ✅ Dashboard is gezond
+[2026-02-17 01:28:54] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:28:54] ✅ Watchdog check compleet
+[2026-02-17 01:34:00] 🔍 Dashboard watchdog started
+[2026-02-17 01:34:00] ✅ Dashboard is gezond
+[2026-02-17 01:34:00] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:34:00] ✅ Watchdog check compleet
+[2026-02-17 01:39:09] 🔍 Dashboard watchdog started
+[2026-02-17 01:39:09] ✅ Dashboard is gezond
+[2026-02-17 01:39:09] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:39:09] ✅ Watchdog check compleet
+[2026-02-17 01:44:20] 🔍 Dashboard watchdog started
+[2026-02-17 01:44:20] ✅ Dashboard is gezond
+[2026-02-17 01:44:20] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:44:20] ✅ Watchdog check compleet
+[2026-02-17 01:49:31] 🔍 Dashboard watchdog started
+[2026-02-17 01:49:31] ✅ Dashboard is gezond
+[2026-02-17 01:49:31] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:49:31] ✅ Watchdog check compleet
+[2026-02-17 01:54:41] 🔍 Dashboard watchdog started
+[2026-02-17 01:54:41] ✅ Dashboard is gezond
+[2026-02-17 01:54:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:54:41] ✅ Watchdog check compleet
+[2026-02-17 01:59:51] 🔍 Dashboard watchdog started
+[2026-02-17 01:59:51] ✅ Dashboard is gezond
+[2026-02-17 01:59:51] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 01:59:51] ✅ Watchdog check compleet
+[2026-02-17 02:05:06] 🔍 Dashboard watchdog started
+[2026-02-17 02:05:06] ✅ Dashboard is gezond
+[2026-02-17 02:05:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:05:06] ✅ Watchdog check compleet
+[2026-02-17 02:10:14] 🔍 Dashboard watchdog started
+[2026-02-17 02:10:14] ✅ Dashboard is gezond
+[2026-02-17 02:10:14] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:10:14] ✅ Watchdog check compleet
+[2026-02-17 02:15:22] 🔍 Dashboard watchdog started
+[2026-02-17 02:15:22] ✅ Dashboard is gezond
+[2026-02-17 02:15:22] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:15:22] ✅ Watchdog check compleet
+[2026-02-17 02:20:33] 🔍 Dashboard watchdog started
+[2026-02-17 02:20:33] ✅ Dashboard is gezond
+[2026-02-17 02:20:33] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:20:33] ✅ Watchdog check compleet
+[2026-02-17 02:25:48] 🔍 Dashboard watchdog started
+[2026-02-17 02:25:48] ✅ Dashboard is gezond
+[2026-02-17 02:25:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:25:48] ✅ Watchdog check compleet
+[2026-02-17 02:31:05] 🔍 Dashboard watchdog started
+[2026-02-17 02:31:05] ✅ Dashboard is gezond
+[2026-02-17 02:31:05] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:31:05] ✅ Watchdog check compleet
+[2026-02-17 02:36:11] 🔍 Dashboard watchdog started
+[2026-02-17 02:36:11] ✅ Dashboard is gezond
+[2026-02-17 02:36:11] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:36:11] ✅ Watchdog check compleet
+[2026-02-17 02:41:22] 🔍 Dashboard watchdog started
+[2026-02-17 02:41:22] ✅ Dashboard is gezond
+[2026-02-17 02:41:22] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:41:22] ✅ Watchdog check compleet
+[2026-02-17 02:46:37] 🔍 Dashboard watchdog started
+[2026-02-17 02:46:37] ✅ Dashboard is gezond
+[2026-02-17 02:46:37] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:46:37] ✅ Watchdog check compleet
+[2026-02-17 02:51:48] 🔍 Dashboard watchdog started
+[2026-02-17 02:51:48] ✅ Dashboard is gezond
+[2026-02-17 02:51:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:51:48] ✅ Watchdog check compleet
+[2026-02-17 02:57:05] 🔍 Dashboard watchdog started
+[2026-02-17 02:57:05] ✅ Dashboard is gezond
+[2026-02-17 02:57:05] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 02:57:05] ✅ Watchdog check compleet
+[2026-02-17 03:02:13] 🔍 Dashboard watchdog started
+[2026-02-17 03:02:13] ✅ Dashboard is gezond
+[2026-02-17 03:02:13] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:02:13] ✅ Watchdog check compleet
+[2026-02-17 03:07:24] 🔍 Dashboard watchdog started
+[2026-02-17 03:07:24] ✅ Dashboard is gezond
+[2026-02-17 03:07:24] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:07:24] ✅ Watchdog check compleet
+[2026-02-17 03:12:42] 🔍 Dashboard watchdog started
+[2026-02-17 03:12:42] ✅ Dashboard is gezond
+[2026-02-17 03:12:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:12:42] ✅ Watchdog check compleet
+[2026-02-17 03:17:51] 🔍 Dashboard watchdog started
+[2026-02-17 03:17:51] ✅ Dashboard is gezond
+[2026-02-17 03:17:51] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:17:51] ✅ Watchdog check compleet
+[2026-02-17 03:23:03] 🔍 Dashboard watchdog started
+[2026-02-17 03:23:03] ✅ Dashboard is gezond
+[2026-02-17 03:23:03] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:23:03] ✅ Watchdog check compleet
+[2026-02-17 03:28:15] 🔍 Dashboard watchdog started
+[2026-02-17 03:28:15] ✅ Dashboard is gezond
+[2026-02-17 03:28:15] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:28:15] ✅ Watchdog check compleet
+[2026-02-17 03:33:26] 🔍 Dashboard watchdog started
+[2026-02-17 03:33:26] ✅ Dashboard is gezond
+[2026-02-17 03:33:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:33:26] ✅ Watchdog check compleet
+[2026-02-17 03:38:34] 🔍 Dashboard watchdog started
+[2026-02-17 03:38:34] ✅ Dashboard is gezond
+[2026-02-17 03:38:34] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:38:34] ✅ Watchdog check compleet
+[2026-02-17 03:43:44] 🔍 Dashboard watchdog started
+[2026-02-17 03:43:44] ✅ Dashboard is gezond
+[2026-02-17 03:43:44] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:43:44] ✅ Watchdog check compleet
+[2026-02-17 03:48:57] 🔍 Dashboard watchdog started
+[2026-02-17 03:48:57] ✅ Dashboard is gezond
+[2026-02-17 03:48:57] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:48:57] ✅ Watchdog check compleet
+[2026-02-17 03:54:38] 🔍 Dashboard watchdog started
+[2026-02-17 03:54:39] ✅ Dashboard is gezond
+[2026-02-17 03:54:39] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:54:39] ✅ Watchdog check compleet
+[2026-02-17 03:59:55] 🔍 Dashboard watchdog started
+[2026-02-17 03:59:55] ✅ Dashboard is gezond
+[2026-02-17 03:59:55] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 03:59:55] ✅ Watchdog check compleet
+[2026-02-17 04:05:07] 🔍 Dashboard watchdog started
+[2026-02-17 04:05:07] ✅ Dashboard is gezond
+[2026-02-17 04:05:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:05:07] ✅ Watchdog check compleet
+[2026-02-17 04:10:24] 🔍 Dashboard watchdog started
+[2026-02-17 04:10:24] ✅ Dashboard is gezond
+[2026-02-17 04:10:24] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:10:24] ✅ Watchdog check compleet
+[2026-02-17 04:15:33] 🔍 Dashboard watchdog started
+[2026-02-17 04:15:33] ✅ Dashboard is gezond
+[2026-02-17 04:15:33] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:15:33] ✅ Watchdog check compleet
+[2026-02-17 04:20:40] 🔍 Dashboard watchdog started
+[2026-02-17 04:20:40] ✅ Dashboard is gezond
+[2026-02-17 04:20:40] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:20:40] ✅ Watchdog check compleet
+[2026-02-17 04:25:53] 🔍 Dashboard watchdog started
+[2026-02-17 04:25:53] ✅ Dashboard is gezond
+[2026-02-17 04:25:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:25:53] ✅ Watchdog check compleet
+[2026-02-17 04:31:06] 🔍 Dashboard watchdog started
+[2026-02-17 04:31:06] ✅ Dashboard is gezond
+[2026-02-17 04:31:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:31:06] ✅ Watchdog check compleet
+[2026-02-17 04:36:15] 🔍 Dashboard watchdog started
+[2026-02-17 04:36:15] ✅ Dashboard is gezond
+[2026-02-17 04:36:15] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:36:15] ✅ Watchdog check compleet
+[2026-02-17 04:41:24] 🔍 Dashboard watchdog started
+[2026-02-17 04:41:24] ✅ Dashboard is gezond
+[2026-02-17 04:41:24] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:41:24] ✅ Watchdog check compleet
+[2026-02-17 04:46:35] 🔍 Dashboard watchdog started
+[2026-02-17 04:46:35] ✅ Dashboard is gezond
+[2026-02-17 04:46:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:46:35] ✅ Watchdog check compleet
+[2026-02-17 04:51:45] 🔍 Dashboard watchdog started
+[2026-02-17 04:51:45] ✅ Dashboard is gezond
+[2026-02-17 04:51:45] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:51:45] ✅ Watchdog check compleet
+[2026-02-17 04:57:06] 🔍 Dashboard watchdog started
+[2026-02-17 04:57:06] ✅ Dashboard is gezond
+[2026-02-17 04:57:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 04:57:06] ✅ Watchdog check compleet
+[2026-02-17 05:02:15] 🔍 Dashboard watchdog started
+[2026-02-17 05:02:15] ✅ Dashboard is gezond
+[2026-02-17 05:02:15] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:02:15] ✅ Watchdog check compleet
+[2026-02-17 05:07:27] 🔍 Dashboard watchdog started
+[2026-02-17 05:07:27] ✅ Dashboard is gezond
+[2026-02-17 05:07:27] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:07:27] ✅ Watchdog check compleet
+[2026-02-17 05:12:37] 🔍 Dashboard watchdog started
+[2026-02-17 05:12:37] ✅ Dashboard is gezond
+[2026-02-17 05:12:37] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:12:37] ✅ Watchdog check compleet
+[2026-02-17 05:17:59] 🔍 Dashboard watchdog started
+[2026-02-17 05:17:59] ✅ Dashboard is gezond
+[2026-02-17 05:17:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:17:59] ✅ Watchdog check compleet
+[2026-02-17 05:23:08] 🔍 Dashboard watchdog started
+[2026-02-17 05:23:08] ✅ Dashboard is gezond
+[2026-02-17 05:23:08] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:23:08] ✅ Watchdog check compleet
+[2026-02-17 05:28:18] 🔍 Dashboard watchdog started
+[2026-02-17 05:28:18] ✅ Dashboard is gezond
+[2026-02-17 05:28:18] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:28:18] ✅ Watchdog check compleet
+[2026-02-17 05:33:26] 🔍 Dashboard watchdog started
+[2026-02-17 05:33:26] ✅ Dashboard is gezond
+[2026-02-17 05:33:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:33:26] ✅ Watchdog check compleet
+[2026-02-17 05:38:33] 🔍 Dashboard watchdog started
+[2026-02-17 05:38:33] ✅ Dashboard is gezond
+[2026-02-17 05:38:33] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:38:33] ✅ Watchdog check compleet
+[2026-02-17 05:43:42] 🔍 Dashboard watchdog started
+[2026-02-17 05:43:42] ✅ Dashboard is gezond
+[2026-02-17 05:43:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:43:42] ✅ Watchdog check compleet
+[2026-02-17 05:48:57] 🔍 Dashboard watchdog started
+[2026-02-17 05:48:57] ✅ Dashboard is gezond
+[2026-02-17 05:48:57] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:48:57] ✅ Watchdog check compleet
+[2026-02-17 05:54:10] 🔍 Dashboard watchdog started
+[2026-02-17 05:54:10] ✅ Dashboard is gezond
+[2026-02-17 05:54:10] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:54:10] ✅ Watchdog check compleet
+[2026-02-17 05:59:20] 🔍 Dashboard watchdog started
+[2026-02-17 05:59:20] ✅ Dashboard is gezond
+[2026-02-17 05:59:20] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 05:59:20] ✅ Watchdog check compleet
+[2026-02-17 06:04:27] 🔍 Dashboard watchdog started
+[2026-02-17 06:04:27] ✅ Dashboard is gezond
+[2026-02-17 06:04:27] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:04:27] ✅ Watchdog check compleet
+[2026-02-17 06:09:41] 🔍 Dashboard watchdog started
+[2026-02-17 06:09:42] ✅ Dashboard is gezond
+[2026-02-17 06:09:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:09:42] ✅ Watchdog check compleet
+[2026-02-17 06:14:54] 🔍 Dashboard watchdog started
+[2026-02-17 06:14:54] ✅ Dashboard is gezond
+[2026-02-17 06:14:54] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:14:54] ✅ Watchdog check compleet
+[2026-02-17 06:20:00] 🔍 Dashboard watchdog started
+[2026-02-17 06:20:00] ✅ Dashboard is gezond
+[2026-02-17 06:20:00] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:20:00] ✅ Watchdog check compleet
+[2026-02-17 06:25:10] 🔍 Dashboard watchdog started
+[2026-02-17 06:25:10] ✅ Dashboard is gezond
+[2026-02-17 06:25:10] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:25:10] ✅ Watchdog check compleet
+[2026-02-17 06:30:19] 🔍 Dashboard watchdog started
+[2026-02-17 06:30:19] ✅ Dashboard is gezond
+[2026-02-17 06:30:19] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:30:19] ✅ Watchdog check compleet
+[2026-02-17 06:35:52] 🔍 Dashboard watchdog started
+[2026-02-17 06:35:52] ✅ Dashboard is gezond
+[2026-02-17 06:35:52] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:35:52] ✅ Watchdog check compleet
+[2026-02-17 06:40:59] 🔍 Dashboard watchdog started
+[2026-02-17 06:40:59] ✅ Dashboard is gezond
+[2026-02-17 06:40:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:40:59] ✅ Watchdog check compleet
+[2026-02-17 06:46:10] 🔍 Dashboard watchdog started
+[2026-02-17 06:46:10] ✅ Dashboard is gezond
+[2026-02-17 06:46:10] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:46:10] ✅ Watchdog check compleet
+[2026-02-17 06:51:17] 🔍 Dashboard watchdog started
+[2026-02-17 06:51:17] ✅ Dashboard is gezond
+[2026-02-17 06:51:17] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:51:17] ✅ Watchdog check compleet
+[2026-02-17 06:56:28] 🔍 Dashboard watchdog started
+[2026-02-17 06:56:28] ✅ Dashboard is gezond
+[2026-02-17 06:56:28] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 06:56:28] ✅ Watchdog check compleet
+[2026-02-17 07:01:40] 🔍 Dashboard watchdog started
+[2026-02-17 07:01:40] ✅ Dashboard is gezond
+[2026-02-17 07:01:40] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:01:40] ✅ Watchdog check compleet
+[2026-02-17 07:06:48] 🔍 Dashboard watchdog started
+[2026-02-17 07:06:48] ✅ Dashboard is gezond
+[2026-02-17 07:06:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:06:48] ✅ Watchdog check compleet
+[2026-02-17 07:11:56] 🔍 Dashboard watchdog started
+[2026-02-17 07:11:56] ✅ Dashboard is gezond
+[2026-02-17 07:11:56] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:11:56] ✅ Watchdog check compleet
+[2026-02-17 07:17:11] 🔍 Dashboard watchdog started
+[2026-02-17 07:17:11] ✅ Dashboard is gezond
+[2026-02-17 07:17:11] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:17:11] ✅ Watchdog check compleet
+[2026-02-17 07:22:18] 🔍 Dashboard watchdog started
+[2026-02-17 07:22:18] ✅ Dashboard is gezond
+[2026-02-17 07:22:18] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:22:18] ✅ Watchdog check compleet
+[2026-02-17 07:27:30] 🔍 Dashboard watchdog started
+[2026-02-17 07:27:30] ✅ Dashboard is gezond
+[2026-02-17 07:27:30] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:27:30] ✅ Watchdog check compleet
+[2026-02-17 07:32:40] 🔍 Dashboard watchdog started
+[2026-02-17 07:32:40] ✅ Dashboard is gezond
+[2026-02-17 07:32:40] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:32:40] ✅ Watchdog check compleet
+[2026-02-17 07:38:34] 🔍 Dashboard watchdog started
+[2026-02-17 07:38:34] ⚠️  PID file bestaat maar proces niet
+[2026-02-17 07:38:34] ⚠️  Dashboard server is niet actief
+[2026-02-17 07:38:34] 🚀 Starting dashboard server...
+[2026-02-17 07:38:38] ✅ Dashboard server is ready (PID: 60)
+[2026-02-17 07:38:38] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-17 07:38:38] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:38:38] ✅ Watchdog check compleet
+[2026-02-17 07:43:51] 🔍 Dashboard watchdog started
+[2026-02-17 07:43:51] ✅ Dashboard is gezond
+[2026-02-17 07:43:51] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:43:51] ✅ Watchdog check compleet
+[2026-02-17 07:49:03] 🔍 Dashboard watchdog started
+[2026-02-17 07:49:03] ✅ Dashboard is gezond
+[2026-02-17 07:49:03] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:49:03] ✅ Watchdog check compleet
+[2026-02-17 07:54:13] 🔍 Dashboard watchdog started
+[2026-02-17 07:54:13] ✅ Dashboard is gezond
+[2026-02-17 07:54:13] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:54:13] ✅ Watchdog check compleet
+[2026-02-17 07:59:28] 🔍 Dashboard watchdog started
+[2026-02-17 07:59:28] ✅ Dashboard is gezond
+[2026-02-17 07:59:28] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 07:59:28] ✅ Watchdog check compleet
+[2026-02-17 08:04:43] 🔍 Dashboard watchdog started
+[2026-02-17 08:04:43] ✅ Dashboard is gezond
+[2026-02-17 08:04:43] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:04:43] ✅ Watchdog check compleet
+[2026-02-17 08:09:53] 🔍 Dashboard watchdog started
+[2026-02-17 08:09:53] ✅ Dashboard is gezond
+[2026-02-17 08:09:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:09:53] ✅ Watchdog check compleet
+[2026-02-17 08:15:43] 🔍 Dashboard watchdog started
+[2026-02-17 08:15:43] ⚠️  PID file bestaat maar proces niet
+[2026-02-17 08:15:43] ⚠️  Dashboard server is niet actief
+[2026-02-17 08:15:43] 🚀 Starting dashboard server...
+[2026-02-17 08:15:48] ✅ Dashboard server is ready (PID: 60)
+[2026-02-17 08:15:48] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-17 08:15:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:15:48] ✅ Watchdog check compleet
+[2026-02-17 08:20:55] 🔍 Dashboard watchdog started
+[2026-02-17 08:20:55] ✅ Dashboard is gezond
+[2026-02-17 08:20:55] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:20:55] ✅ Watchdog check compleet
+[2026-02-17 08:26:07] 🔍 Dashboard watchdog started
+[2026-02-17 08:26:07] ✅ Dashboard is gezond
+[2026-02-17 08:26:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:26:07] ✅ Watchdog check compleet
+[2026-02-17 08:31:21] 🔍 Dashboard watchdog started
+[2026-02-17 08:31:21] ✅ Dashboard is gezond
+[2026-02-17 08:31:21] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:31:21] ✅ Watchdog check compleet
+[2026-02-17 08:36:32] 🔍 Dashboard watchdog started
+[2026-02-17 08:36:32] ✅ Dashboard is gezond
+[2026-02-17 08:36:32] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:36:32] ✅ Watchdog check compleet
+[2026-02-17 08:41:59] 🔍 Dashboard watchdog started
+[2026-02-17 08:41:59] ✅ Dashboard is gezond
+[2026-02-17 08:41:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:41:59] ✅ Watchdog check compleet
+[2026-02-17 08:47:16] 🔍 Dashboard watchdog started
+[2026-02-17 08:47:16] ✅ Dashboard is gezond
+[2026-02-17 08:47:16] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:47:16] ✅ Watchdog check compleet
+[2026-02-17 08:52:41] 🔍 Dashboard watchdog started
+[2026-02-17 08:52:41] ✅ Dashboard is gezond
+[2026-02-17 08:52:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:52:41] ✅ Watchdog check compleet
+[2026-02-17 08:57:52] 🔍 Dashboard watchdog started
+[2026-02-17 08:57:52] ✅ Dashboard is gezond
+[2026-02-17 08:57:52] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 08:57:52] ✅ Watchdog check compleet
+[2026-02-17 09:03:05] 🔍 Dashboard watchdog started
+[2026-02-17 09:03:05] ✅ Dashboard is gezond
+[2026-02-17 09:03:05] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:03:05] ✅ Watchdog check compleet
+[2026-02-17 09:08:14] 🔍 Dashboard watchdog started
+[2026-02-17 09:08:14] ✅ Dashboard is gezond
+[2026-02-17 09:08:14] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:08:14] ✅ Watchdog check compleet
+[2026-02-17 09:13:31] 🔍 Dashboard watchdog started
+[2026-02-17 09:13:31] ✅ Dashboard is gezond
+[2026-02-17 09:13:31] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:13:31] ✅ Watchdog check compleet
+[2026-02-17 09:18:52] 🔍 Dashboard watchdog started
+[2026-02-17 09:18:53] ✅ Dashboard is gezond
+[2026-02-17 09:18:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:18:53] ✅ Watchdog check compleet
+[2026-02-17 09:24:01] 🔍 Dashboard watchdog started
+[2026-02-17 09:24:01] ✅ Dashboard is gezond
+[2026-02-17 09:24:01] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:24:01] ✅ Watchdog check compleet
+[2026-02-17 09:29:20] 🔍 Dashboard watchdog started
+[2026-02-17 09:29:20] ✅ Dashboard is gezond
+[2026-02-17 09:29:20] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:29:20] ✅ Watchdog check compleet
+[2026-02-17 09:34:44] 🔍 Dashboard watchdog started
+[2026-02-17 09:34:44] ✅ Dashboard is gezond
+[2026-02-17 09:34:44] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:34:44] ✅ Watchdog check compleet
+[2026-02-17 09:39:59] 🔍 Dashboard watchdog started
+[2026-02-17 09:39:59] ✅ Dashboard is gezond
+[2026-02-17 09:39:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:39:59] ✅ Watchdog check compleet
+[2026-02-17 09:45:09] 🔍 Dashboard watchdog started
+[2026-02-17 09:45:09] ✅ Dashboard is gezond
+[2026-02-17 09:45:09] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:45:09] ✅ Watchdog check compleet
+[2026-02-17 09:50:15] 🔍 Dashboard watchdog started
+[2026-02-17 09:50:15] ✅ Dashboard is gezond
+[2026-02-17 09:50:15] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:50:15] ✅ Watchdog check compleet
+[2026-02-17 09:55:26] 🔍 Dashboard watchdog started
+[2026-02-17 09:55:26] ✅ Dashboard is gezond
+[2026-02-17 09:55:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 09:55:26] ✅ Watchdog check compleet
+[2026-02-17 10:00:35] 🔍 Dashboard watchdog started
+[2026-02-17 10:00:35] ✅ Dashboard is gezond
+[2026-02-17 10:00:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:00:35] ✅ Watchdog check compleet
+[2026-02-17 10:05:45] 🔍 Dashboard watchdog started
+[2026-02-17 10:05:45] ✅ Dashboard is gezond
+[2026-02-17 10:05:45] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:05:45] ✅ Watchdog check compleet
+[2026-02-17 10:10:56] 🔍 Dashboard watchdog started
+[2026-02-17 10:10:56] ✅ Dashboard is gezond
+[2026-02-17 10:10:56] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:10:56] ✅ Watchdog check compleet
+[2026-02-17 10:16:08] 🔍 Dashboard watchdog started
+[2026-02-17 10:16:08] ✅ Dashboard is gezond
+[2026-02-17 10:16:08] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:16:08] ✅ Watchdog check compleet
+[2026-02-17 10:21:25] 🔍 Dashboard watchdog started
+[2026-02-17 10:21:25] ✅ Dashboard is gezond
+[2026-02-17 10:21:25] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:21:25] ✅ Watchdog check compleet
+[2026-02-17 10:26:31] 🔍 Dashboard watchdog started
+[2026-02-17 10:26:31] ✅ Dashboard is gezond
+[2026-02-17 10:26:31] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:26:31] ✅ Watchdog check compleet
+[2026-02-17 10:31:38] 🔍 Dashboard watchdog started
+[2026-02-17 10:31:38] ✅ Dashboard is gezond
+[2026-02-17 10:31:38] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:31:38] ✅ Watchdog check compleet
+[2026-02-17 10:36:49] 🔍 Dashboard watchdog started
+[2026-02-17 10:36:49] ✅ Dashboard is gezond
+[2026-02-17 10:36:49] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:36:49] ✅ Watchdog check compleet
+[2026-02-17 10:42:01] 🔍 Dashboard watchdog started
+[2026-02-17 10:42:01] ✅ Dashboard is gezond
+[2026-02-17 10:42:01] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:42:01] ✅ Watchdog check compleet
+[2026-02-17 10:47:13] 🔍 Dashboard watchdog started
+[2026-02-17 10:47:13] ✅ Dashboard is gezond
+[2026-02-17 10:47:13] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:47:13] ✅ Watchdog check compleet
+[2026-02-17 10:52:26] 🔍 Dashboard watchdog started
+[2026-02-17 10:52:26] ✅ Dashboard is gezond
+[2026-02-17 10:52:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:52:26] ✅ Watchdog check compleet
+[2026-02-17 10:57:38] 🔍 Dashboard watchdog started
+[2026-02-17 10:57:38] ✅ Dashboard is gezond
+[2026-02-17 10:57:38] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 10:57:38] ✅ Watchdog check compleet
+[2026-02-17 11:02:45] 🔍 Dashboard watchdog started
+[2026-02-17 11:02:45] ✅ Dashboard is gezond
+[2026-02-17 11:02:45] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:02:45] ✅ Watchdog check compleet
+[2026-02-17 11:07:56] 🔍 Dashboard watchdog started
+[2026-02-17 11:07:56] ✅ Dashboard is gezond
+[2026-02-17 11:07:56] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:07:56] ✅ Watchdog check compleet
+[2026-02-17 11:13:07] 🔍 Dashboard watchdog started
+[2026-02-17 11:13:07] ✅ Dashboard is gezond
+[2026-02-17 11:13:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:13:07] ✅ Watchdog check compleet
+[2026-02-17 11:18:17] 🔍 Dashboard watchdog started
+[2026-02-17 11:18:17] ✅ Dashboard is gezond
+[2026-02-17 11:18:17] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:18:17] ✅ Watchdog check compleet
+[2026-02-17 11:23:32] 🔍 Dashboard watchdog started
+[2026-02-17 11:23:32] ✅ Dashboard is gezond
+[2026-02-17 11:23:32] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:23:32] ✅ Watchdog check compleet
+[2026-02-17 11:28:49] 🔍 Dashboard watchdog started
+[2026-02-17 11:28:49] ✅ Dashboard is gezond
+[2026-02-17 11:28:49] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:28:49] ✅ Watchdog check compleet
+[2026-02-17 11:34:01] 🔍 Dashboard watchdog started
+[2026-02-17 11:34:01] ✅ Dashboard is gezond
+[2026-02-17 11:34:01] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:34:01] ✅ Watchdog check compleet
+[2026-02-17 11:39:13] 🔍 Dashboard watchdog started
+[2026-02-17 11:39:13] ✅ Dashboard is gezond
+[2026-02-17 11:39:13] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:39:13] ✅ Watchdog check compleet
+[2026-02-17 11:44:26] 🔍 Dashboard watchdog started
+[2026-02-17 11:44:26] ✅ Dashboard is gezond
+[2026-02-17 11:44:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:44:26] ✅ Watchdog check compleet
+[2026-02-17 11:49:35] 🔍 Dashboard watchdog started
+[2026-02-17 11:49:35] ✅ Dashboard is gezond
+[2026-02-17 11:49:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:49:35] ✅ Watchdog check compleet
+[2026-02-17 11:54:48] 🔍 Dashboard watchdog started
+[2026-02-17 11:54:48] ✅ Dashboard is gezond
+[2026-02-17 11:54:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 11:54:48] ✅ Watchdog check compleet
+[2026-02-17 12:00:00] 🔍 Dashboard watchdog started
+[2026-02-17 12:00:00] ✅ Dashboard is gezond
+[2026-02-17 12:00:00] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:00:00] ✅ Watchdog check compleet
+[2026-02-17 12:05:25] 🔍 Dashboard watchdog started
+[2026-02-17 12:05:25] ✅ Dashboard is gezond
+[2026-02-17 12:05:25] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:05:25] ✅ Watchdog check compleet
+[2026-02-17 12:10:42] 🔍 Dashboard watchdog started
+[2026-02-17 12:10:42] ✅ Dashboard is gezond
+[2026-02-17 12:10:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:10:42] ✅ Watchdog check compleet
+[2026-02-17 12:15:53] 🔍 Dashboard watchdog started
+[2026-02-17 12:15:53] ✅ Dashboard is gezond
+[2026-02-17 12:15:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:15:53] ✅ Watchdog check compleet
+[2026-02-17 12:21:04] 🔍 Dashboard watchdog started
+[2026-02-17 12:21:04] ✅ Dashboard is gezond
+[2026-02-17 12:21:04] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:21:04] ✅ Watchdog check compleet
+[2026-02-17 12:26:39] 🔍 Dashboard watchdog started
+[2026-02-17 12:26:39] ✅ Dashboard is gezond
+[2026-02-17 12:26:39] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:26:39] ✅ Watchdog check compleet
+[2026-02-17 12:31:51] 🔍 Dashboard watchdog started
+[2026-02-17 12:31:51] ✅ Dashboard is gezond
+[2026-02-17 12:31:51] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:31:51] ✅ Watchdog check compleet
+[2026-02-17 12:37:10] 🔍 Dashboard watchdog started
+[2026-02-17 12:37:10] ✅ Dashboard is gezond
+[2026-02-17 12:37:10] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:37:10] ✅ Watchdog check compleet
+[2026-02-17 12:42:24] 🔍 Dashboard watchdog started
+[2026-02-17 12:42:24] ✅ Dashboard is gezond
+[2026-02-17 12:42:24] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:42:24] ✅ Watchdog check compleet
+[2026-02-17 12:47:35] 🔍 Dashboard watchdog started
+[2026-02-17 12:47:35] ✅ Dashboard is gezond
+[2026-02-17 12:47:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:47:35] ✅ Watchdog check compleet
+[2026-02-17 12:52:55] 🔍 Dashboard watchdog started
+[2026-02-17 12:52:55] ✅ Dashboard is gezond
+[2026-02-17 12:52:55] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:52:55] ✅ Watchdog check compleet
+[2026-02-17 12:58:01] 🔍 Dashboard watchdog started
+[2026-02-17 12:58:01] ✅ Dashboard is gezond
+[2026-02-17 12:58:01] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 12:58:01] ✅ Watchdog check compleet
+[2026-02-17 13:03:17] 🔍 Dashboard watchdog started
+[2026-02-17 13:03:17] ✅ Dashboard is gezond
+[2026-02-17 13:03:17] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:03:17] ✅ Watchdog check compleet
+[2026-02-17 13:08:27] 🔍 Dashboard watchdog started
+[2026-02-17 13:08:27] ✅ Dashboard is gezond
+[2026-02-17 13:08:27] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:08:27] ✅ Watchdog check compleet
+[2026-02-17 13:13:39] 🔍 Dashboard watchdog started
+[2026-02-17 13:13:39] ✅ Dashboard is gezond
+[2026-02-17 13:13:39] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:13:39] ✅ Watchdog check compleet
+[2026-02-17 13:18:47] 🔍 Dashboard watchdog started
+[2026-02-17 13:18:47] ✅ Dashboard is gezond
+[2026-02-17 13:18:47] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:18:47] ✅ Watchdog check compleet
+[2026-02-17 13:24:01] 🔍 Dashboard watchdog started
+[2026-02-17 13:24:01] ✅ Dashboard is gezond
+[2026-02-17 13:24:01] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:24:01] ✅ Watchdog check compleet
+[2026-02-17 13:29:17] 🔍 Dashboard watchdog started
+[2026-02-17 13:29:17] ✅ Dashboard is gezond
+[2026-02-17 13:29:17] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:29:17] ✅ Watchdog check compleet
+[2026-02-17 13:34:32] 🔍 Dashboard watchdog started
+[2026-02-17 13:34:32] ✅ Dashboard is gezond
+[2026-02-17 13:34:32] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:34:32] ✅ Watchdog check compleet
+[2026-02-17 13:39:48] 🔍 Dashboard watchdog started
+[2026-02-17 13:39:48] ✅ Dashboard is gezond
+[2026-02-17 13:39:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:39:48] ✅ Watchdog check compleet
+[2026-02-17 13:45:01] 🔍 Dashboard watchdog started
+[2026-02-17 13:45:01] ✅ Dashboard is gezond
+[2026-02-17 13:45:01] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:45:01] ✅ Watchdog check compleet
+[2026-02-17 13:50:12] 🔍 Dashboard watchdog started
+[2026-02-17 13:50:12] ✅ Dashboard is gezond
+[2026-02-17 13:50:12] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:50:12] ✅ Watchdog check compleet
+[2026-02-17 13:55:23] 🔍 Dashboard watchdog started
+[2026-02-17 13:55:23] ✅ Dashboard is gezond
+[2026-02-17 13:55:23] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 13:55:23] ✅ Watchdog check compleet
+[2026-02-17 14:00:42] 🔍 Dashboard watchdog started
+[2026-02-17 14:00:42] ✅ Dashboard is gezond
+[2026-02-17 14:00:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:00:42] ✅ Watchdog check compleet
+[2026-02-17 14:05:51] 🔍 Dashboard watchdog started
+[2026-02-17 14:05:51] ✅ Dashboard is gezond
+[2026-02-17 14:05:51] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:05:51] ✅ Watchdog check compleet
+[2026-02-17 14:11:03] 🔍 Dashboard watchdog started
+[2026-02-17 14:11:03] ✅ Dashboard is gezond
+[2026-02-17 14:11:03] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:11:03] ✅ Watchdog check compleet
+[2026-02-17 14:16:10] 🔍 Dashboard watchdog started
+[2026-02-17 14:16:10] ✅ Dashboard is gezond
+[2026-02-17 14:16:10] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:16:10] ✅ Watchdog check compleet
+[2026-02-17 14:21:24] 🔍 Dashboard watchdog started
+[2026-02-17 14:21:24] ✅ Dashboard is gezond
+[2026-02-17 14:21:24] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:21:24] ✅ Watchdog check compleet
+[2026-02-17 14:26:31] 🔍 Dashboard watchdog started
+[2026-02-17 14:26:31] ✅ Dashboard is gezond
+[2026-02-17 14:26:31] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:26:31] ✅ Watchdog check compleet
+[2026-02-17 14:31:47] 🔍 Dashboard watchdog started
+[2026-02-17 14:31:47] ✅ Dashboard is gezond
+[2026-02-17 14:31:47] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:31:47] ✅ Watchdog check compleet
+[2026-02-17 14:37:08] 🔍 Dashboard watchdog started
+[2026-02-17 14:37:08] ✅ Dashboard is gezond
+[2026-02-17 14:37:08] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:37:08] ✅ Watchdog check compleet
+[2026-02-17 14:42:26] 🔍 Dashboard watchdog started
+[2026-02-17 14:42:26] ✅ Dashboard is gezond
+[2026-02-17 14:42:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:42:26] ✅ Watchdog check compleet
+[2026-02-17 14:47:37] 🔍 Dashboard watchdog started
+[2026-02-17 14:47:37] ✅ Dashboard is gezond
+[2026-02-17 14:47:37] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:47:37] ✅ Watchdog check compleet
+[2026-02-17 14:52:50] 🔍 Dashboard watchdog started
+[2026-02-17 14:52:50] ✅ Dashboard is gezond
+[2026-02-17 14:52:50] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:52:50] ✅ Watchdog check compleet
+[2026-02-17 14:58:00] 🔍 Dashboard watchdog started
+[2026-02-17 14:58:00] ✅ Dashboard is gezond
+[2026-02-17 14:58:00] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 14:58:00] ✅ Watchdog check compleet
+[2026-02-17 15:03:09] 🔍 Dashboard watchdog started
+[2026-02-17 15:03:09] ✅ Dashboard is gezond
+[2026-02-17 15:03:09] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 15:03:09] ✅ Watchdog check compleet
+[2026-02-17 19:45:42] 🔍 Dashboard watchdog started
+[2026-02-17 19:45:42] ⚠️  PID file bestaat maar proces niet
+[2026-02-17 19:45:42] ⚠️  Dashboard server is niet actief
+[2026-02-17 19:45:42] 🚀 Starting dashboard server...
+[2026-02-17 19:45:46] ✅ Dashboard server is ready (PID: 701)
+[2026-02-17 19:45:46] ✅ Dashboard hersteld - https://dashboard.beinspiredbyus.be/ is weer online
+[2026-02-17 19:45:46] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 19:45:46] ✅ Watchdog check compleet
+[2026-02-17 19:51:02] 🔍 Dashboard watchdog started
+[2026-02-17 19:51:02] ✅ Dashboard is gezond
+[2026-02-17 19:51:02] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 19:51:02] ✅ Watchdog check compleet
+[2026-02-17 19:56:30] 🔍 Dashboard watchdog started
+[2026-02-17 19:56:30] ✅ Dashboard is gezond
+[2026-02-17 19:56:30] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 19:56:30] ✅ Watchdog check compleet
+[2026-02-17 20:01:45] 🔍 Dashboard watchdog started
+[2026-02-17 20:01:45] ✅ Dashboard is gezond
+[2026-02-17 20:01:45] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:01:45] ✅ Watchdog check compleet
+[2026-02-17 20:06:58] 🔍 Dashboard watchdog started
+[2026-02-17 20:06:58] ✅ Dashboard is gezond
+[2026-02-17 20:06:58] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:06:58] ✅ Watchdog check compleet
+[2026-02-17 20:12:22] 🔍 Dashboard watchdog started
+[2026-02-17 20:12:22] ✅ Dashboard is gezond
+[2026-02-17 20:12:22] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:12:22] ✅ Watchdog check compleet
+[2026-02-17 20:17:41] 🔍 Dashboard watchdog started
+[2026-02-17 20:17:41] ✅ Dashboard is gezond
+[2026-02-17 20:17:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:17:41] ✅ Watchdog check compleet
+[2026-02-17 20:22:53] 🔍 Dashboard watchdog started
+[2026-02-17 20:22:53] ✅ Dashboard is gezond
+[2026-02-17 20:22:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:22:53] ✅ Watchdog check compleet
+[2026-02-17 20:28:14] 🔍 Dashboard watchdog started
+[2026-02-17 20:28:14] ✅ Dashboard is gezond
+[2026-02-17 20:28:14] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:28:14] ✅ Watchdog check compleet
+[2026-02-17 20:33:26] 🔍 Dashboard watchdog started
+[2026-02-17 20:33:26] ✅ Dashboard is gezond
+[2026-02-17 20:33:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:33:26] ✅ Watchdog check compleet
+[2026-02-17 20:38:35] 🔍 Dashboard watchdog started
+[2026-02-17 20:38:35] ✅ Dashboard is gezond
+[2026-02-17 20:38:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:38:35] ✅ Watchdog check compleet
+[2026-02-17 20:43:44] 🔍 Dashboard watchdog started
+[2026-02-17 20:43:44] ✅ Dashboard is gezond
+[2026-02-17 20:43:44] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:43:44] ✅ Watchdog check compleet
+[2026-02-17 20:49:13] 🔍 Dashboard watchdog started
+[2026-02-17 20:49:13] ✅ Dashboard is gezond
+[2026-02-17 20:49:13] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:49:13] ✅ Watchdog check compleet
+[2026-02-17 20:54:27] 🔍 Dashboard watchdog started
+[2026-02-17 20:54:27] ✅ Dashboard is gezond
+[2026-02-17 20:54:27] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:54:27] ✅ Watchdog check compleet
+[2026-02-17 20:59:35] 🔍 Dashboard watchdog started
+[2026-02-17 20:59:35] ✅ Dashboard is gezond
+[2026-02-17 20:59:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 20:59:35] ✅ Watchdog check compleet
+[2026-02-17 21:04:42] 🔍 Dashboard watchdog started
+[2026-02-17 21:04:42] ✅ Dashboard is gezond
+[2026-02-17 21:04:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:04:42] ✅ Watchdog check compleet
+[2026-02-17 21:10:02] 🔍 Dashboard watchdog started
+[2026-02-17 21:10:02] ✅ Dashboard is gezond
+[2026-02-17 21:10:02] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:10:02] ✅ Watchdog check compleet
+[2026-02-17 21:15:21] 🔍 Dashboard watchdog started
+[2026-02-17 21:15:21] ✅ Dashboard is gezond
+[2026-02-17 21:15:21] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:15:21] ✅ Watchdog check compleet
+[2026-02-17 21:20:40] 🔍 Dashboard watchdog started
+[2026-02-17 21:20:40] ✅ Dashboard is gezond
+[2026-02-17 21:20:40] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:20:40] ✅ Watchdog check compleet
+[2026-02-17 21:25:57] 🔍 Dashboard watchdog started
+[2026-02-17 21:25:57] ✅ Dashboard is gezond
+[2026-02-17 21:25:57] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:25:57] ✅ Watchdog check compleet
+[2026-02-17 21:31:06] 🔍 Dashboard watchdog started
+[2026-02-17 21:31:06] ✅ Dashboard is gezond
+[2026-02-17 21:31:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:31:06] ✅ Watchdog check compleet
+[2026-02-17 21:36:29] 🔍 Dashboard watchdog started
+[2026-02-17 21:36:29] ✅ Dashboard is gezond
+[2026-02-17 21:36:29] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:36:29] ✅ Watchdog check compleet
+[2026-02-17 21:41:50] 🔍 Dashboard watchdog started
+[2026-02-17 21:41:50] ✅ Dashboard is gezond
+[2026-02-17 21:41:50] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:41:50] ✅ Watchdog check compleet
+[2026-02-17 21:47:07] 🔍 Dashboard watchdog started
+[2026-02-17 21:47:07] ✅ Dashboard is gezond
+[2026-02-17 21:47:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:47:07] ✅ Watchdog check compleet
+[2026-02-17 21:52:19] 🔍 Dashboard watchdog started
+[2026-02-17 21:52:19] ✅ Dashboard is gezond
+[2026-02-17 21:52:19] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:52:19] ✅ Watchdog check compleet
+[2026-02-17 21:57:26] 🔍 Dashboard watchdog started
+[2026-02-17 21:57:26] ✅ Dashboard is gezond
+[2026-02-17 21:57:26] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 21:57:26] ✅ Watchdog check compleet
+[2026-02-17 22:02:36] 🔍 Dashboard watchdog started
+[2026-02-17 22:02:36] ✅ Dashboard is gezond
+[2026-02-17 22:02:36] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:02:36] ✅ Watchdog check compleet
+[2026-02-17 22:07:53] 🔍 Dashboard watchdog started
+[2026-02-17 22:07:53] ✅ Dashboard is gezond
+[2026-02-17 22:07:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:07:53] ✅ Watchdog check compleet
+[2026-02-17 22:13:03] 🔍 Dashboard watchdog started
+[2026-02-17 22:13:03] ✅ Dashboard is gezond
+[2026-02-17 22:13:03] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:13:03] ✅ Watchdog check compleet
+[2026-02-17 22:18:13] 🔍 Dashboard watchdog started
+[2026-02-17 22:18:13] ✅ Dashboard is gezond
+[2026-02-17 22:18:13] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:18:13] ✅ Watchdog check compleet
+[2026-02-17 22:23:31] 🔍 Dashboard watchdog started
+[2026-02-17 22:23:31] ✅ Dashboard is gezond
+[2026-02-17 22:23:31] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:23:31] ✅ Watchdog check compleet
+[2026-02-17 22:28:38] 🔍 Dashboard watchdog started
+[2026-02-17 22:28:38] ✅ Dashboard is gezond
+[2026-02-17 22:28:38] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:28:38] ✅ Watchdog check compleet
+[2026-02-17 22:33:48] 🔍 Dashboard watchdog started
+[2026-02-17 22:33:48] ✅ Dashboard is gezond
+[2026-02-17 22:33:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:33:48] ✅ Watchdog check compleet
+[2026-02-17 22:38:58] 🔍 Dashboard watchdog started
+[2026-02-17 22:38:58] ✅ Dashboard is gezond
+[2026-02-17 22:38:58] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:38:58] ✅ Watchdog check compleet
+[2026-02-17 22:44:11] 🔍 Dashboard watchdog started
+[2026-02-17 22:44:12] ✅ Dashboard is gezond
+[2026-02-17 22:44:12] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:44:12] ✅ Watchdog check compleet
+[2026-02-17 22:49:27] 🔍 Dashboard watchdog started
+[2026-02-17 22:49:27] ✅ Dashboard is gezond
+[2026-02-17 22:49:27] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:49:27] ✅ Watchdog check compleet
+[2026-02-17 22:55:06] 🔍 Dashboard watchdog started
+[2026-02-17 22:55:06] ✅ Dashboard is gezond
+[2026-02-17 22:55:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 22:55:06] ✅ Watchdog check compleet
+[2026-02-17 23:00:20] 🔍 Dashboard watchdog started
+[2026-02-17 23:00:20] ✅ Dashboard is gezond
+[2026-02-17 23:00:20] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:00:20] ✅ Watchdog check compleet
+[2026-02-17 23:05:34] 🔍 Dashboard watchdog started
+[2026-02-17 23:05:34] ✅ Dashboard is gezond
+[2026-02-17 23:05:34] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:05:34] ✅ Watchdog check compleet
+[2026-02-17 23:10:44] 🔍 Dashboard watchdog started
+[2026-02-17 23:10:44] ✅ Dashboard is gezond
+[2026-02-17 23:10:44] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:10:44] ✅ Watchdog check compleet
+[2026-02-17 23:15:57] 🔍 Dashboard watchdog started
+[2026-02-17 23:15:57] ✅ Dashboard is gezond
+[2026-02-17 23:15:57] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:15:57] ✅ Watchdog check compleet
+[2026-02-17 23:21:12] 🔍 Dashboard watchdog started
+[2026-02-17 23:21:12] ✅ Dashboard is gezond
+[2026-02-17 23:21:12] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:21:12] ✅ Watchdog check compleet
+[2026-02-17 23:26:23] 🔍 Dashboard watchdog started
+[2026-02-17 23:26:23] ✅ Dashboard is gezond
+[2026-02-17 23:26:23] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:26:23] ✅ Watchdog check compleet
+[2026-02-17 23:31:35] 🔍 Dashboard watchdog started
+[2026-02-17 23:31:35] ✅ Dashboard is gezond
+[2026-02-17 23:31:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:31:35] ✅ Watchdog check compleet
+[2026-02-17 23:36:57] 🔍 Dashboard watchdog started
+[2026-02-17 23:36:57] ✅ Dashboard is gezond
+[2026-02-17 23:36:57] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:36:57] ✅ Watchdog check compleet
+[2026-02-17 23:42:07] 🔍 Dashboard watchdog started
+[2026-02-17 23:42:07] ✅ Dashboard is gezond
+[2026-02-17 23:42:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:42:07] ✅ Watchdog check compleet
+[2026-02-17 23:47:25] 🔍 Dashboard watchdog started
+[2026-02-17 23:47:25] ✅ Dashboard is gezond
+[2026-02-17 23:47:25] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:47:25] ✅ Watchdog check compleet
+[2026-02-17 23:52:40] 🔍 Dashboard watchdog started
+[2026-02-17 23:52:40] ✅ Dashboard is gezond
+[2026-02-17 23:52:40] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:52:40] ✅ Watchdog check compleet
+[2026-02-17 23:57:59] 🔍 Dashboard watchdog started
+[2026-02-17 23:57:59] ✅ Dashboard is gezond
+[2026-02-17 23:57:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-17 23:57:59] ✅ Watchdog check compleet
+[2026-02-18 00:03:11] 🔍 Dashboard watchdog started
+[2026-02-18 00:03:11] ✅ Dashboard is gezond
+[2026-02-18 00:03:11] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:03:11] ✅ Watchdog check compleet
+[2026-02-18 00:08:22] 🔍 Dashboard watchdog started
+[2026-02-18 00:08:22] ✅ Dashboard is gezond
+[2026-02-18 00:08:22] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:08:22] ✅ Watchdog check compleet
+[2026-02-18 00:13:37] 🔍 Dashboard watchdog started
+[2026-02-18 00:13:37] ✅ Dashboard is gezond
+[2026-02-18 00:13:37] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:13:37] ✅ Watchdog check compleet
+[2026-02-18 00:18:41] 🔍 Dashboard watchdog started
+[2026-02-18 00:18:41] ✅ Dashboard is gezond
+[2026-02-18 00:18:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:18:41] ✅ Watchdog check compleet
+[2026-02-18 00:23:51] 🔍 Dashboard watchdog started
+[2026-02-18 00:23:51] ✅ Dashboard is gezond
+[2026-02-18 00:23:51] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:23:51] ✅ Watchdog check compleet
+[2026-02-18 00:29:07] 🔍 Dashboard watchdog started
+[2026-02-18 00:29:07] ✅ Dashboard is gezond
+[2026-02-18 00:29:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:29:07] ✅ Watchdog check compleet
+[2026-02-18 00:34:19] 🔍 Dashboard watchdog started
+[2026-02-18 00:34:19] ✅ Dashboard is gezond
+[2026-02-18 00:34:19] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:34:19] ✅ Watchdog check compleet
+[2026-02-18 00:39:28] 🔍 Dashboard watchdog started
+[2026-02-18 00:39:28] ✅ Dashboard is gezond
+[2026-02-18 00:39:28] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:39:28] ✅ Watchdog check compleet
+[2026-02-18 00:44:43] 🔍 Dashboard watchdog started
+[2026-02-18 00:44:43] ✅ Dashboard is gezond
+[2026-02-18 00:44:43] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:44:43] ✅ Watchdog check compleet
+[2026-02-18 00:49:53] 🔍 Dashboard watchdog started
+[2026-02-18 00:49:53] ✅ Dashboard is gezond
+[2026-02-18 00:49:53] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:49:53] ✅ Watchdog check compleet
+[2026-02-18 00:55:05] 🔍 Dashboard watchdog started
+[2026-02-18 00:55:05] ✅ Dashboard is gezond
+[2026-02-18 00:55:05] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 00:55:05] ✅ Watchdog check compleet
+[2026-02-18 01:00:32] 🔍 Dashboard watchdog started
+[2026-02-18 01:00:32] ✅ Dashboard is gezond
+[2026-02-18 01:00:32] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:00:32] ✅ Watchdog check compleet
+[2026-02-18 01:05:46] 🔍 Dashboard watchdog started
+[2026-02-18 01:05:46] ✅ Dashboard is gezond
+[2026-02-18 01:05:46] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:05:46] ✅ Watchdog check compleet
+[2026-02-18 01:10:59] 🔍 Dashboard watchdog started
+[2026-02-18 01:10:59] ✅ Dashboard is gezond
+[2026-02-18 01:10:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:10:59] ✅ Watchdog check compleet
+[2026-02-18 01:16:10] 🔍 Dashboard watchdog started
+[2026-02-18 01:16:10] ✅ Dashboard is gezond
+[2026-02-18 01:16:10] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:16:10] ✅ Watchdog check compleet
+[2026-02-18 01:21:21] 🔍 Dashboard watchdog started
+[2026-02-18 01:21:21] ✅ Dashboard is gezond
+[2026-02-18 01:21:21] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:21:21] ✅ Watchdog check compleet
+[2026-02-18 01:26:30] 🔍 Dashboard watchdog started
+[2026-02-18 01:26:30] ✅ Dashboard is gezond
+[2026-02-18 01:26:30] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:26:30] ✅ Watchdog check compleet
+[2026-02-18 01:31:37] 🔍 Dashboard watchdog started
+[2026-02-18 01:31:37] ✅ Dashboard is gezond
+[2026-02-18 01:31:37] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:31:37] ✅ Watchdog check compleet
+[2026-02-18 01:36:50] 🔍 Dashboard watchdog started
+[2026-02-18 01:36:50] ✅ Dashboard is gezond
+[2026-02-18 01:36:50] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:36:50] ✅ Watchdog check compleet
+[2026-02-18 01:42:03] 🔍 Dashboard watchdog started
+[2026-02-18 01:42:03] ✅ Dashboard is gezond
+[2026-02-18 01:42:03] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:42:03] ✅ Watchdog check compleet
+[2026-02-18 01:47:23] 🔍 Dashboard watchdog started
+[2026-02-18 01:47:23] ✅ Dashboard is gezond
+[2026-02-18 01:47:23] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:47:23] ✅ Watchdog check compleet
+[2026-02-18 01:52:30] 🔍 Dashboard watchdog started
+[2026-02-18 01:52:30] ✅ Dashboard is gezond
+[2026-02-18 01:52:30] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:52:30] ✅ Watchdog check compleet
+[2026-02-18 01:57:41] 🔍 Dashboard watchdog started
+[2026-02-18 01:57:41] ✅ Dashboard is gezond
+[2026-02-18 01:57:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 01:57:41] ✅ Watchdog check compleet
+[2026-02-18 02:02:51] 🔍 Dashboard watchdog started
+[2026-02-18 02:02:51] ✅ Dashboard is gezond
+[2026-02-18 02:02:51] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:02:51] ✅ Watchdog check compleet
+[2026-02-18 02:08:02] 🔍 Dashboard watchdog started
+[2026-02-18 02:08:02] ✅ Dashboard is gezond
+[2026-02-18 02:08:02] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:08:02] ✅ Watchdog check compleet
+[2026-02-18 02:13:13] 🔍 Dashboard watchdog started
+[2026-02-18 02:13:13] ✅ Dashboard is gezond
+[2026-02-18 02:13:13] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:13:13] ✅ Watchdog check compleet
+[2026-02-18 02:18:23] 🔍 Dashboard watchdog started
+[2026-02-18 02:18:23] ✅ Dashboard is gezond
+[2026-02-18 02:18:23] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:18:23] ✅ Watchdog check compleet
+[2026-02-18 02:23:41] 🔍 Dashboard watchdog started
+[2026-02-18 02:23:41] ✅ Dashboard is gezond
+[2026-02-18 02:23:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:23:41] ✅ Watchdog check compleet
+[2026-02-18 02:28:48] 🔍 Dashboard watchdog started
+[2026-02-18 02:28:49] ✅ Dashboard is gezond
+[2026-02-18 02:28:49] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:28:49] ✅ Watchdog check compleet
+[2026-02-18 02:33:59] 🔍 Dashboard watchdog started
+[2026-02-18 02:33:59] ✅ Dashboard is gezond
+[2026-02-18 02:33:59] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:33:59] ✅ Watchdog check compleet
+[2026-02-18 02:39:12] 🔍 Dashboard watchdog started
+[2026-02-18 02:39:12] ✅ Dashboard is gezond
+[2026-02-18 02:39:12] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:39:12] ✅ Watchdog check compleet
+[2026-02-18 02:44:31] 🔍 Dashboard watchdog started
+[2026-02-18 02:44:31] ✅ Dashboard is gezond
+[2026-02-18 02:44:31] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:44:31] ✅ Watchdog check compleet
+[2026-02-18 02:50:04] 🔍 Dashboard watchdog started
+[2026-02-18 02:50:04] ✅ Dashboard is gezond
+[2026-02-18 02:50:04] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:50:04] ✅ Watchdog check compleet
+[2026-02-18 02:55:14] 🔍 Dashboard watchdog started
+[2026-02-18 02:55:14] ✅ Dashboard is gezond
+[2026-02-18 02:55:14] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 02:55:14] ✅ Watchdog check compleet
+[2026-02-18 03:00:30] 🔍 Dashboard watchdog started
+[2026-02-18 03:00:30] ✅ Dashboard is gezond
+[2026-02-18 03:00:30] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:00:30] ✅ Watchdog check compleet
+[2026-02-18 03:05:47] 🔍 Dashboard watchdog started
+[2026-02-18 03:05:47] ✅ Dashboard is gezond
+[2026-02-18 03:05:47] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:05:47] ✅ Watchdog check compleet
+[2026-02-18 03:10:57] 🔍 Dashboard watchdog started
+[2026-02-18 03:10:57] ✅ Dashboard is gezond
+[2026-02-18 03:10:57] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:10:57] ✅ Watchdog check compleet
+[2026-02-18 03:16:11] 🔍 Dashboard watchdog started
+[2026-02-18 03:16:11] ✅ Dashboard is gezond
+[2026-02-18 03:16:11] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:16:11] ✅ Watchdog check compleet
+[2026-02-18 03:21:36] 🔍 Dashboard watchdog started
+[2026-02-18 03:21:36] ✅ Dashboard is gezond
+[2026-02-18 03:21:36] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:21:36] ✅ Watchdog check compleet
+[2026-02-18 03:26:45] 🔍 Dashboard watchdog started
+[2026-02-18 03:26:45] ✅ Dashboard is gezond
+[2026-02-18 03:26:45] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:26:45] ✅ Watchdog check compleet
+[2026-02-18 03:32:06] 🔍 Dashboard watchdog started
+[2026-02-18 03:32:06] ✅ Dashboard is gezond
+[2026-02-18 03:32:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:32:06] ✅ Watchdog check compleet
+[2026-02-18 03:37:20] 🔍 Dashboard watchdog started
+[2026-02-18 03:37:20] ✅ Dashboard is gezond
+[2026-02-18 03:37:20] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:37:20] ✅ Watchdog check compleet
+[2026-02-18 03:42:28] 🔍 Dashboard watchdog started
+[2026-02-18 03:42:28] ✅ Dashboard is gezond
+[2026-02-18 03:42:28] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:42:28] ✅ Watchdog check compleet
+[2026-02-18 03:47:35] 🔍 Dashboard watchdog started
+[2026-02-18 03:47:35] ✅ Dashboard is gezond
+[2026-02-18 03:47:35] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:47:35] ✅ Watchdog check compleet
+[2026-02-18 03:52:51] 🔍 Dashboard watchdog started
+[2026-02-18 03:52:51] ✅ Dashboard is gezond
+[2026-02-18 03:52:51] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:52:51] ✅ Watchdog check compleet
+[2026-02-18 03:58:08] 🔍 Dashboard watchdog started
+[2026-02-18 03:58:08] ✅ Dashboard is gezond
+[2026-02-18 03:58:08] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 03:58:08] ✅ Watchdog check compleet
+[2026-02-18 04:03:17] 🔍 Dashboard watchdog started
+[2026-02-18 04:03:17] ✅ Dashboard is gezond
+[2026-02-18 04:03:17] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:03:17] ✅ Watchdog check compleet
+[2026-02-18 04:08:34] 🔍 Dashboard watchdog started
+[2026-02-18 04:08:34] ✅ Dashboard is gezond
+[2026-02-18 04:08:34] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:08:34] ✅ Watchdog check compleet
+[2026-02-18 04:13:46] 🔍 Dashboard watchdog started
+[2026-02-18 04:13:46] ✅ Dashboard is gezond
+[2026-02-18 04:13:46] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:13:46] ✅ Watchdog check compleet
+[2026-02-18 04:19:02] 🔍 Dashboard watchdog started
+[2026-02-18 04:19:02] ✅ Dashboard is gezond
+[2026-02-18 04:19:02] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:19:02] ✅ Watchdog check compleet
+[2026-02-18 04:19:06] 🔍 Dashboard watchdog started
+[2026-02-18 04:19:06] ✅ Dashboard is gezond
+[2026-02-18 04:19:06] ✅ Watchdog check compleet
+[2026-02-18 04:24:21] 🔍 Dashboard watchdog started
+[2026-02-18 04:24:21] ✅ Dashboard is gezond
+[2026-02-18 04:24:21] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:24:21] ✅ Watchdog check compleet
+[2026-02-18 04:29:30] 🔍 Dashboard watchdog started
+[2026-02-18 04:29:30] ✅ Dashboard is gezond
+[2026-02-18 04:29:30] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:29:30] ✅ Watchdog check compleet
+[2026-02-18 04:34:44] 🔍 Dashboard watchdog started
+[2026-02-18 04:34:44] ✅ Dashboard is gezond
+[2026-02-18 04:34:44] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:34:44] ✅ Watchdog check compleet
+[2026-02-18 04:39:52] 🔍 Dashboard watchdog started
+[2026-02-18 04:39:52] ✅ Dashboard is gezond
+[2026-02-18 04:39:52] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:39:52] ✅ Watchdog check compleet
+[2026-02-18 04:45:06] 🔍 Dashboard watchdog started
+[2026-02-18 04:45:06] ✅ Dashboard is gezond
+[2026-02-18 04:45:06] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:45:06] ✅ Watchdog check compleet
+[2026-02-18 04:50:27] 🔍 Dashboard watchdog started
+[2026-02-18 04:50:27] ✅ Dashboard is gezond
+[2026-02-18 04:50:27] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:50:27] ✅ Watchdog check compleet
+[2026-02-18 04:55:41] 🔍 Dashboard watchdog started
+[2026-02-18 04:55:42] ✅ Dashboard is gezond
+[2026-02-18 04:55:42] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 04:55:42] ✅ Watchdog check compleet
+[2026-02-18 05:00:48] 🔍 Dashboard watchdog started
+[2026-02-18 05:00:48] ✅ Dashboard is gezond
+[2026-02-18 05:00:48] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:00:48] ✅ Watchdog check compleet
+[2026-02-18 05:06:00] 🔍 Dashboard watchdog started
+[2026-02-18 05:06:00] ✅ Dashboard is gezond
+[2026-02-18 05:06:00] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:06:00] ✅ Watchdog check compleet
+[2026-02-18 05:11:11] 🔍 Dashboard watchdog started
+[2026-02-18 05:11:11] ✅ Dashboard is gezond
+[2026-02-18 05:11:11] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:11:11] ✅ Watchdog check compleet
+[2026-02-18 05:16:18] 🔍 Dashboard watchdog started
+[2026-02-18 05:16:18] ✅ Dashboard is gezond
+[2026-02-18 05:16:18] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:16:18] ✅ Watchdog check compleet
+[2026-02-18 05:21:34] 🔍 Dashboard watchdog started
+[2026-02-18 05:21:34] ✅ Dashboard is gezond
+[2026-02-18 05:21:34] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:21:34] ✅ Watchdog check compleet
+[2026-02-18 05:26:41] 🔍 Dashboard watchdog started
+[2026-02-18 05:26:41] ✅ Dashboard is gezond
+[2026-02-18 05:26:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:26:41] ✅ Watchdog check compleet
+[2026-02-18 05:32:12] 🔍 Dashboard watchdog started
+[2026-02-18 05:32:12] ✅ Dashboard is gezond
+[2026-02-18 05:32:12] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:32:12] ✅ Watchdog check compleet
+[2026-02-18 05:37:19] 🔍 Dashboard watchdog started
+[2026-02-18 05:37:19] ✅ Dashboard is gezond
+[2026-02-18 05:37:19] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:37:19] ✅ Watchdog check compleet
+[2026-02-18 05:42:33] 🔍 Dashboard watchdog started
+[2026-02-18 05:42:33] ✅ Dashboard is gezond
+[2026-02-18 05:42:33] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:42:33] ✅ Watchdog check compleet
+[2026-02-18 05:47:50] 🔍 Dashboard watchdog started
+[2026-02-18 05:47:50] ✅ Dashboard is gezond
+[2026-02-18 05:47:50] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:47:50] ✅ Watchdog check compleet
+[2026-02-18 05:53:07] 🔍 Dashboard watchdog started
+[2026-02-18 05:53:07] ✅ Dashboard is gezond
+[2026-02-18 05:53:07] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:53:07] ✅ Watchdog check compleet
+[2026-02-18 05:58:16] 🔍 Dashboard watchdog started
+[2026-02-18 05:58:16] ✅ Dashboard is gezond
+[2026-02-18 05:58:16] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 05:58:16] ✅ Watchdog check compleet
+[2026-02-18 06:03:29] 🔍 Dashboard watchdog started
+[2026-02-18 06:03:29] ✅ Dashboard is gezond
+[2026-02-18 06:03:29] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:03:29] ✅ Watchdog check compleet
+[2026-02-18 06:08:40] 🔍 Dashboard watchdog started
+[2026-02-18 06:08:40] ✅ Dashboard is gezond
+[2026-02-18 06:08:41] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:08:41] ✅ Watchdog check compleet
+[2026-02-18 06:13:55] 🔍 Dashboard watchdog started
+[2026-02-18 06:13:55] ✅ Dashboard is gezond
+[2026-02-18 06:13:55] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:13:55] ✅ Watchdog check compleet
+[2026-02-18 06:19:08] 🔍 Dashboard watchdog started
+[2026-02-18 06:19:08] ✅ Dashboard is gezond
+[2026-02-18 06:19:08] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:19:08] ✅ Watchdog check compleet
+[2026-02-18 06:24:15] 🔍 Dashboard watchdog started
+[2026-02-18 06:24:15] ✅ Dashboard is gezond
+[2026-02-18 06:24:15] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:24:15] ✅ Watchdog check compleet
+[2026-02-18 06:29:28] 🔍 Dashboard watchdog started
+[2026-02-18 06:29:28] ✅ Dashboard is gezond
+[2026-02-18 06:29:28] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:29:28] ✅ Watchdog check compleet
+[2026-02-18 06:34:46] 🔍 Dashboard watchdog started
+[2026-02-18 06:34:46] ✅ Dashboard is gezond
+[2026-02-18 06:34:46] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:34:46] ✅ Watchdog check compleet
+[2026-02-18 06:39:58] 🔍 Dashboard watchdog started
+[2026-02-18 06:39:58] ✅ Dashboard is gezond
+[2026-02-18 06:39:58] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:39:58] ✅ Watchdog check compleet
+[2026-02-18 06:45:10] 🔍 Dashboard watchdog started
+[2026-02-18 06:45:10] ✅ Dashboard is gezond
+[2026-02-18 06:45:10] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:45:10] ✅ Watchdog check compleet
+[2026-02-18 06:50:29] 🔍 Dashboard watchdog started
+[2026-02-18 06:50:29] ✅ Dashboard is gezond
+[2026-02-18 06:50:29] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:50:29] ✅ Watchdog check compleet
+[2026-02-18 06:55:39] 🔍 Dashboard watchdog started
+[2026-02-18 06:55:39] ✅ Dashboard is gezond
+[2026-02-18 06:55:39] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 06:55:39] ✅ Watchdog check compleet
+[2026-02-18 07:02:38] 🔍 Dashboard watchdog started
+[2026-02-18 07:02:38] ✅ Dashboard is gezond
+[2026-02-18 07:02:38] ⚠️  Cloudflare tunnel is niet actief - mogelijk probleem met DNS
+[2026-02-18 07:02:38] ✅ Watchdog check compleet
+[2026-02-18 07:07:50] ✅ Dashboard is gezond
+[2026-02-18 07:07:50] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 07:07:50] ✅ Watchdog check compleet
+[2026-02-18 07:12:54] ✅ Dashboard is gezond
+[2026-02-18 07:12:54] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 07:12:54] ✅ Watchdog check compleet
+[2026-02-18 07:17:57] ✅ Dashboard is gezond
+[2026-02-18 07:17:57] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 07:17:57] ✅ Watchdog check compleet
+[2026-02-18 07:23:02] ✅ Dashboard is gezond
+[2026-02-18 07:23:02] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 07:23:02] ✅ Watchdog check compleet
+[2026-02-18 12:02:59] ⚠️  PID file bestaat maar proces niet
+[2026-02-18 12:02:59] ⚠️  Dashboard server is niet actief
+[2026-02-18 12:02:59] 🚀 Starting dashboard server...
+[2026-02-18 12:03:03] ✅ Dashboard server is ready (PID: 59)
+[2026-02-18 12:03:03] ✅ Dashboard hersteld
+[2026-02-18 12:03:03] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:03:03] ✅ Watchdog check compleet
+[2026-02-18 12:08:12] ✅ Dashboard is gezond
+[2026-02-18 12:08:12] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:08:12] ✅ Watchdog check compleet
+[2026-02-18 12:13:16] ✅ Dashboard is gezond
+[2026-02-18 12:13:16] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:13:16] ✅ Watchdog check compleet
+[2026-02-18 12:18:19] ✅ Dashboard is gezond
+[2026-02-18 12:18:19] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:18:19] ✅ Watchdog check compleet
+[2026-02-18 12:23:22] ✅ Dashboard is gezond
+[2026-02-18 12:23:23] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:23:23] ✅ Watchdog check compleet
+[2026-02-18 12:28:27] ✅ Dashboard is gezond
+[2026-02-18 12:28:27] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:28:27] ✅ Watchdog check compleet
+[2026-02-18 12:33:30] ✅ Dashboard is gezond
+[2026-02-18 12:33:30] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:33:30] ✅ Watchdog check compleet
+[2026-02-18 12:38:36] ✅ Dashboard is gezond
+[2026-02-18 12:38:36] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:38:36] ✅ Watchdog check compleet
+[2026-02-18 12:43:40] ✅ Dashboard is gezond
+[2026-02-18 12:43:40] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:43:40] ✅ Watchdog check compleet
+[2026-02-18 12:48:44] ✅ Dashboard is gezond
+[2026-02-18 12:48:44] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:48:44] ✅ Watchdog check compleet
+[2026-02-18 12:53:48] ✅ Dashboard is gezond
+[2026-02-18 12:53:48] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:53:48] ✅ Watchdog check compleet
+[2026-02-18 12:58:52] ✅ Dashboard is gezond
+[2026-02-18 12:58:52] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:58:52] ✅ Watchdog check compleet
+[2026-02-18 12:59:12] ⚠️  PID file bestaat maar proces niet
+[2026-02-18 12:59:12] ⚠️  Dashboard server is niet actief
+[2026-02-18 12:59:12] 🚀 Starting dashboard server...
+[2026-02-18 12:59:16] ✅ Dashboard server is ready (PID: 662)
+[2026-02-18 12:59:16] ✅ Dashboard hersteld
+[2026-02-18 12:59:16] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 12:59:16] ✅ Watchdog check compleet
+[2026-02-18 13:03:57] ✅ Dashboard is gezond
+[2026-02-18 13:03:57] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:03:57] ✅ Watchdog check compleet
+[2026-02-18 13:09:00] ✅ Dashboard is gezond
+[2026-02-18 13:09:00] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:09:00] ✅ Watchdog check compleet
+[2026-02-18 13:14:04] ✅ Dashboard is gezond
+[2026-02-18 13:14:04] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:14:04] ✅ Watchdog check compleet
+[2026-02-18 13:19:07] ✅ Dashboard is gezond
+[2026-02-18 13:19:08] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:19:08] ✅ Watchdog check compleet
+[2026-02-18 13:24:13] ✅ Dashboard is gezond
+[2026-02-18 13:24:13] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:24:13] ✅ Watchdog check compleet
+[2026-02-18 13:29:18] ✅ Dashboard is gezond
+[2026-02-18 13:29:18] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:29:18] ✅ Watchdog check compleet
+[2026-02-18 13:34:25] ✅ Dashboard is gezond
+[2026-02-18 13:34:25] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:34:25] ✅ Watchdog check compleet
+[2026-02-18 13:39:29] ✅ Dashboard is gezond
+[2026-02-18 13:39:29] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:39:29] ✅ Watchdog check compleet
+[2026-02-18 13:44:33] ✅ Dashboard is gezond
+[2026-02-18 13:44:33] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:44:33] ✅ Watchdog check compleet
+[2026-02-18 13:49:42] ✅ Dashboard is gezond
+[2026-02-18 13:49:42] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:49:42] ✅ Watchdog check compleet
+[2026-02-18 13:54:46] ✅ Dashboard is gezond
+[2026-02-18 13:54:46] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:54:46] ✅ Watchdog check compleet
+[2026-02-18 13:59:50] ✅ Dashboard is gezond
+[2026-02-18 13:59:50] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 13:59:50] ✅ Watchdog check compleet
+[2026-02-18 14:04:56] ✅ Dashboard is gezond
+[2026-02-18 14:04:56] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:04:56] ✅ Watchdog check compleet
+[2026-02-18 14:10:00] ✅ Dashboard is gezond
+[2026-02-18 14:10:00] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:10:00] ✅ Watchdog check compleet
+[2026-02-18 14:15:05] ✅ Dashboard is gezond
+[2026-02-18 14:15:05] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:15:05] ✅ Watchdog check compleet
+[2026-02-18 14:20:10] ✅ Dashboard is gezond
+[2026-02-18 14:20:10] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:20:10] ✅ Watchdog check compleet
+[2026-02-18 14:25:17] ✅ Dashboard is gezond
+[2026-02-18 14:25:17] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:25:17] ✅ Watchdog check compleet
+[2026-02-18 14:30:24] ✅ Dashboard is gezond
+[2026-02-18 14:30:24] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:30:24] ✅ Watchdog check compleet
+[2026-02-18 14:35:28] ✅ Dashboard is gezond
+[2026-02-18 14:35:28] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:35:28] ✅ Watchdog check compleet
+[2026-02-18 14:40:35] ✅ Dashboard is gezond
+[2026-02-18 14:40:36] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:40:36] ✅ Watchdog check compleet
+[2026-02-18 14:45:40] ✅ Dashboard is gezond
+[2026-02-18 14:45:40] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:45:40] ✅ Watchdog check compleet
+[2026-02-18 14:50:43] ✅ Dashboard is gezond
+[2026-02-18 14:50:43] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:50:43] ✅ Watchdog check compleet
+[2026-02-18 14:55:47] ✅ Dashboard is gezond
+[2026-02-18 14:55:47] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 14:55:47] ✅ Watchdog check compleet
+[2026-02-18 15:00:50] ✅ Dashboard is gezond
+[2026-02-18 15:00:50] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:00:50] ✅ Watchdog check compleet
+[2026-02-18 15:05:58] ✅ Dashboard is gezond
+[2026-02-18 15:05:58] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:05:58] ✅ Watchdog check compleet
+[2026-02-18 15:11:05] ✅ Dashboard is gezond
+[2026-02-18 15:11:05] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:11:05] ✅ Watchdog check compleet
+[2026-02-18 15:16:09] ✅ Dashboard is gezond
+[2026-02-18 15:16:09] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:16:09] ✅ Watchdog check compleet
+[2026-02-18 15:21:16] ✅ Dashboard is gezond
+[2026-02-18 15:21:16] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:21:16] ✅ Watchdog check compleet
+[2026-02-18 15:26:20] ✅ Dashboard is gezond
+[2026-02-18 15:26:20] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:26:20] ✅ Watchdog check compleet
+[2026-02-18 15:31:31] ✅ Dashboard is gezond
+[2026-02-18 15:31:31] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:31:31] ✅ Watchdog check compleet
+[2026-02-18 15:36:33] ✅ Dashboard is gezond
+[2026-02-18 15:36:33] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:36:33] ✅ Watchdog check compleet
+[2026-02-18 15:41:38] ✅ Dashboard is gezond
+[2026-02-18 15:41:38] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:41:38] ✅ Watchdog check compleet
+[2026-02-18 15:46:42] ✅ Dashboard is gezond
+[2026-02-18 15:46:42] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:46:42] ✅ Watchdog check compleet
+[2026-02-18 15:51:47] ✅ Dashboard is gezond
+[2026-02-18 15:51:47] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:51:47] ✅ Watchdog check compleet
+[2026-02-18 15:56:52] ✅ Dashboard is gezond
+[2026-02-18 15:56:52] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 15:56:52] ✅ Watchdog check compleet
+[2026-02-18 16:01:57] ✅ Dashboard is gezond
+[2026-02-18 16:01:57] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:01:57] ✅ Watchdog check compleet
+[2026-02-18 16:07:01] ✅ Dashboard is gezond
+[2026-02-18 16:07:01] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:07:01] ✅ Watchdog check compleet
+[2026-02-18 16:12:05] ✅ Dashboard is gezond
+[2026-02-18 16:12:05] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:12:05] ✅ Watchdog check compleet
+[2026-02-18 16:17:09] ✅ Dashboard is gezond
+[2026-02-18 16:17:09] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:17:09] ✅ Watchdog check compleet
+[2026-02-18 16:22:13] ✅ Dashboard is gezond
+[2026-02-18 16:22:13] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:22:13] ✅ Watchdog check compleet
+[2026-02-18 16:27:16] ✅ Dashboard is gezond
+[2026-02-18 16:27:16] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:27:17] ✅ Watchdog check compleet
+[2026-02-18 16:32:24] ✅ Dashboard is gezond
+[2026-02-18 16:32:24] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:32:24] ✅ Watchdog check compleet
+[2026-02-18 16:37:29] ✅ Dashboard is gezond
+[2026-02-18 16:37:29] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:37:29] ✅ Watchdog check compleet
+[2026-02-18 16:42:33] ✅ Dashboard is gezond
+[2026-02-18 16:42:33] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:42:33] ✅ Watchdog check compleet
+[2026-02-18 16:47:38] ✅ Dashboard is gezond
+[2026-02-18 16:47:38] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:47:38] ✅ Watchdog check compleet
+[2026-02-18 16:52:45] ✅ Dashboard is gezond
+[2026-02-18 16:52:45] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:52:45] ✅ Watchdog check compleet
+[2026-02-18 16:57:50] ✅ Dashboard is gezond
+[2026-02-18 16:57:51] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 16:57:51] ✅ Watchdog check compleet
+[2026-02-18 17:02:55] ✅ Dashboard is gezond
+[2026-02-18 17:02:55] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:02:55] ✅ Watchdog check compleet
+[2026-02-18 17:08:08] ✅ Dashboard is gezond
+[2026-02-18 17:08:08] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:08:08] ✅ Watchdog check compleet
+[2026-02-18 17:13:11] ✅ Dashboard is gezond
+[2026-02-18 17:13:11] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:13:11] ✅ Watchdog check compleet
+[2026-02-18 17:18:18] ✅ Dashboard is gezond
+[2026-02-18 17:18:18] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:18:18] ✅ Watchdog check compleet
+[2026-02-18 17:23:21] ✅ Dashboard is gezond
+[2026-02-18 17:23:21] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:23:22] ✅ Watchdog check compleet
+[2026-02-18 17:28:25] ✅ Dashboard is gezond
+[2026-02-18 17:28:25] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:28:25] ✅ Watchdog check compleet
+[2026-02-18 17:33:30] ✅ Dashboard is gezond
+[2026-02-18 17:33:30] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:33:30] ✅ Watchdog check compleet
+[2026-02-18 17:38:56] ✅ Dashboard is gezond
+[2026-02-18 17:38:56] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:38:56] ✅ Watchdog check compleet
+[2026-02-18 17:44:00] ✅ Dashboard is gezond
+[2026-02-18 17:44:00] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:44:00] ✅ Watchdog check compleet
+[2026-02-18 17:49:05] ✅ Dashboard is gezond
+[2026-02-18 17:49:05] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:49:05] ✅ Watchdog check compleet
+[2026-02-18 17:54:09] ✅ Dashboard is gezond
+[2026-02-18 17:54:09] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:54:09] ✅ Watchdog check compleet
+[2026-02-18 17:59:14] ✅ Dashboard is gezond
+[2026-02-18 17:59:14] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 17:59:14] ✅ Watchdog check compleet
+[2026-02-18 18:04:17] ✅ Dashboard is gezond
+[2026-02-18 18:04:17] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:04:18] ✅ Watchdog check compleet
+[2026-02-18 18:09:21] ✅ Dashboard is gezond
+[2026-02-18 18:09:21] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:09:21] ✅ Watchdog check compleet
+[2026-02-18 18:14:25] ✅ Dashboard is gezond
+[2026-02-18 18:14:25] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:14:25] ✅ Watchdog check compleet
+[2026-02-18 18:19:30] ✅ Dashboard is gezond
+[2026-02-18 18:19:30] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:19:30] ✅ Watchdog check compleet
+[2026-02-18 18:24:34] ✅ Dashboard is gezond
+[2026-02-18 18:24:34] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:24:34] ✅ Watchdog check compleet
+[2026-02-18 18:29:38] ✅ Dashboard is gezond
+[2026-02-18 18:29:38] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:29:38] ✅ Watchdog check compleet
+[2026-02-18 18:34:45] ✅ Dashboard is gezond
+[2026-02-18 18:34:45] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:34:45] ✅ Watchdog check compleet
+[2026-02-18 18:39:49] ✅ Dashboard is gezond
+[2026-02-18 18:39:49] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:39:49] ✅ Watchdog check compleet
+[2026-02-18 18:44:54] ✅ Dashboard is gezond
+[2026-02-18 18:44:54] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:44:54] ✅ Watchdog check compleet
+[2026-02-18 18:49:57] ✅ Dashboard is gezond
+[2026-02-18 18:49:57] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:49:57] ✅ Watchdog check compleet
+[2026-02-18 18:55:01] ✅ Dashboard is gezond
+[2026-02-18 18:55:01] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 18:55:01] ✅ Watchdog check compleet
+[2026-02-18 19:00:07] ✅ Dashboard is gezond
+[2026-02-18 19:00:07] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:00:07] ✅ Watchdog check compleet
+[2026-02-18 19:05:12] ✅ Dashboard is gezond
+[2026-02-18 19:05:12] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:05:12] ✅ Watchdog check compleet
+[2026-02-18 19:10:16] ✅ Dashboard is gezond
+[2026-02-18 19:10:16] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:10:16] ✅ Watchdog check compleet
+[2026-02-18 19:15:21] ✅ Dashboard is gezond
+[2026-02-18 19:15:21] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:15:21] ✅ Watchdog check compleet
+[2026-02-18 19:20:56] ⚠️  PID file bestaat maar proces niet
+[2026-02-18 19:20:56] ⚠️  Dashboard server is niet actief
+[2026-02-18 19:20:56] 🚀 Starting dashboard server...
+[2026-02-18 19:21:00] ✅ Dashboard server is ready (PID: 59)
+[2026-02-18 19:21:00] ✅ Dashboard hersteld
+[2026-02-18 19:21:00] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:21:00] ✅ Watchdog check compleet
+[2026-02-18 19:26:10] ✅ Dashboard is gezond
+[2026-02-18 19:26:10] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:26:10] ✅ Watchdog check compleet
+[2026-02-18 19:31:14] ✅ Dashboard is gezond
+[2026-02-18 19:31:14] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:31:14] ✅ Watchdog check compleet
+[2026-02-18 19:36:17] ✅ Dashboard is gezond
+[2026-02-18 19:36:17] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:36:17] ✅ Watchdog check compleet
+[2026-02-18 19:41:23] ✅ Dashboard is gezond
+[2026-02-18 19:41:23] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:41:23] ✅ Watchdog check compleet
+[2026-02-18 19:46:28] ✅ Dashboard is gezond
+[2026-02-18 19:46:28] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:46:28] ✅ Watchdog check compleet
+[2026-02-18 19:51:34] ✅ Dashboard is gezond
+[2026-02-18 19:51:34] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:51:34] ✅ Watchdog check compleet
+[2026-02-18 19:56:38] ✅ Dashboard is gezond
+[2026-02-18 19:56:38] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 19:56:38] ✅ Watchdog check compleet
+[2026-02-18 20:01:52] ✅ Dashboard is gezond
+[2026-02-18 20:01:52] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 20:01:52] ✅ Watchdog check compleet
+[2026-02-18 20:06:55] ✅ Dashboard is gezond
+[2026-02-18 20:06:55] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 20:06:55] ✅ Watchdog check compleet
+[2026-02-18 20:11:59] ✅ Dashboard is gezond
+[2026-02-18 20:11:59] ℹ️  Cloudflare tunnel nog steeds niet actief (al gemeld)
+[2026-02-18 20:11:59] ✅ Watchdog check compleet

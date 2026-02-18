@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITMEN Agency - Make It Happen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;500;600&family=Red+Hat+Display:wght@400;500;600;700&family=Caveat:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================
+       MAKE IT HAPPEN - Official Brand Guidelines
+       Colors: Burgundy #620E06, Black #000000
+       Fonts: Bebas Neue, Playfair Display, Red Hat
+       ============================================ */
+    
+    :root {
+      /* Primary Colors (60%) */
+      --mih-white: #FEFEFE;
+      --mih-platinum: #E8E6E5;
+      --mih-stardust: #A1A09D;
+      --mih-black: #000000;
+      
+      /* Secondary Color (30%) - THE Statement */
+      --mih-burgundy: #620E06;
+      --mih-burgundy-glow: rgba(98, 14, 6, 0.4);
+      --mih-burgundy-light: #8a1e14;
+      
+      /* Accent Colors (10%) */
+      --mih-green: #425C59;
+      --mih-amber: #D5CBBA;
+      
+      /* UI Shades */
+      --mih-card: #0d0d0d;
+      --mih-card-hover: #141414;
+      --mih-border: #1a1a1a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Red Hat Display', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--mih-black);
+      color: var(--mih-white);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* ========== HEADER ========== */
+    .header {
+      background: linear-gradient(180deg, #080808 0%, var(--mih-black) 100%);
+      padding: 20px 40px;
+      border-bottom: 3px solid var(--mih-burgundy);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 40px rgba(98, 14, 6, 0.2);
+    }
+
+    .header-content {
+      max-width: 1600px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      background: var(--mih-burgundy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      color: var(--mih-white);
+      box-shadow: 0 0 30px var(--mih-burgundy-glow);
+      letter-spacing: 0px;
+    }
+
+    .brand-text h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 32px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      color: var(--mih-white);
+    }
+
+    .brand-text p {
+      font-family: 'Caveat', cursive;
+      color: var(--mih-burgundy);
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+
+    .status-bar {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .status-indicator {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      background: rgba(66, 92, 89, 0.2);
+      border: 1px solid var(--mih-green);
+      border-radius: 8px;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      background: var(--mih-green);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; box-shadow: 0 0 8px var(--mih-green); }
+      50% { opacity: 0.6; box-shadow: 0 0 16px var(--mih-green); }
+    }
+
+    .status-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--mih-green);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn {
+      font-family: 'Red Hat Display', sans-serif;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.2s ease;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .btn-primary {
+      background: var(--mih-burgundy);
+      color: var(--mih-white);
+      box-shadow: 0 4px 20px var(--mih-burgundy-glow);
+    }
+
+    .btn-primary:hover {
+      background: var(--mih-burgundy-light);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 30px var(--mih-burgundy-glow);
+    }
+
+    .btn-secondary {
+      background: var(--mih-green);
+      color: var(--mih-white);
+    }
+
+    .btn-secondary:hover {
+      background: #526e6b;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--mih-stardust);
+      border: 1px solid var(--mih-stardust);
+    }
+
+    .btn-outline:hover {
+      background: var(--mih-stardust);
+      color: var(--mih-black);
+    }
+
+    /* ========== MAIN LAYOUT ========== */
+    .main {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 32px 40px;
+    }
+
+    /* ========== METRICS ========== */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .metric-card {
+      background: var(--mih-card);
+      border: 1px solid var(--mih-border);
+      border-radius: 12px;
+      padding: 20px;
+      transition: all 0.2s ease;
+    }
+
+    .metric-card:hover {
+      border-color: var(--mih-burgundy);
+      transform: translateY(-2px);
+    }
+
+    .metric-label {
+      font-size: 12px;
+      color: var(--mih-stardust);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .metric-value {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 36px;
+      color: var(--mih-white);
+      letter-spacing: 1px;
+    }
+
+    .metric-value.burgundy { color: var(--mih-burgundy); }
+    .metric-value.green { color: var(--mih-green); }
+    .metric-value.amber { color: var(--mih-amber); }
+
+    /* ========== KANBAN BOARD ========== */
+    .board-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .board-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 28px;
+      letter-spacing: 3px;
+      color: var(--mih-white);
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .column {
+      background: var(--mih-card);
+      border: 1px solid var(--mih-border);
+      border-radius: 12px;
+      min-height: 400px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .column-header {
+      padding: 16px;
+      border-bottom: 1px solid var(--mih-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .column-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 16px;
+      letter-spacing: 2px;
+      color: var(--mih-platinum);
+    }
+
+    .column-count {
+      background: var(--mih-burgundy);
+      color: var(--mih-white);
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .column-tasks {
+      padding: 12px;
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* ========== TASK CARDS ========== */
+    .task-card {
+      background: var(--mih-black);
+      border: 1px solid var(--mih-border);
+      border-radius: 10px;
+      padding: 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .task-card:hover {
+      border-color: var(--mih-burgundy);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .task-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+
+    .task-title {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--mih-white);
+      line-height: 1.4;
+    }
+
+    .task-priority {
+      font-size: 10px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .task-priority.high {
+      background: var(--mih-burgundy);
+      color: var(--mih-white);
+    }
+
+    .task-priority.medium {
+      background: var(--mih-amber);
+      color: var(--mih-black);
+    }
+
+    .task-priority.low {
+      background: var(--mih-green);
+      color: var(--mih-white);
+    }
+
+    .task-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .task-assignee {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .avatar {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .avatar.jarvis { background: var(--mih-burgundy); color: var(--mih-white); }
+    .avatar.mike { background: var(--mih-green); color: var(--mih-white); }
+    .avatar.kate { background: var(--mih-amber); color: var(--mih-black); }
+
+    .assignee-name {
+      font-size: 12px;
+      color: var(--mih-stardust);
+    }
+
+    .task-progress {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .progress-bar {
+      width: 50px;
+      height: 4px;
+      background: var(--mih-border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--mih-burgundy);
+      border-radius: 2px;
+      transition: width 0.3s ease;
+    }
+
+    .progress-text {
+      font-size: 11px;
+      color: var(--mih-stardust);
+    }
+
+    /* ========== TEAM & APPROVALS ========== */
+    .bottom-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .section-card {
+      background: var(--mih-card);
+      border: 1px solid var(--mih-border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 2px;
+      color: var(--mih-white);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--mih-burgundy);
+    }
+
+    /* Team Cards */
+    .team-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .team-member {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px;
+      background: var(--mih-black);
+      border: 1px solid var(--mih-border);
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .team-member:hover {
+      border-color: var(--mih-burgundy);
+    }
+
+    .team-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 20px;
+    }
+
+    .team-avatar.jarvis { background: var(--mih-burgundy); color: var(--mih-white); }
+    .team-avatar.mike { background: var(--mih-green); color: var(--mih-white); }
+    .team-avatar.kate { background: var(--mih-amber); color: var(--mih-black); }
+
+    .team-info {
+      flex: 1;
+    }
+
+    .team-name {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--mih-white);
+    }
+
+    .team-role {
+      font-size: 12px;
+      color: var(--mih-stardust);
+    }
+
+    .team-status {
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .team-status.active {
+      background: rgba(66, 92, 89, 0.2);
+      color: var(--mih-green);
+      border: 1px solid var(--mih-green);
+    }
+
+    .team-status.idle {
+      background: rgba(161, 160, 157, 0.1);
+      color: var(--mih-stardust);
+      border: 1px solid var(--mih-stardust);
+    }
+
+    /* Approvals */
+    .approvals-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .approval-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px;
+      background: var(--mih-black);
+      border: 1px solid var(--mih-border);
+      border-radius: 10px;
+      border-left: 4px solid var(--mih-burgundy);
+    }
+
+    .approval-info h4 {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--mih-white);
+      margin-bottom: 4px;
+    }
+
+    .approval-info p {
+      font-size: 12px;
+      color: var(--mih-stardust);
+    }
+
+    .approval-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-approve {
+      background: var(--mih-green);
+      color: var(--mih-white);
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 12px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-approve:hover {
+      background: #526e6b;
+    }
+
+    .btn-reject {
+      background: transparent;
+      color: var(--mih-burgundy);
+      padding: 8px 16px;
+      border: 1px solid var(--mih-burgundy);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 12px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-reject:hover {
+      background: var(--mih-burgundy);
+      color: var(--mih-white);
+    }
+
+    .no-approvals {
+      text-align: center;
+      padding: 40px;
+      color: var(--mih-stardust);
+    }
+
+    .no-approvals .icon {
+      font-size: 40px;
+      margin-bottom: 12px;
+    }
+
+    /* ========== MODAL ========== */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.85);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--mih-card);
+      border: 1px solid var(--mih-border);
+      border-radius: 16px;
+      max-width: 500px;
+      width: 90%;
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+
+    .modal-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--mih-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-header h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 2px;
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      color: var(--mih-stardust);
+      font-size: 24px;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .modal-close:hover {
+      color: var(--mih-burgundy);
+    }
+
+    .modal-body {
+      padding: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      color: var(--mih-stardust);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      background: var(--mih-black);
+      border: 1px solid var(--mih-border);
+      border-radius: 8px;
+      color: var(--mih-white);
+      font-family: 'Red Hat Display', sans-serif;
+      font-size: 14px;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--mih-burgundy);
+    }
+
+    .modal-footer {
+      padding: 16px 24px;
+      border-top: 1px solid var(--mih-border);
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      text-align: center;
+      padding: 24px;
+      border-top: 1px solid var(--mih-border);
+      margin-top: 40px;
+    }
+
+    .footer-brand {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px;
+      letter-spacing: 3px;
+      color: var(--mih-stardust);
+    }
+
+    .footer-brand span {
+      color: var(--mih-burgundy);
+    }
+
+    .footer-tagline {
+      font-family: 'Caveat', cursive;
+      font-size: 16px;
+      color: var(--mih-stardust);
+      margin-top: 4px;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 1200px) {
+      .board {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 900px) {
+      .board {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .bottom-section {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        padding: 16px 20px;
+      }
+      .main {
+        padding: 20px;
+      }
+      .board {
+        grid-template-columns: 1fr;
+      }
+      .brand-text h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="brand">
+        <div class="logo">MH</div>
+        <div class="brand-text">
+          <h1>FITMEN AGENCY</h1>
+          <p>Redefine your limits</p>
+        </div>
+      </div>
+      <div class="status-bar">
+        <div class="status-indicator">
+          <div class="status-dot"></div>
+          <span class="status-text">Systeem Actief</span>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-outline" onclick="showStandup()">📊 Standup</button>
+          <button class="btn btn-primary" onclick="showNewTask()">+ Nieuwe Taak</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Metrics -->
+    <div class="metrics">
+      <div class="metric-card">
+        <div class="metric-label">Totaal Taken</div>
+        <div class="metric-value" id="totalTasks">0</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">In Progress</div>
+        <div class="metric-value burgundy" id="inProgress">0</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Wacht op Goedkeuring</div>
+        <div class="metric-value amber" id="pendingApprovals">0</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Voltooid</div>
+        <div class="metric-value green" id="completed">0</div>
+      </div>
+    </div>
+
+    <!-- Kanban Board -->
+    <div class="board-header">
+      <h2 class="board-title">TAKEN OVERZICHT</h2>
+      <button class="btn btn-outline" onclick="refreshData()">🔄 Vernieuwen</button>
+    </div>
+
+    <div class="board" id="board">
+      <div class="column" data-column="backlog">
+        <div class="column-header">
+          <span class="column-title">BACKLOG</span>
+          <span class="column-count" id="count-backlog">0</span>
+        </div>
+        <div class="column-tasks" id="tasks-backlog"></div>
+      </div>
+      <div class="column" data-column="assigned">
+        <div class="column-header">
+          <span class="column-title">TOEGEWEZEN</span>
+          <span class="column-count" id="count-assigned">0</span>
+        </div>
+        <div class="column-tasks" id="tasks-assigned"></div>
+      </div>
+      <div class="column" data-column="in-progress">
+        <div class="column-header">
+          <span class="column-title">BEZIG</span>
+          <span class="column-count" id="count-in-progress">0</span>
+        </div>
+        <div class="column-tasks" id="tasks-in-progress"></div>
+      </div>
+      <div class="column" data-column="review">
+        <div class="column-header">
+          <span class="column-title">REVIEW</span>
+          <span class="column-count" id="count-review">0</span>
+        </div>
+        <div class="column-tasks" id="tasks-review"></div>
+      </div>
+      <div class="column" data-column="done">
+        <div class="column-header">
+          <span class="column-title">VOLTOOID</span>
+          <span class="column-count" id="count-done">0</span>
+        </div>
+        <div class="column-tasks" id="tasks-done"></div>
+      </div>
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottom-section">
+      <!-- Team Status -->
+      <div class="section-card">
+        <h3 class="section-title">TEAM STATUS</h3>
+        <div class="team-grid" id="teamGrid">
+          <div class="team-member">
+            <div class="team-avatar jarvis">J</div>
+            <div class="team-info">
+              <div class="team-name">Jarvis</div>
+              <div class="team-role">Agency Manager • Kimi K2.5</div>
+            </div>
+            <div class="team-status active">Actief</div>
+          </div>
+          <div class="team-member">
+            <div class="team-avatar mike">M</div>
+            <div class="team-info">
+              <div class="team-name">Mike</div>
+              <div class="team-role">Coding Master • Codex 5.2</div>
+            </div>
+            <div class="team-status idle">Stand-by</div>
+          </div>
+          <div class="team-member">
+            <div class="team-avatar kate">K</div>
+            <div class="team-info">
+              <div class="team-name">Kate</div>
+              <div class="team-role">Content Manager • Grok-3</div>
+            </div>
+            <div class="team-status idle">Stand-by</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Approvals -->
+      <div class="section-card">
+        <h3 class="section-title">GOEDKEURINGEN</h3>
+        <div class="approvals-list" id="approvalsList">
+          <div class="no-approvals">
+            <div class="icon">✓</div>
+            <p>Geen openstaande goedkeuringen</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">MAKE IT <span>HAPPEN</span></div>
+    <div class="footer-tagline">Redefine your limits</div>
+  </footer>
+
+  <!-- New Task Modal -->
+  <div class="modal-overlay" id="newTaskModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>NIEUWE TAAK</h2>
+        <button class="modal-close" onclick="closeModal('newTaskModal')">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Titel</label>
+          <input type="text" id="taskTitle" placeholder="Beschrijf de taak...">
+        </div>
+        <div class="form-group">
+          <label>Beschrijving</label>
+          <textarea id="taskDescription" rows="3" placeholder="Details..."></textarea>
+        </div>
+        <div class="form-group">
+          <label>Toewijzen aan</label>
+          <select id="taskAssignee">
+            <option value="jarvis">Jarvis</option>
+            <option value="mike">Mike</option>
+            <option value="kate">Kate</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Prioriteit</label>
+          <select id="taskPriority">
+            <option value="medium">Medium</option>
+            <option value="high">Hoog</option>
+            <option value="low">Laag</option>
+          </select>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" onclick="closeModal('newTaskModal')">Annuleren</button>
+        <button class="btn btn-primary" onclick="createTask()">Aanmaken</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Standup Modal -->
+  <div class="modal-overlay" id="standupModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>DAGELIJKSE STANDUP</h2>
+        <button class="modal-close" onclick="closeModal('standupModal')">&times;</button>
+      </div>
+      <div class="modal-body" id="standupContent">
+        Laden...
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = '/api';
+    
+    // Fetch and render data
+    async function refreshData() {
+      try {
+        const [tasks, stats] = await Promise.all([
+          fetch(`${API_BASE}/tasks`).then(r => r.json()),
+          fetch(`${API_BASE}/stats`).then(r => r.json())
+        ]);
+        
+        renderBoard(tasks);
+        updateMetrics(stats);
+        renderApprovals(tasks.approvals || []);
+      } catch (err) {
+        console.error('Error fetching data:', err);
+      }
+    }
+
+    function renderBoard(data) {
+      const columns = ['backlog', 'assigned', 'in-progress', 'review', 'done'];
+      
+      columns.forEach(col => {
+        const container = document.getElementById(`tasks-${col}`);
+        const colTasks = data.tasks.filter(t => t.column === col);
+        
+        document.getElementById(`count-${col}`).textContent = colTasks.length;
+        
+        container.innerHTML = colTasks.map(task => `
+          <div class="task-card" onclick="showTask('${task.id}')">
+            <div class="task-header">
+              <span class="task-title">${task.title}</span>
+              <span class="task-priority ${task.priority}">${task.priority}</span>
+            </div>
+            <div class="task-meta">
+              <div class="task-assignee">
+                <div class="avatar ${task.assignee}">${task.assignee[0].toUpperCase()}</div>
+                <span class="assignee-name">${task.assignee}</span>
+              </div>
+              <div class="task-progress">
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: ${task.progress || 0}%"></div>
+                </div>
+                <span class="progress-text">${task.progress || 0}%</span>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      });
+    }
+
+    function updateMetrics(stats) {
+      document.getElementById('totalTasks').textContent = stats.total;
+      document.getElementById('inProgress').textContent = stats.byColumn['in-progress'] || 0;
+      document.getElementById('pendingApprovals').textContent = stats.pendingApprovals;
+      document.getElementById('completed').textContent = stats.byColumn['done'] || 0;
+    }
+
+    function renderApprovals(approvals) {
+      const pending = approvals.filter(a => a.status === 'pending');
+      const container = document.getElementById('approvalsList');
+      
+      if (pending.length === 0) {
+        container.innerHTML = `
+          <div class="no-approvals">
+            <div class="icon">✓</div>
+            <p>Geen openstaande goedkeuringen</p>
+          </div>
+        `;
+        return;
+      }
+      
+      container.innerHTML = pending.map(a => `
+        <div class="approval-item">
+          <div class="approval-info">
+            <h4>${a.title}</h4>
+            <p>Door ${a.requestedBy} • ${formatTime(a.requestedAt)}</p>
+          </div>
+          <div class="approval-actions">
+            <button class="btn-approve" onclick="approve('${a.id}')">Goedkeuren ✓</button>
+            <button class="btn-reject" onclick="reject('${a.id}')">Afwijzen</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function formatTime(dateStr) {
+      const date = new Date(dateStr);
+      const now = new Date();
+      const diff = Math.floor((now - date) / 1000 / 60);
+      if (diff < 60) return `${diff}m geleden`;
+      if (diff < 1440) return `${Math.floor(diff/60)}u geleden`;
+      return date.toLocaleDateString('nl-BE');
+    }
+
+    // Modals
+    function showNewTask() {
+      document.getElementById('newTaskModal').classList.add('active');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('active');
+    }
+
+    async function createTask() {
+      const task = {
+        title: document.getElementById('taskTitle').value,
+        description: document.getElementById('taskDescription').value,
+        assignee: document.getElementById('taskAssignee').value,
+        priority: document.getElementById('taskPriority').value
+      };
+      
+      await fetch(`${API_BASE}/tasks`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(task)
+      });
+      
+      closeModal('newTaskModal');
+      refreshData();
+    }
+
+    async function showStandup() {
+      document.getElementById('standupModal').classList.add('active');
+      const content = document.getElementById('standupContent');
+      
+      try {
+        const standup = await fetch(`${API_BASE}/standup`).then(r => r.json());
+        
+        content.innerHTML = `
+          <div style="margin-bottom: 20px;">
+            <h4 style="color: var(--mih-burgundy); margin-bottom: 8px; font-family: 'Bebas Neue'; letter-spacing: 1px;">VOLTOOID VANDAAG</h4>
+            ${standup.completed.length ? standup.completed.map(t => `<p style="color: var(--mih-stardust);">✓ ${t.title}</p>`).join('') : '<p style="color: var(--mih-stardust);">Nog niets voltooid</p>'}
+          </div>
+          <div style="margin-bottom: 20px;">
+            <h4 style="color: var(--mih-green); margin-bottom: 8px; font-family: 'Bebas Neue'; letter-spacing: 1px;">IN PROGRESS</h4>
+            ${standup.inProgress.length ? standup.inProgress.map(t => `<p style="color: var(--mih-stardust);">→ ${t.title} (${t.assignee})</p>`).join('') : '<p style="color: var(--mih-stardust);">Niets in progress</p>'}
+          </div>
+          <div>
+            <h4 style="color: var(--mih-amber); margin-bottom: 8px; font-family: 'Bebas Neue'; letter-spacing: 1px;">WACHT OP GOEDKEURING</h4>
+            ${standup.pendingApproval.length ? standup.pendingApproval.map(t => `<p style="color: var(--mih-stardust);">⏳ ${t.title}</p>`).join('') : '<p style="color: var(--mih-stardust);">Geen openstaande goedkeuringen</p>'}
+          </div>
+        `;
+      } catch (err) {
+        content.innerHTML = '<p style="color: var(--mih-burgundy);">Fout bij laden van standup</p>';
+      }
+    }
+
+    async function approve(id) {
+      await fetch(`${API_BASE}/approvals/${id}/approve`, { method: 'POST' });
+      refreshData();
+    }
+
+    async function reject(id) {
+      const reason = prompt('Reden voor afwijzing:');
+      if (reason) {
+        await fetch(`${API_BASE}/approvals/${id}/reject`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ reason })
+        });
+        refreshData();
+      }
+    }
+
+    function showTask(id) {
+      // TODO: Task detail modal
+      alert(`Task ${id} - Detail view komt binnenkort!`);
+    }
+
+    // Init
+    refreshData();
+    setInterval(refreshData, 30000);
+  </script>
+</body>
+</html>

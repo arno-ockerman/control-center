@@ -1,0 +1,231 @@
+{
+  "lastSync": "2026-02-18T07:01:29.742302Z",
+  "team": [
+    {
+      "id": "jarvis",
+      "name": "Jarvis",
+      "role": "Agency Manager & Orchestrator",
+      "model": "Claude Sonnet 4.5",
+      "status": "active",
+      "avatar": "J",
+      "color": "burgundy"
+    },
+    {
+      "id": "mike",
+      "name": "Mike",
+      "role": "Coding Master",
+      "model": "Codex GPT 5.2",
+      "status": "active",
+      "avatar": "M",
+      "color": "green"
+    },
+    {
+      "id": "kate",
+      "name": "Kate",
+      "role": "Content Manager",
+      "model": "DeepSeek R1",
+      "status": "idle",
+      "avatar": "K",
+      "color": "amber"
+    },
+    {
+      "id": "steve",
+      "name": "Steve",
+      "role": "UI/UX Designer",
+      "model": "Gemini 3 Pro",
+      "status": "active",
+      "avatar": "S",
+      "color": "blue"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-001",
+      "title": "GitHub Backup Systeem",
+      "column": "done",
+      "assignee": "jarvis",
+      "priority": "high",
+      "progress": 100,
+      "createdAt": "2026-02-16T13:00:00Z",
+      "completedAt": "2026-02-16T14:00:00Z",
+      "tags": [
+        "automation",
+        "backup"
+      ]
+    },
+    {
+      "id": "task-002",
+      "title": "Dashboard Live Data Integration",
+      "column": "done",
+      "assignee": "jarvis",
+      "priority": "high",
+      "progress": 100,
+      "createdAt": "2026-02-16T14:00:00Z",
+      "completedAt": "2026-02-16T14:15:00Z",
+      "tags": [
+        "dashboard",
+        "integration"
+      ]
+    },
+    {
+      "id": "task-005",
+      "title": "Dashboard Watchdog - 24/7 Uptime",
+      "column": "done",
+      "assignee": "jarvis",
+      "priority": "high",
+      "progress": 100,
+      "createdAt": "2026-02-16T14:08:00Z",
+      "completedAt": "2026-02-17T07:00:00Z",
+      "tags": [
+        "monitoring",
+        "reliability"
+      ]
+    },
+    {
+      "id": "task-004",
+      "title": "Daily Dashboard Briefs",
+      "column": "in-progress",
+      "assignee": "jarvis",
+      "priority": "medium",
+      "progress": 10,
+      "createdAt": "2026-02-16T14:05:00Z",
+      "tags": [
+        "automation",
+        "reporting"
+      ]
+    },
+    {
+      "id": "task-006",
+      "title": "Task Delegation Workflow",
+      "column": "in-progress",
+      "assignee": "jarvis",
+      "priority": "high",
+      "progress": 50,
+      "createdAt": "2026-02-16T14:26:00Z",
+      "tags": [
+        "workflow",
+        "orchestration"
+      ]
+    },
+    {
+      "id": "task-010",
+      "title": "Business Growth Strategy - Herbalife x IT Validation",
+      "column": "in-progress",
+      "assignee": "jarvis",
+      "priority": "high",
+      "progress": 30,
+      "createdAt": "2026-02-16T15:19:00Z",
+      "tags": [
+        "strategy",
+        "business"
+      ]
+    },
+    {
+      "id": "task-011",
+      "title": "Multi-Club Workout App - MVP + Clerk Auth",
+      "description": "Club App MVP: Clerk auth, schedule screen, booking flow, bookings tab",
+      "column": "in-progress",
+      "assignee": "mike",
+      "priority": "critical",
+      "progress": 45,
+      "createdAt": "2026-02-16T15:52:00Z",
+      "updatedAt": "2026-02-17T08:15:00Z",
+      "tags": [
+        "mvp",
+        "club-app",
+        "priority-1"
+      ],
+      "notes": "\ud83c\udfaf PRIORITY #1. Mike bezig met: Clerk auth + Schedule + Booking flow. Clerk key geconfigureerd.",
+      "estimatedHours": 60
+    },
+    {
+      "id": "task-013",
+      "title": "Dashboard Redesign - Brand Compliant",
+      "description": "Volledig redesign van het AI Agency Dashboard op basis van Make It Happen branding",
+      "column": "done",
+      "assignee": "steve",
+      "priority": "high",
+      "progress": 100,
+      "createdAt": "2026-02-17T08:15:00Z",
+      "updatedAt": "2026-02-17T08:15:00Z",
+      "tags": [
+        "design",
+        "dashboard",
+        "branding"
+      ],
+      "notes": "Steve's eerste taak. Gemini 3 Pro. Brand: Burgundy #620E06, Bebas Neue, Red Hat Display.",
+      "completedAt": "2026-02-17T08:21:16.898529Z"
+    },
+    {
+      "id": "task-003",
+      "title": "Dashboard Improvement Sprint (auto weekly)",
+      "column": "assigned",
+      "assignee": "mike",
+      "priority": "low",
+      "progress": 0,
+      "createdAt": "2026-02-16T14:05:00Z",
+      "tags": [
+        "dashboard",
+        "ux"
+      ],
+      "notes": "Automatisch elke maandag. Lage prio - Steve doet nu het design."
+    },
+    {
+      "id": "task-009",
+      "title": "Instagram Content Plan - App Teasers",
+      "column": "assigned",
+      "assignee": "kate",
+      "priority": "medium",
+      "progress": 0,
+      "createdAt": "2026-02-16T15:19:00Z",
+      "tags": [
+        "content",
+        "marketing",
+        "instagram"
+      ]
+    },
+    {
+      "id": "task-007b",
+      "title": "21-Day Challenge Landing Page Generator",
+      "column": "backlog",
+      "assignee": "unassigned",
+      "priority": "medium",
+      "progress": 0,
+      "createdAt": "2026-02-16T15:19:00Z",
+      "tags": [
+        "revenue",
+        "herbalife"
+      ],
+      "notes": "On hold - na Club App MVP."
+    },
+    {
+      "id": "task-008",
+      "title": "Transformation Tracker App - Technical Spec",
+      "column": "backlog",
+      "assignee": "unassigned",
+      "priority": "medium",
+      "progress": 0,
+      "createdAt": "2026-02-16T15:19:00Z",
+      "tags": [
+        "spec",
+        "herbalife"
+      ],
+      "notes": "On hold - na Club App MVP."
+    }
+  ],
+  "approvals": [],
+  "stats": {
+    "total": 12,
+    "byColumn": {
+      "backlog": 2,
+      "assigned": 2,
+      "in-progress": 4,
+      "review": 0,
+      "done": 4
+    },
+    "pendingApprovals": 0,
+    "activeCronJobs": 8,
+    "recentMemories": 6
+  },
+  "lastUpdated": "2026-02-17T08:15:00.000Z"
+}

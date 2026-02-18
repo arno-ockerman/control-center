@@ -1,0 +1,9 @@
+node_modules/
+*.pid
+server.pid
+data/tasks.json
+data/approvals.json
+notifications.txt
+*.backup
+*.backup-*
+briefs/

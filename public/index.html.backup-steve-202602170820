@@ -1,0 +1,1718 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make It Happen - AI Agency Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;500;600&family=Red+Hat+Display:wght@400;500;600;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================
+       MAKE IT HAPPEN - AI Agency Dashboard
+       Design by Steve • Gemini 3 Pro
+       Brand: Burgundy #620E06 | Green #425C59 | Amber #D5CBBA
+       ============================================ */
+    
+    :root {
+      /* Brand Colors */
+      --primary: #620E06;
+      --primary-light: #8a2018;
+      --primary-dark: #4a0b04;
+      --primary-glow: rgba(98, 14, 6, 0.15);
+      
+      --accent-green: #425C59;
+      --accent-green-light: #526e6b;
+      --accent-amber: #D5CBBA;
+      --accent-amber-dark: #b8a898;
+      
+      /* Base Colors (60% - Light Mode) */
+      --bg-primary: #FEFEFE;
+      --bg-secondary: #F5F4F3;
+      --bg-card: #FFFFFF;
+      --bg-hover: #F0EFEE;
+      
+      --border: #E8E6E5;
+      --border-dark: #D0CDCB;
+      
+      --text-primary: #000000;
+      --text-secondary: #4A4A4A;
+      --text-muted: #7A7A7A;
+      
+      /* Shadows */
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+      --shadow-lg: 0 8px 30px rgba(0,0,0,0.1);
+      --shadow-primary: 0 4px 20px rgba(98, 14, 6, 0.25);
+      
+      /* Transitions */
+      --transition: 0.2s ease;
+      
+      /* Layout */
+      --header-height: 72px;
+      --sidebar-width: 280px;
+    }
+
+    /* Dark Mode */
+    [data-theme="dark"] {
+      --bg-primary: #0a0a0a;
+      --bg-secondary: #111111;
+      --bg-card: #151515;
+      --bg-hover: #1a1a1a;
+      
+      --border: #252525;
+      --border-dark: #333333;
+      
+      --text-primary: #FEFEFE;
+      --text-secondary: #B0B0B0;
+      --text-muted: #707070;
+      
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+      --shadow-lg: 0 8px 30px rgba(0,0,0,0.5);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Red Hat Display', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* ========== TYPOGRAPHY ========== */
+    .font-display { font-family: 'Bebas Neue', sans-serif; }
+    .font-subtitle { font-family: 'Playfair Display', serif; }
+    .font-accent { font-family: 'Caveat', cursive; }
+    .font-body { font-family: 'Red Hat Display', sans-serif; }
+
+    /* ========== HEADER ========== */
+    .header {
+      background: var(--bg-card);
+      height: var(--header-height);
+      border-bottom: 3px solid var(--primary);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-md);
+    }
+
+    .header-content {
+      max-width: 1600px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: var(--primary);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-primary);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .logo::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, transparent 40%, rgba(255,255,255,0.1) 50%, transparent 60%);
+    }
+
+    .logo svg {
+      width: 28px;
+      height: 28px;
+      fill: white;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-text h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .brand-text .tagline {
+      font-family: 'Red Hat Display', sans-serif;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .status-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      background: rgba(66, 92, 89, 0.1);
+      border: 1px solid var(--accent-green);
+      border-radius: 20px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent-green);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    .status-dot.offline {
+      background: var(--primary);
+      animation: none;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(66, 92, 89, 0.4); }
+      50% { opacity: 0.8; box-shadow: 0 0 0 6px rgba(66, 92, 89, 0); }
+    }
+
+    .status-text {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-green);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .theme-toggle {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-secondary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      transition: var(--transition);
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--primary);
+      background: var(--primary-glow);
+    }
+
+    /* ========== MAIN LAYOUT ========== */
+    .main {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    /* ========== STATS BAR ========== */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: var(--transition);
+    }
+
+    .stat-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .stat-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+
+    .stat-icon.burgundy { background: var(--primary-glow); }
+    .stat-icon.green { background: rgba(66, 92, 89, 0.1); }
+    .stat-icon.amber { background: rgba(213, 203, 186, 0.3); }
+
+    .stat-info {
+      flex: 1;
+    }
+
+    .stat-value {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 32px;
+      line-height: 1;
+      letter-spacing: 1px;
+    }
+
+    .stat-value.burgundy { color: var(--primary); }
+    .stat-value.green { color: var(--accent-green); }
+    .stat-value.amber { color: var(--accent-amber-dark); }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 4px;
+    }
+
+    /* ========== TEAM SECTION ========== */
+    .team-section {
+      margin-bottom: 24px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 2px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: '';
+      width: 4px;
+      height: 24px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .team-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .team-card::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--border);
+      transition: var(--transition);
+    }
+
+    .team-card.active::before {
+      background: var(--primary);
+    }
+
+    .team-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .team-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      color: white;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .team-avatar.jarvis { background: var(--primary); }
+    .team-avatar.mike { background: var(--accent-green); }
+    .team-avatar.kate { background: var(--accent-amber-dark); color: var(--text-primary); }
+    .team-avatar.steve { background: #4A90D9; }
+
+    .team-avatar .status-indicator {
+      position: absolute;
+      bottom: -2px;
+      right: -2px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid var(--bg-card);
+    }
+
+    .team-avatar .status-indicator.active { background: var(--accent-green); }
+    .team-avatar .status-indicator.idle { background: var(--text-muted); }
+
+    .team-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .team-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px;
+      letter-spacing: 1px;
+      color: var(--text-primary);
+    }
+
+    .team-role {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .team-model {
+      font-size: 11px;
+      color: var(--primary);
+      font-weight: 600;
+      margin-top: 4px;
+      display: inline-block;
+      padding: 2px 8px;
+      background: var(--primary-glow);
+      border-radius: 4px;
+    }
+
+    /* ========== KANBAN BOARD ========== */
+    .board-section {
+      margin-bottom: 24px;
+    }
+
+    .board-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .board-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      font-family: 'Red Hat Display', sans-serif;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: var(--shadow-primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--accent-green);
+      color: white;
+    }
+
+    .btn-secondary:hover {
+      background: var(--accent-green-light);
+    }
+
+    .btn-outline {
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-glow);
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .column {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      min-height: 500px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .column-header {
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .column-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 14px;
+      letter-spacing: 2px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .column-title .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    .column[data-column="backlog"] .dot { background: var(--text-muted); }
+    .column[data-column="assigned"] .dot { background: var(--accent-amber-dark); }
+    .column[data-column="in-progress"] .dot { background: var(--primary); }
+    .column[data-column="review"] .dot { background: var(--accent-green); }
+    .column[data-column="done"] .dot { background: #28a745; }
+
+    .column-count {
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      padding: 4px 10px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .column[data-column="in-progress"] .column-count {
+      background: var(--primary);
+      color: white;
+    }
+
+    .column-tasks {
+      padding: 12px;
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* ========== TASK CARDS ========== */
+    .task-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .task-card:hover {
+      border-color: var(--primary);
+      transform: translateX(4px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .task-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .task-title {
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--text-primary);
+      line-height: 1.4;
+      flex: 1;
+    }
+
+    .task-priority {
+      font-size: 9px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+
+    .task-priority.critical {
+      background: var(--primary);
+      color: white;
+      animation: criticalPulse 2s infinite;
+    }
+
+    @keyframes criticalPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(98, 14, 6, 0.4); }
+      50% { box-shadow: 0 0 0 4px rgba(98, 14, 6, 0); }
+    }
+
+    .task-priority.high {
+      background: var(--primary);
+      color: white;
+    }
+
+    .task-priority.medium {
+      background: var(--accent-amber);
+      color: var(--text-primary);
+    }
+
+    .task-priority.low {
+      background: var(--accent-green);
+      color: white;
+    }
+
+    .task-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 10px;
+    }
+
+    .task-tag {
+      font-size: 10px;
+      padding: 2px 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text-muted);
+    }
+
+    .task-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .task-assignee {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .avatar-sm {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 700;
+      color: white;
+    }
+
+    .avatar-sm.jarvis { background: var(--primary); }
+    .avatar-sm.mike { background: var(--accent-green); }
+    .avatar-sm.kate { background: var(--accent-amber-dark); color: var(--text-primary); }
+    .avatar-sm.steve { background: #4A90D9; }
+    .avatar-sm.unassigned { background: var(--text-muted); }
+
+    .assignee-name {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .task-progress {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .progress-bar {
+      width: 50px;
+      height: 4px;
+      background: var(--border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 2px;
+      transition: width 0.3s ease;
+    }
+
+    .progress-fill.complete {
+      background: var(--accent-green);
+    }
+
+    .progress-text {
+      font-size: 10px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* ========== BOTTOM SECTION ========== */
+    .bottom-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .panel-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px;
+      letter-spacing: 2px;
+      color: var(--text-primary);
+    }
+
+    .panel-body {
+      padding: 16px;
+    }
+
+    /* Approvals */
+    .approval-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      border-left: 4px solid var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .approval-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .approval-info h4 {
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .approval-info p {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .approval-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-sm {
+      padding: 6px 12px;
+      font-size: 11px;
+    }
+
+    .btn-approve {
+      background: var(--accent-green);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 11px;
+      transition: var(--transition);
+    }
+
+    .btn-approve:hover {
+      background: var(--accent-green-light);
+    }
+
+    .btn-reject {
+      background: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      border-radius: 6px;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 11px;
+      transition: var(--transition);
+    }
+
+    .btn-reject:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-muted);
+    }
+
+    .empty-state .icon {
+      font-size: 36px;
+      margin-bottom: 10px;
+      opacity: 0.5;
+    }
+
+    .empty-state p {
+      font-size: 13px;
+    }
+
+    /* Activity */
+    .activity-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .activity-item:last-child {
+      border-bottom: none;
+    }
+
+    .activity-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      background: var(--bg-secondary);
+      flex-shrink: 0;
+    }
+
+    .activity-content {
+      flex: 1;
+    }
+
+    .activity-text {
+      font-size: 13px;
+      color: var(--text-primary);
+    }
+
+    .activity-text strong {
+      color: var(--primary);
+    }
+
+    .activity-time {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* ========== FLOATING ACTION BUTTON ========== */
+    .fab {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 56px;
+      height: 56px;
+      background: var(--primary);
+      border: none;
+      border-radius: 16px;
+      color: white;
+      font-size: 28px;
+      cursor: pointer;
+      box-shadow: var(--shadow-primary);
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 99;
+    }
+
+    .fab:hover {
+      background: var(--primary-light);
+      transform: scale(1.05) rotate(90deg);
+    }
+
+    /* ========== MODAL ========== */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(4px);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 480px;
+      width: 90%;
+      max-height: 85vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-header h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 2px;
+      color: var(--text-primary);
+    }
+
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .modal-close:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .modal-body {
+      padding: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text-primary);
+      font-family: 'Red Hat Display', sans-serif;
+      font-size: 14px;
+      transition: var(--transition);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-glow);
+    }
+
+    .modal-footer {
+      padding: 16px 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+    }
+
+    .footer-brand {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 20px;
+      letter-spacing: 4px;
+      color: var(--text-muted);
+    }
+
+    .footer-brand span {
+      color: var(--primary);
+    }
+
+    .footer-tagline {
+      font-family: 'Caveat', cursive;
+      font-size: 18px;
+      color: var(--primary);
+      margin-top: 6px;
+    }
+
+    .footer-info {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 1400px) {
+      .board {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .board {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .bottom-section {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-content {
+        padding: 0 16px;
+      }
+      .main {
+        padding: 16px;
+      }
+      .board {
+        grid-template-columns: 1fr;
+      }
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .brand-text h1 {
+        font-size: 20px;
+        letter-spacing: 2px;
+      }
+      .brand-text .tagline {
+        display: none;
+      }
+      .fab {
+        bottom: 20px;
+        right: 20px;
+        width: 52px;
+        height: 52px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .stats-bar {
+        grid-template-columns: 1fr;
+      }
+      .stat-card {
+        padding: 16px;
+      }
+      .stat-value {
+        font-size: 28px;
+      }
+    }
+
+    /* ========== SCROLLBAR ========== */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--border-dark);
+      border-radius: 3px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--text-muted);
+    }
+
+    /* ========== LOADING STATE ========== */
+    .loading {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .spinner {
+      width: 32px;
+      height: 32px;
+      border: 3px solid var(--border);
+      border-top-color: var(--primary);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="brand">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="white" stroke="none"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>MAKE IT HAPPEN</h1>
+          <span class="tagline">AI Agency Dashboard</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="status-badge" id="statusBadge">
+          <div class="status-dot" id="statusDot"></div>
+          <span class="status-text" id="statusText">Online</span>
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode" id="themeBtn">🌙</button>
+        <button class="btn btn-outline" onclick="showStandup()">📊 Standup</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-icon burgundy">📋</div>
+        <div class="stat-info">
+          <div class="stat-value" id="totalTasks">0</div>
+          <div class="stat-label">Totaal Taken</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon burgundy">🔥</div>
+        <div class="stat-info">
+          <div class="stat-value burgundy" id="inProgress">0</div>
+          <div class="stat-label">In Progress</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon amber">⏳</div>
+        <div class="stat-info">
+          <div class="stat-value amber" id="pendingApprovals">0</div>
+          <div class="stat-label">Goedkeuringen</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon green">✓</div>
+        <div class="stat-info">
+          <div class="stat-value green" id="completed">0</div>
+          <div class="stat-label">Voltooid</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <div class="section-header">
+        <h2 class="section-title">TEAM</h2>
+      </div>
+      <div class="team-grid" id="teamGrid">
+        <!-- Team cards loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- Kanban Board -->
+    <section class="board-section">
+      <div class="board-header">
+        <h2 class="section-title">TAKEN OVERZICHT</h2>
+        <div class="board-actions">
+          <button class="btn btn-outline" onclick="refreshData()">🔄 Vernieuwen</button>
+          <button class="btn btn-primary" onclick="showNewTask()">+ Nieuwe Taak</button>
+        </div>
+      </div>
+
+      <div class="board" id="board">
+        <div class="column" data-column="backlog">
+          <div class="column-header">
+            <span class="column-title"><span class="dot"></span> BACKLOG</span>
+            <span class="column-count" id="count-backlog">0</span>
+          </div>
+          <div class="column-tasks" id="tasks-backlog"></div>
+        </div>
+        <div class="column" data-column="assigned">
+          <div class="column-header">
+            <span class="column-title"><span class="dot"></span> TOEGEWEZEN</span>
+            <span class="column-count" id="count-assigned">0</span>
+          </div>
+          <div class="column-tasks" id="tasks-assigned"></div>
+        </div>
+        <div class="column" data-column="in-progress">
+          <div class="column-header">
+            <span class="column-title"><span class="dot"></span> BEZIG</span>
+            <span class="column-count" id="count-in-progress">0</span>
+          </div>
+          <div class="column-tasks" id="tasks-in-progress"></div>
+        </div>
+        <div class="column" data-column="review">
+          <div class="column-header">
+            <span class="column-title"><span class="dot"></span> REVIEW</span>
+            <span class="column-count" id="count-review">0</span>
+          </div>
+          <div class="column-tasks" id="tasks-review"></div>
+        </div>
+        <div class="column" data-column="done">
+          <div class="column-header">
+            <span class="column-title"><span class="dot"></span> VOLTOOID</span>
+            <span class="column-count" id="count-done">0</span>
+          </div>
+          <div class="column-tasks" id="tasks-done"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Section -->
+    <div class="bottom-section">
+      <!-- Approvals Panel -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3 class="panel-title">GOEDKEURINGEN</h3>
+        </div>
+        <div class="panel-body" id="approvalsList">
+          <div class="empty-state">
+            <div class="icon">✓</div>
+            <p>Geen openstaande goedkeuringen</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Activity Panel -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3 class="panel-title">RECENTE ACTIVITEIT</h3>
+        </div>
+        <div class="panel-body" id="activityList">
+          <div class="empty-state">
+            <div class="icon">📝</div>
+            <p>Geen recente activiteit</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">MAKE IT <span>HAPPEN</span></div>
+    <div class="footer-tagline">Redefine your limits</div>
+    <div class="footer-info">
+      AI Agency Dashboard • Auto-refresh elke 30s • 
+      <span id="lastUpdate">--:--</span>
+    </div>
+  </footer>
+
+  <!-- Floating Action Button -->
+  <button class="fab" onclick="showNewTask()" title="Nieuwe Taak">+</button>
+
+  <!-- New Task Modal -->
+  <div class="modal-overlay" id="newTaskModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>NIEUWE TAAK</h2>
+        <button class="modal-close" onclick="closeModal('newTaskModal')">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Titel</label>
+          <input type="text" id="taskTitle" placeholder="Beschrijf de taak...">
+        </div>
+        <div class="form-group">
+          <label>Beschrijving</label>
+          <textarea id="taskDescription" rows="3" placeholder="Optionele details..."></textarea>
+        </div>
+        <div class="form-group">
+          <label>Toewijzen aan</label>
+          <select id="taskAssignee">
+            <option value="unassigned">-- Niet toegewezen --</option>
+            <option value="jarvis">Jarvis (Agency Manager)</option>
+            <option value="mike">Mike (Coding Master)</option>
+            <option value="kate">Kate (Content Manager)</option>
+            <option value="steve">Steve (UI/UX Designer)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Prioriteit</label>
+          <select id="taskPriority">
+            <option value="medium">Medium</option>
+            <option value="high">Hoog</option>
+            <option value="critical">Kritiek</option>
+            <option value="low">Laag</option>
+          </select>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" onclick="closeModal('newTaskModal')">Annuleren</button>
+        <button class="btn btn-primary" onclick="createTask()">Aanmaken</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Standup Modal -->
+  <div class="modal-overlay" id="standupModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>DAGELIJKSE STANDUP</h2>
+        <button class="modal-close" onclick="closeModal('standupModal')">×</button>
+      </div>
+      <div class="modal-body" id="standupContent">
+        <div class="loading"><div class="spinner"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = '/api';
+    let currentTheme = localStorage.getItem('theme') || 'light';
+
+    // Initialize theme
+    document.documentElement.setAttribute('data-theme', currentTheme);
+    updateThemeButton();
+
+    function toggleTheme() {
+      currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', currentTheme);
+      localStorage.setItem('theme', currentTheme);
+      updateThemeButton();
+    }
+
+    function updateThemeButton() {
+      const btn = document.getElementById('themeBtn');
+      btn.textContent = currentTheme === 'light' ? '🌙' : '☀️';
+    }
+
+    // Fetch and render data
+    async function refreshData() {
+      try {
+        const [tasksData, health] = await Promise.all([
+          fetch(`${API_BASE}/tasks`).then(r => r.json()),
+          fetch(`${API_BASE}/health`).then(r => r.json()).catch(() => ({ status: 'offline' }))
+        ]);
+        
+        renderBoard(tasksData);
+        renderTeam(tasksData.team || []);
+        updateMetrics(tasksData.stats || {});
+        renderApprovals(tasksData.approvals || []);
+        renderActivity(tasksData.tasks || []);
+        updateStatus(health.status === 'ok');
+        updateLastUpdate();
+      } catch (err) {
+        console.error('Error fetching data:', err);
+        updateStatus(false);
+      }
+    }
+
+    function updateStatus(online) {
+      const dot = document.getElementById('statusDot');
+      const text = document.getElementById('statusText');
+      if (online) {
+        dot.classList.remove('offline');
+        text.textContent = 'Online';
+        text.style.color = 'var(--accent-green)';
+      } else {
+        dot.classList.add('offline');
+        text.textContent = 'Offline';
+        text.style.color = 'var(--primary)';
+      }
+    }
+
+    function updateLastUpdate() {
+      const now = new Date();
+      document.getElementById('lastUpdate').textContent = 
+        now.toLocaleTimeString('nl-BE', { hour: '2-digit', minute: '2-digit' });
+    }
+
+    function renderTeam(team) {
+      const grid = document.getElementById('teamGrid');
+      
+      if (!team.length) {
+        // Fallback team
+        team = [
+          { id: 'jarvis', name: 'Jarvis', role: 'Agency Manager', model: 'Claude Sonnet 4.5', status: 'active', avatar: 'J' },
+          { id: 'mike', name: 'Mike', role: 'Coding Master', model: 'Codex GPT 5.2', status: 'active', avatar: 'M' },
+          { id: 'kate', name: 'Kate', role: 'Content Manager', model: 'DeepSeek R1', status: 'idle', avatar: 'K' },
+          { id: 'steve', name: 'Steve', role: 'UI/UX Designer', model: 'Gemini 3 Pro', status: 'active', avatar: 'S' }
+        ];
+      }
+
+      grid.innerHTML = team.map(member => `
+        <div class="team-card ${member.status === 'active' ? 'active' : ''}">
+          <div class="team-avatar ${member.id}">
+            ${member.avatar || member.name[0]}
+            <span class="status-indicator ${member.status}"></span>
+          </div>
+          <div class="team-info">
+            <div class="team-name">${member.name}</div>
+            <div class="team-role">${member.role}</div>
+            <span class="team-model">${member.model}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderBoard(data) {
+      const columns = ['backlog', 'assigned', 'in-progress', 'review', 'done'];
+      const tasks = data.tasks || [];
+      
+      columns.forEach(col => {
+        const container = document.getElementById(`tasks-${col}`);
+        const colTasks = tasks.filter(t => t.column === col);
+        
+        document.getElementById(`count-${col}`).textContent = colTasks.length;
+        
+        if (colTasks.length === 0) {
+          container.innerHTML = '<div class="empty-state" style="padding: 20px; font-size: 12px;"><p>Geen taken</p></div>';
+          return;
+        }
+        
+        container.innerHTML = colTasks.map(task => {
+          const tags = (task.tags || []).slice(0, 3).map(t => 
+            `<span class="task-tag">${t}</span>`
+          ).join('');
+          
+          const assigneeInitial = task.assignee === 'unassigned' ? '?' : task.assignee[0].toUpperCase();
+          const progressClass = task.progress >= 100 ? 'complete' : '';
+          
+          return `
+            <div class="task-card" onclick="showTask('${task.id}')">
+              <div class="task-header">
+                <span class="task-title">${task.title}</span>
+                <span class="task-priority ${task.priority}">${task.priority}</span>
+              </div>
+              ${tags ? `<div class="task-tags">${tags}</div>` : ''}
+              <div class="task-meta">
+                <div class="task-assignee">
+                  <div class="avatar-sm ${task.assignee}">${assigneeInitial}</div>
+                  <span class="assignee-name">${task.assignee}</span>
+                </div>
+                <div class="task-progress">
+                  <div class="progress-bar">
+                    <div class="progress-fill ${progressClass}" style="width: ${task.progress || 0}%"></div>
+                  </div>
+                  <span class="progress-text">${task.progress || 0}%</span>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      });
+    }
+
+    function updateMetrics(stats) {
+      document.getElementById('totalTasks').textContent = stats.total || 0;
+      document.getElementById('inProgress').textContent = (stats.byColumn && stats.byColumn['in-progress']) || 0;
+      document.getElementById('pendingApprovals').textContent = stats.pendingApprovals || 0;
+      document.getElementById('completed').textContent = (stats.byColumn && stats.byColumn['done']) || 0;
+    }
+
+    function renderApprovals(approvals) {
+      const pending = approvals.filter(a => a.status === 'pending');
+      const container = document.getElementById('approvalsList');
+      
+      if (pending.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div class="icon">✓</div>
+            <p>Geen openstaande goedkeuringen</p>
+          </div>
+        `;
+        return;
+      }
+      
+      container.innerHTML = pending.map(a => `
+        <div class="approval-item">
+          <div class="approval-info">
+            <h4>${a.title}</h4>
+            <p>Door ${a.requestedBy} • ${formatTime(a.requestedAt)}</p>
+          </div>
+          <div class="approval-actions">
+            <button class="btn-approve" onclick="approve('${a.id}')">✓ Goedkeuren</button>
+            <button class="btn-reject" onclick="reject('${a.id}')">Afwijzen</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderActivity(tasks) {
+      const container = document.getElementById('activityList');
+      
+      // Get recently updated tasks
+      const recentTasks = tasks
+        .filter(t => t.updatedAt || t.completedAt)
+        .sort((a, b) => new Date(b.updatedAt || b.completedAt) - new Date(a.updatedAt || a.completedAt))
+        .slice(0, 5);
+      
+      if (recentTasks.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div class="icon">📝</div>
+            <p>Geen recente activiteit</p>
+          </div>
+        `;
+        return;
+      }
+      
+      container.innerHTML = recentTasks.map(task => {
+        const icon = task.column === 'done' ? '✅' : task.column === 'in-progress' ? '🔥' : '📋';
+        const action = task.column === 'done' ? 'voltooid' : task.column === 'in-progress' ? 'bezig met' : 'bijgewerkt';
+        const time = formatTime(task.updatedAt || task.completedAt);
+        
+        return `
+          <div class="activity-item">
+            <div class="activity-icon">${icon}</div>
+            <div class="activity-content">
+              <div class="activity-text"><strong>${task.assignee}</strong> ${action} "${task.title}"</div>
+              <div class="activity-time">${time}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function formatTime(dateStr) {
+      if (!dateStr) return '';
+      const date = new Date(dateStr);
+      const now = new Date();
+      const diff = Math.floor((now - date) / 1000 / 60);
+      if (diff < 1) return 'Zojuist';
+      if (diff < 60) return `${diff}m geleden`;
+      if (diff < 1440) return `${Math.floor(diff/60)}u geleden`;
+      return date.toLocaleDateString('nl-BE');
+    }
+
+    // Modals
+    function showNewTask() {
+      document.getElementById('newTaskModal').classList.add('active');
+      document.getElementById('taskTitle').focus();
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('active');
+    }
+
+    // Close modal on escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.modal-overlay.active').forEach(m => m.classList.remove('active'));
+      }
+    });
+
+    // Close modal on overlay click
+    document.querySelectorAll('.modal-overlay').forEach(overlay => {
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) overlay.classList.remove('active');
+      });
+    });
+
+    async function createTask() {
+      const title = document.getElementById('taskTitle').value.trim();
+      if (!title) {
+        alert('Vul een titel in');
+        return;
+      }
+      
+      const task = {
+        title,
+        description: document.getElementById('taskDescription').value,
+        assignee: document.getElementById('taskAssignee').value,
+        priority: document.getElementById('taskPriority').value
+      };
+      
+      try {
+        await fetch(`${API_BASE}/tasks`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(task)
+        });
+        
+        // Clear form
+        document.getElementById('taskTitle').value = '';
+        document.getElementById('taskDescription').value = '';
+        document.getElementById('taskAssignee').value = 'unassigned';
+        document.getElementById('taskPriority').value = 'medium';
+        
+        closeModal('newTaskModal');
+        refreshData();
+      } catch (err) {
+        console.error('Error creating task:', err);
+        alert('Fout bij aanmaken taak');
+      }
+    }
+
+    async function showStandup() {
+      document.getElementById('standupModal').classList.add('active');
+      const content = document.getElementById('standupContent');
+      content.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
+      
+      try {
+        const standup = await fetch(`${API_BASE}/standup`).then(r => r.json());
+        
+        content.innerHTML = `
+          <div style="margin-bottom: 24px;">
+            <h4 style="font-family: 'Bebas Neue'; font-size: 16px; letter-spacing: 1px; color: var(--primary); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+              <span style="font-size: 18px;">✅</span> VOLTOOID VANDAAG
+            </h4>
+            ${standup.completed.length 
+              ? standup.completed.map(t => `<p style="color: var(--text-secondary); font-size: 13px; margin-bottom: 6px; padding-left: 26px;">• ${t.title}</p>`).join('') 
+              : '<p style="color: var(--text-muted); font-size: 13px; padding-left: 26px;">Nog niets voltooid</p>'}
+          </div>
+          <div style="margin-bottom: 24px;">
+            <h4 style="font-family: 'Bebas Neue'; font-size: 16px; letter-spacing: 1px; color: var(--accent-green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+              <span style="font-size: 18px;">🔥</span> IN PROGRESS
+            </h4>
+            ${standup.inProgress.length 
+              ? standup.inProgress.map(t => `<p style="color: var(--text-secondary); font-size: 13px; margin-bottom: 6px; padding-left: 26px;">• ${t.title} <span style="color: var(--text-muted);">(${t.assignee})</span></p>`).join('') 
+              : '<p style="color: var(--text-muted); font-size: 13px; padding-left: 26px;">Niets in progress</p>'}
+          </div>
+          <div>
+            <h4 style="font-family: 'Bebas Neue'; font-size: 16px; letter-spacing: 1px; color: var(--accent-amber-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+              <span style="font-size: 18px;">⏳</span> WACHT OP GOEDKEURING
+            </h4>
+            ${standup.pendingApproval.length 
+              ? standup.pendingApproval.map(t => `<p style="color: var(--text-secondary); font-size: 13px; margin-bottom: 6px; padding-left: 26px;">• ${t.title}</p>`).join('') 
+              : '<p style="color: var(--text-muted); font-size: 13px; padding-left: 26px;">Geen openstaande goedkeuringen</p>'}
+          </div>
+        `;
+      } catch (err) {
+        content.innerHTML = '<p style="color: var(--primary); text-align: center; padding: 20px;">Fout bij laden van standup</p>';
+      }
+    }
+
+    async function approve(id) {
+      try {
+        await fetch(`${API_BASE}/approvals/${id}/approve`, { method: 'POST' });
+        refreshData();
+      } catch (err) {
+        console.error('Error approving:', err);
+      }
+    }
+
+    async function reject(id) {
+      const reason = prompt('Reden voor afwijzing:');
+      if (reason !== null) {
+        try {
+          await fetch(`${API_BASE}/approvals/${id}/reject`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ reason })
+          });
+          refreshData();
+        } catch (err) {
+          console.error('Error rejecting:', err);
+        }
+      }
+    }
+
+    function showTask(id) {
+      // TODO: Implement task detail modal
+      console.log('Task clicked:', id);
+    }
+
+    // Initialize
+    refreshData();
+    
+    // Auto-refresh every 30 seconds
+    setInterval(refreshData, 30000);
+  </script>
+</body>
+</html>

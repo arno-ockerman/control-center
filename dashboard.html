@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Agency Dashboard - Make It Happen</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0a0a0a;
+      color: #ffffff;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+      padding: 20px 30px;
+      border-bottom: 3px solid #78BE20;
+    }
+
+    .header-content {
+      max-width: 1600px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      width: 50px;
+      height: 50px;
+      background: #78BE20;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 900;
+    }
+
+    .brand-text h1 {
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .brand-text p {
+      color: #888;
+      font-size: 14px;
+    }
+
+    .status-bar {
+      display: flex;
+      gap: 30px;
+    }
+
+    .status-item {
+      text-align: center;
+    }
+
+    .status-number {
+      font-size: 32px;
+      font-weight: 900;
+      color: #78BE20;
+    }
+
+    .status-label {
+      font-size: 12px;
+      color: #888;
+      text-transform: uppercase;
+    }
+
+    /* Team Section */
+    .team-section {
+      max-width: 1600px;
+      margin: 20px auto;
+      padding: 0 30px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .team-member {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 20px;
+      border: 2px solid transparent;
+      transition: all 0.3s;
+    }
+
+    .team-member:hover {
+      border-color: #78BE20;
+    }
+
+    .team-member.manager {
+      background: linear-gradient(135deg, #1a1a1a 0%, #252525 100%);
+      border-color: #FF6B35;
+    }
+
+    .member-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 15px;
+    }
+
+    .avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .jarvis .avatar { background: #FF6B35; }
+    .mike .avatar { background: #3B82F6; }
+    .kate .avatar { background: #EC4899; }
+
+    .member-info h3 {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .member-info p {
+      font-size: 12px;
+      color: #888;
+    }
+
+    .member-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .stat {
+      background: #252525;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 20px;
+      font-weight: 700;
+      color: #78BE20;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: #666;
+    }
+
+    /* Task Board */
+    .board-section {
+      max-width: 1600px;
+      margin: 30px auto;
+      padding: 0 30px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .quick-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: #78BE20;
+      color: #000;
+    }
+
+    .btn-primary:hover {
+      background: #8fd130;
+    }
+
+    .btn-secondary {
+      background: #2d2d2d;
+      color: #fff;
+      border: 1px solid #444;
+    }
+
+    .btn-secondary:hover {
+      background: #3d3d3d;
+    }
+
+    /* Kanban Board */
+    .kanban-board {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 15px;
+      overflow-x: auto;
+    }
+
+    .column {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 15px;
+      min-width: 280px;
+    }
+
+    .column-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid;
+    }
+
+    .column:nth-child(1) .column-header { border-color: #666; }
+    .column:nth-child(2) .column-header { border-color: #3B82F6; }
+    .column:nth-child(3) .column-header { border-color: #F59E0B; }
+    .column:nth-child(4) .column-header { border-color: #EC4899; }
+    .column:nth-child(5) .column-header { border-color: #78BE20; }
+
+    .column-title {
+      font-weight: 700;
+      font-size: 14px;
+      text-transform: uppercase;
+    }
+
+    .column-count {
+      background: #2d2d2d;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .task-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .task-card {
+      background: #252525;
+      border-radius: 10px;
+      padding: 15px;
+      cursor: pointer;
+      transition: all 0.2s;
+      border-left: 3px solid transparent;
+    }
+
+    .task-card:hover {
+      background: #2d2d2d;
+      transform: translateX(3px);
+    }
+
+    .task-card.jarvis { border-left-color: #FF6B35; }
+    .task-card.mike { border-left-color: #3B82F6; }
+    .task-card.kate { border-left-color: #EC4899; }
+
+    .task-priority {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .priority-high { background: #EF4444; color: white; }
+    .priority-medium { background: #F59E0B; color: black; }
+    .priority-low { background: #6B7280; color: white; }
+
+    .task-title {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 10px;
+    }
+
+    .task-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #888;
+    }
+
+    .task-assignee {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .assignee-badge {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+    }
+
+    /* Approval Queue */
+    .approval-section {
+      max-width: 1600px;
+      margin: 30px auto;
+      padding: 0 30px;
+    }
+
+    .approval-queue {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .approval-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px;
+      background: #252525;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      border-left: 3px solid #EC4899;
+    }
+
+    .approval-info h4 {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .approval-info p {
+      font-size: 13px;
+      color: #888;
+    }
+
+    .approval-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-approve {
+      background: #78BE20;
+      color: #000;
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-reject {
+      background: #EF4444;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Activity Feed */
+    .activity-section {
+      max-width: 1600px;
+      margin: 30px auto;
+      padding: 0 30px 50px;
+    }
+
+    .activity-feed {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .activity-item {
+      display: flex;
+      gap: 15px;
+      padding: 15px 0;
+      border-bottom: 1px solid #2d2d2d;
+    }
+
+    .activity-item:last-child {
+      border-bottom: none;
+    }
+
+    .activity-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .activity-content h4 {
+      font-size: 14px;
+      margin-bottom: 3px;
+    }
+
+    .activity-content p {
+      font-size: 13px;
+      color: #888;
+    }
+
+    .activity-time {
+      font-size: 12px;
+      color: #666;
+      margin-left: auto;
+    }
+
+    /* Responsive */
+    @media (max-width: 1200px) {
+      .kanban-board {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .kanban-board {
+        grid-template-columns: 1fr;
+      }
+      .header-content {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .status-bar {
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <div class="brand">
+        <div class="logo">MIH</div>
+        <div class="brand-text">
+          <h1>AI Agency Dashboard</h1>
+          <p>Fit Men / Make It Happen</p>
+        </div>
+      </div>
+      <div class="status-bar">
+        <div class="status-item">
+          <div class="status-number">3</div>
+          <div class="status-label">Pending Approval</div>
+        </div>
+        <div class="status-item">
+          <div class="status-number">5</div>
+          <div class="status-label">In Progress</div>
+        </div>
+        <div class="status-item">
+          <div class="status-number">12</div>
+          <div class="status-label">Completed</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Team Section -->
+  <section class="team-section">
+    <div class="team-grid">
+      <!-- Jarvis -->
+      <div class="team-member manager jarvis">
+        <div class="member-header">
+          <div class="avatar">😎</div>
+          <div class="member-info">
+            <h3>Jarvis</h3>
+            <p>Agency Manager / Chief of Staff</p>
+          </div>
+        </div>
+        <div class="member-stats">
+          <div class="stat">
+            <div class="stat-value">8</div>
+            <div class="stat-label">Tasks Managed</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">3</div>
+            <div class="stat-label">Pending Approval</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mike -->
+      <div class="team-member mike">
+        <div class="member-header">
+          <div class="avatar">👨‍💻</div>
+          <div class="member-info">
+            <h3>Mike</h3>
+            <p>Senior Coding Master • Codex 5.2</p>
+          </div>
+        </div>
+        <div class="member-stats">
+          <div class="stat">
+            <div class="stat-value">3</div>
+            <div class="stat-label">In Progress</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">7</div>
+            <div class="stat-label">Completed</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kate -->
+      <div class="team-member kate">
+        <div class="member-header">
+          <div class="avatar">📱</div>
+          <div class="member-info">
+            <h3>Kate</h3>
+            <p>Content Manager • Grok-3</p>
+          </div>
+        </div>
+        <div class="member-stats">
+          <div class="stat">
+            <div class="stat-value">2</div>
+            <div class="stat-label">In Progress</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">5</div>
+            <div class="stat-label">Posts Created</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Task Board -->
+  <section class="board-section">
+    <div class="section-header">
+      <h2 class="section-title">📋 Task Board</h2>
+      <div class="quick-actions">
+        <button class="btn btn-secondary">🔄 Daily Standup</button>
+        <button class="btn btn-primary">+ New Task</button>
+      </div>
+    </div>
+
+    <div class="kanban-board">
+      <!-- Backlog -->
+      <div class="column">
+        <div class="column-header">
+          <span class="column-title">📦 Backlog</span>
+          <span class="column-count">4</span>
+        </div>
+        <div class="task-list">
+          <div class="task-card mike">
+            <span class="task-priority priority-medium">Medium</span>
+            <div class="task-title">Add Open Food Facts API integration to nutrition analyzer</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #3B82F6;">M</span>
+                Mike
+              </span>
+              <span>Est: 4h</span>
+            </div>
+          </div>
+          <div class="task-card kate">
+            <span class="task-priority priority-medium">Medium</span>
+            <div class="task-title">Create March content calendar</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #EC4899;">K</span>
+                Kate
+              </span>
+              <span>Est: 2h</span>
+            </div>
+          </div>
+          <div class="task-card jarvis">
+            <span class="task-priority priority-low">Low</span>
+            <div class="task-title">Review and update MEMORY.md</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #FF6B35;">J</span>
+                Jarvis
+              </span>
+              <span>Est: 1h</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Assigned -->
+      <div class="column">
+        <div class="column-header">
+          <span class="column-title">👤 Assigned</span>
+          <span class="column-count">2</span>
+        </div>
+        <div class="task-list">
+          <div class="task-card kate">
+            <span class="task-priority priority-high">High</span>
+            <div class="task-title">Create Instagram posts for last challenge results</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #EC4899;">K</span>
+                Kate
+              </span>
+              <span>Due: Today</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- In Progress -->
+      <div class="column">
+        <div class="column-header">
+          <span class="column-title">⚡ In Progress</span>
+          <span class="column-count">3</span>
+        </div>
+        <div class="task-list">
+          <div class="task-card mike">
+            <span class="task-priority priority-high">High</span>
+            <div class="task-title">Build Challenge Admin Bot</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #3B82F6;">M</span>
+                Mike
+              </span>
+              <span>60% done</span>
+            </div>
+          </div>
+          <div class="task-card kate">
+            <span class="task-priority priority-medium">Medium</span>
+            <div class="task-title">Write Telegram announcement for next challenge</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #EC4899;">K</span>
+                Kate
+              </span>
+              <span>80% done</span>
+            </div>
+          </div>
+          <div class="task-card mike">
+            <span class="task-priority priority-medium">Medium</span>
+            <div class="task-title">Setup GitHub CLI integration</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #3B82F6;">M</span>
+                Mike
+              </span>
+              <span>Waiting for docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review -->
+      <div class="column">
+        <div class="column-header">
+          <span class="column-title">👀 Review</span>
+          <span class="column-count">2</span>
+        </div>
+        <div class="task-list">
+          <div class="task-card mike">
+            <span class="task-priority priority-high">High</span>
+            <div class="task-title">Auto-Content Generator MVP</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #3B82F6;">M</span>
+                Mike
+              </span>
+              <span>Completed</span>
+            </div>
+          </div>
+          <div class="task-card jarvis">
+            <span class="task-priority priority-medium">Medium</span>
+            <div class="task-title">Create agency dashboard</div>
+            <div class="task-meta">
+              <span class="task-assignee">
+                <span class="assignee-badge" style="background: #FF6B35;">J</span>
+                Jarvis
+              </span>
+              <span>Completed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Done -->
+      <div class="column">
+        <div class="column-header">
+          <span class="column-title">✅ Done</span>
+          <span class="column-count">6</span>
+        </div>
+        <div class="task-list">
+          <div class="task-card mike">
+            <div class="task-title">Nutrition analyzer CLI tool</div>
+            <div class="task-meta">
+              <span style="color: #78BE20;">✓ Approved</span>
+            </div>
+          </div>
+          <div class="task-card kate">
+            <div class="task-title">February challenge content batch</div>
+            <div class="task-meta">
+              <span style="color: #78BE20;">✓ Approved</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approval Queue -->
+  <section class="approval-section">
+    <div class="section-header">
+      <h2 class="section-title">🎯 Requires Your Approval</h2>
+    </div>
+    <div class="approval-queue">
+      <div class="approval-item">
+        <div class="approval-info">
+          <h4>📱 Instagram Content Batch - John Deere Transformation</h4>
+          <p>Created by Kate • 3 posts ready • Carousel + Stories</p>
+        </div>
+        <div class="approval-actions">
+          <button class="btn-reject">Request Changes</button>
+          <button class="btn-approve">Approve & Schedule</button>
+        </div>
+      </div>
+      <div class="approval-item">
+        <div class="approval-info">
+          <h4>💻 Deploy Challenge Admin Bot to Telegram</h4>
+          <p>Built by Mike • Ready for production • Requires @BotFather token</p>
+        </div>
+        <div class="approval-actions">
+          <button class="btn-reject">Request Changes</button>
+          <button class="btn-approve">Approve Deploy</button>
+        </div>
+      </div>
+      <div class="approval-item">
+        <div class="approval-info">
+          <h4>📊 Purchase OpenRouter credits ($50)</h4>
+          <p>Request by Jarvis • For API usage • Budget: Marketing</p>
+        </div>
+        <div class="approval-actions">
+          <button class="btn-reject">Deny</button>
+          <button class="btn-approve">Approve Purchase</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activity Feed -->
+  <section class="activity-section">
+    <div class="section-header">
+      <h2 class="section-title">📰 Recent Activity</h2>
+    </div>
+    <div class="activity-feed">
+      <div class="activity-item">
+        <div class="activity-avatar jarvis" style="background: #FF6B35;">😎</div>
+        <div class="activity-content">
+          <h4>Jarvis created 3 new tasks for Mike</h4>
+          <p>Challenge Admin Bot, GitHub CLI setup, Open Food Facts API</p>
+        </div>
+        <span class="activity-time">10 min ago</span>
+      </div>
+      <div class="activity-item">
+        <div class="activity-avatar kate" style="background: #EC4899;">📱</div>
+        <div class="activity-content">
+          <h4>Kate completed "Telegram announcement copy"</h4>
+          <p>Moved to Review status • Awaiting Jarvis review</p>
+        </div>
+        <span class="activity-time">25 min ago</span>
+      </div>
+      <div class="activity-item">
+        <div class="activity-avatar mike" style="background: #3B82F6;">👨‍💻</div>
+        <div class="activity-content">
+          <h4>Mike submitted "Auto-Content Generator" for review</h4>
+          <p>All 3 test participants generated successfully</p>
+        </div>
+        <span class="activity-time">1 hour ago</span>
+      </div>
+      <div class="activity-item">
+        <div class="activity-avatar jarvis" style="background: #FF6B35;">😎</div>
+        <div class="activity-content">
+          <h4>Arno approved "Content Generator MVP"</h4>
+          <p>Task moved to Done • Ready for website integration</p>
+        </div>
+        <span class="activity-time">2 hours ago</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

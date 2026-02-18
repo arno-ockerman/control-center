@@ -1,0 +1,26 @@
+
+🚀 AI Agency Dashboard Server
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Server running on:
+  Local:   http://localhost:3333
+  Network: http://192.168.0.155:3333
+
+API Endpoints:
+  GET  /api/tasks           - List all tasks
+  GET  /api/tasks/:id       - Get specific task
+  GET  /api/approvals       - List approvals
+  GET  /api/stats           - Team statistics
+  GET  /api/standup         - Daily standup report
+  GET  /api/health          - Health check
+
+Actions:
+  POST /api/tasks/:id/move              - Move task column
+  POST /api/tasks/:id/progress          - Update progress
+  POST /api/tasks/:id/request-approval  - Request approval
+  POST /api/approvals/:id/approve       - Approve task
+  POST /api/approvals/:id/reject        - Reject task
+  POST /api/tasks                      - Create new task
+
+Dashboard: http://192.168.0.155:3333
+  
