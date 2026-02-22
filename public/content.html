@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Content – Make It Happen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;500;600&family=Red+Hat+Display:wght@400;500;600;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Markdown + syntax highlighting (CDN). If your environment is offline, vendor these locally. -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/github.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/lib/highlight.min.js"></script>
+
+  <style>
+    :root {
+      --primary:        #620E06;
+      --primary-light:  #8a2018;
+      --primary-dark:   #4a0b04;
+      --primary-glow:   rgba(98, 14, 6, 0.15);
+      --accent-green:   #425C59;
+      --accent-green-light: #526e6b;
+      --accent-amber:   #D5CBBA;
+      --bg-primary:     #FEFEFE;
+      --bg-secondary:   #F5F4F3;
+      --bg-card:        #FFFFFF;
+      --bg-hover:       #F0EFEE;
+      --border:         #E8E6E5;
+      --border-dark:    #D0CDCB;
+      --text-primary:   #000000;
+      --text-secondary: #4A4A4A;
+      --text-muted:     #A1A09D;
+      --shadow-sm:      0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md:      0 4px 12px rgba(0,0,0,0.08);
+      --shadow-lg:      0 8px 30px rgba(0,0,0,0.1);
+      --shadow-primary: 0 4px 20px rgba(98,14,6,0.25);
+      --transition:     0.2s ease;
+      --header-height:  72px;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary:     #0a0a0a;
+      --bg-secondary:   #111111;
+      --bg-card:        #151515;
+      --bg-hover:       #1a1a1a;
+      --border:         #252525;
+      --border-dark:    #333333;
+      --text-primary:   #FEFEFE;
+      --text-secondary: #B0B0B0;
+      --text-muted:     #A1A09D;
+      --shadow-sm:      0 1px 3px rgba(0,0,0,0.3);
+      --shadow-md:      0 4px 12px rgba(0,0,0,0.4);
+      --shadow-lg:      0 8px 30px rgba(0,0,0,0.5);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Red Hat Display', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* ── HEADER ─────────────────────────────── */
+    .header {
+      background: var(--bg-card);
+      height: var(--header-height);
+      border-bottom: 3px solid var(--primary);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-md);
+    }
+    .header-content {
+      max-width: 1400px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+    }
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: var(--primary);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-primary);
+      position: relative;
+      overflow: hidden;
+    }
+    .logo::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, transparent 40%, rgba(255,255,255,0.1) 50%, transparent 60%);
+    }
+    .logo svg { width: 28px; height: 28px; }
+    .brand-text h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 3px;
+      color: var(--text-primary);
+      line-height: 1;
+    }
+    .brand-text .tagline {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-link {
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      transition: var(--transition);
+      letter-spacing: 0.5px;
+      border: 1px solid transparent;
+    }
+    .nav-link:hover { background: var(--bg-hover); color: var(--text-primary); }
+    .nav-link.active {
+      background: var(--primary-glow);
+      color: var(--primary);
+      border-color: rgba(98,14,6,0.2);
+    }
+    .theme-toggle {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-secondary);
+      cursor: pointer;
+      font-size: 16px;
+      display: flex; align-items: center; justify-content: center;
+      transition: var(--transition);
+    }
+    .theme-toggle:hover { border-color: var(--primary); }
+
+    /* ── STATUS BAR ──────────────────────────── */
+    .status-bar {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .status-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent-green);
+      animation: pulse 2s infinite;
+    }
+    .status-dot.offline { background: var(--primary); animation: none; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+    .status-stat { display: flex; gap: 6px; }
+    .status-stat strong { color: var(--text-primary); font-weight: 800; }
+
+    /* ── MAIN LAYOUT ─────────────────────────── */
+    .main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 28px 24px;
+      display: grid;
+      grid-template-columns: 1fr 520px;
+      grid-template-rows: auto auto 1fr;
+      gap: 18px;
+    }
+
+    .page-header {
+      grid-column: 1 / -1;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+    .page-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 48px;
+      letter-spacing: 4px;
+      line-height: 1;
+    }
+    .page-title span { color: var(--primary); }
+    .page-subtitle {
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .panel-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .panel-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px;
+      letter-spacing: 2px;
+    }
+    .panel-body { padding: 18px; }
+
+    /* Controls */
+    .controls {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 160px 160px 160px;
+      gap: 12px;
+      align-items: center;
+    }
+    .input, .select {
+      width: 100%;
+      padding: 12px 14px;
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 14px;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+    .input:focus, .select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px var(--primary-glow);
+    }
+    .btn {
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      cursor: pointer;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn:hover { border-color: var(--primary); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+    .btn.primary {
+      border-color: rgba(98,14,6,0.25);
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #fff;
+    }
+    .btn.primary:hover { box-shadow: var(--shadow-primary); }
+    .btn.small { padding: 8px 10px; border-radius: 10px; font-size: 12px; }
+    .btn.ghost { background: transparent; box-shadow: none; }
+
+    /* Left list */
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .file-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      background: var(--bg-card);
+      cursor: pointer;
+      transition: var(--transition);
+      position: relative;
+    }
+    .file-card:hover { border-color: var(--primary); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+    .file-card.active { border-color: var(--primary); box-shadow: 0 0 0 4px var(--primary-glow), var(--shadow-md); }
+    .file-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .file-title {
+      font-weight: 900;
+      letter-spacing: 0.2px;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+    .file-meta {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+    .preview {
+      margin-top: 10px;
+      color: var(--text-secondary);
+      font-size: 13px;
+      white-space: pre-wrap;
+      max-height: 92px;
+      overflow: hidden;
+      position: relative;
+    }
+    .preview:after {
+      content: '';
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 26px;
+      background: linear-gradient(to bottom, rgba(255,255,255,0), var(--bg-card));
+      pointer-events: none;
+    }
+    [data-theme="dark"] .preview:after {
+      background: linear-gradient(to bottom, rgba(0,0,0,0), var(--bg-card));
+    }
+
+    /* Status chip */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 900;
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .chip.draft { background: rgba(213,203,186,0.25); color: var(--text-primary); }
+    .chip.ready { background: rgba(66,92,89,0.12); color: var(--accent-green); border-color: rgba(66,92,89,0.35); }
+    .chip.posted { background: rgba(98,14,6,0.12); color: var(--primary); border-color: rgba(98,14,6,0.35); }
+
+    /* Right detail */
+    .detail-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .detail-info {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+    .detail-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      letter-spacing: 2px;
+      line-height: 1.1;
+    }
+    .detail-subtitle {
+      margin-top: 4px;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+
+    .markdown {
+      padding: 18px;
+      border-top: 1px solid var(--border);
+      max-height: calc(100vh - 280px);
+      overflow: auto;
+      background: var(--bg-card);
+    }
+    .markdown h1, .markdown h2, .markdown h3 {
+      font-family: 'Playfair Display', serif;
+      margin: 16px 0 10px;
+      line-height: 1.25;
+    }
+    .markdown h1 { font-size: 28px; }
+    .markdown h2 { font-size: 22px; }
+    .markdown h3 { font-size: 18px; }
+    .markdown p, .markdown ul, .markdown ol { margin: 10px 0; }
+    .markdown ul, .markdown ol { padding-left: 20px; }
+    .markdown hr { border: 0; border-top: 1px solid var(--border); margin: 16px 0; }
+    .markdown blockquote {
+      border-left: 4px solid var(--accent-amber);
+      padding: 10px 12px;
+      margin: 12px 0;
+      background: var(--bg-secondary);
+      border-radius: 10px;
+      color: var(--text-secondary);
+    }
+    .markdown code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.95em;
+      background: var(--bg-secondary);
+      padding: 2px 6px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .markdown pre {
+      position: relative;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      overflow: auto;
+      margin: 12px 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .markdown pre code { background: transparent; border: none; padding: 0; }
+    .code-copy {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.85);
+      cursor: pointer;
+      font-weight: 900;
+      font-size: 12px;
+    }
+    [data-theme="dark"] .code-copy { background: rgba(21,21,21,0.85); }
+    .markdown img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      margin: 10px 0;
+      display: block;
+    }
+    .markdown a { color: var(--primary); }
+
+    .sections {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .section-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      background: var(--bg-card);
+    }
+    .section-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .section-title { font-weight: 900; }
+    .section-snippet {
+      margin-top: 8px;
+      color: var(--text-secondary);
+      font-size: 13px;
+      white-space: pre-wrap;
+      max-height: 80px;
+      overflow: hidden;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      border-left: 4px solid var(--primary);
+      padding: 12px 14px;
+      border-radius: 14px;
+      min-width: 260px;
+      display: none;
+      z-index: 999;
+    }
+    .toast.show { display: block; }
+    .toast-title { font-weight: 900; margin-bottom: 2px; }
+    .toast-sub { color: var(--text-muted); font-size: 12px; }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .main { grid-template-columns: 1fr; }
+      .markdown { max-height: none; }
+    }
+    @media (max-width: 800px) {
+      .controls { grid-template-columns: 1fr; }
+      .header-content { padding: 0 16px; }
+      .main { padding: 18px 16px; }
+      .page-title { font-size: 40px; }
+      .header-nav .nav-link { padding: 8px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <a class="brand" href="/">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" fill="white">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>MAKE IT HAPPEN</h1>
+          <span class="tagline">Content Dashboard</span>
+        </div>
+      </a>
+      <nav class="header-nav">
+        <a href="/" class="nav-link">📋 Dashboard</a>
+        <a href="/pkb" class="nav-link">🧠 Knowledge Base</a>
+        <a href="/content" class="nav-link active">✍️ Content</a>
+        <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="status-bar" id="statusBar">
+    <div class="status-dot" id="statusDot"></div>
+    <span id="statusText">Content laden…</span>
+    <div class="status-stat"><strong id="statTotal">–</strong> posts</div>
+    <div class="status-stat"><strong id="statDraft">–</strong> draft</div>
+    <div class="status-stat"><strong id="statReady">–</strong> ready</div>
+    <div class="status-stat"><strong id="statPosted">–</strong> posted</div>
+  </div>
+
+  <main class="main">
+    <div class="page-header">
+      <div>
+        <h2 class="page-title">CONTENT <span>MANAGER</span></h2>
+        <p class="page-subtitle">Browse, render, copy & post — direct uit je <code>/content</code> folder</p>
+      </div>
+      <button class="btn primary" id="refreshBtn" onclick="refreshAll()">↻ Refresh</button>
+    </div>
+
+    <div class="controls">
+      <input class="input" id="searchInput" placeholder="Zoek op titel, preview, filename…" oninput="renderList()" />
+      <select class="select" id="statusFilter" onchange="renderList()">
+        <option value="all">Status: All</option>
+        <option value="draft">Draft</option>
+        <option value="ready">Ready</option>
+        <option value="posted">Posted</option>
+      </select>
+      <select class="select" id="sortSelect" onchange="renderList()">
+        <option value="createdDesc">Sort: Created (new → old)</option>
+        <option value="createdAsc">Sort: Created (old → new)</option>
+        <option value="modifiedDesc">Sort: Modified (new → old)</option>
+        <option value="modifiedAsc">Sort: Modified (old → new)</option>
+      </select>
+      <button class="btn" onclick="clearFilters()">Clear</button>
+    </div>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span class="panel-title">🗂️ POSTS</span>
+          <span class="chip" id="listCountChip">–</span>
+        </div>
+        <div class="detail-info">
+          <span>Auto-refresh: <strong id="autoRefreshLabel" style="color:var(--text-primary);">ON</strong></span>
+          <button class="btn small ghost" onclick="toggleAutoRefresh()" title="Auto-refresh on/off">⏱️</button>
+        </div>
+      </div>
+      <div class="panel-body">
+        <div class="list" id="fileList"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="detailPanel">
+      <div class="panel-header">
+        <div>
+          <div class="detail-title" id="detailTitle">Selecteer een post…</div>
+          <div class="detail-subtitle" id="detailSubtitle">Klik links op een bestand om de markdown te renderen.</div>
+        </div>
+        <div class="detail-toolbar">
+          <button class="btn small" id="copyAllBtn" onclick="copyAll()" disabled>📋 Copy All</button>
+          <button class="btn small" id="openRawBtn" onclick="openRaw()" disabled>↗ Open Raw</button>
+        </div>
+      </div>
+      <div class="panel-body" style="padding: 14px 18px; border-bottom: 1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+        <div class="detail-info" id="detailMeta"></div>
+        <div id="detailStatus"></div>
+      </div>
+      <div class="panel-body" style="padding: 18px; border-bottom: 1px solid var(--border);">
+        <div class="panel-title" style="margin-bottom: 10px;">🧩 SECTIONS (Copy)</div>
+        <div class="sections" id="sectionsList"></div>
+      </div>
+      <div class="markdown" id="markdownView"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">
+    <div class="toast-title" id="toastTitle">Copied</div>
+    <div class="toast-sub" id="toastSub">Naar clipboard</div>
+  </div>
+
+  <script>
+    const state = {
+      files: [],
+      selected: null,
+      selectedMarkdown: '',
+      autoRefresh: true,
+      autoRefreshTimer: null,
+      lastListSignature: null
+    };
+
+    function setStatus(ok, text) {
+      const dot = document.getElementById('statusDot');
+      const label = document.getElementById('statusText');
+      dot.classList.toggle('offline', !ok);
+      label.textContent = text;
+    }
+
+    function formatDate(iso) {
+      if (!iso) return '–';
+      try {
+        return new Intl.DateTimeFormat('nl-BE', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(iso));
+      } catch {
+        return iso;
+      }
+    }
+
+    function statusChip(status) {
+      const s = (status || 'draft').toLowerCase();
+      const label = s === 'ready' ? '✅ Ready' : s === 'posted' ? '📮 Posted' : '📝 Draft';
+      return `<span class="chip ${s}">${label}</span>`;
+    }
+
+    function toast(title, sub) {
+      const el = document.getElementById('toast');
+      document.getElementById('toastTitle').textContent = title || 'Copied';
+      document.getElementById('toastSub').textContent = sub || 'Naar clipboard';
+      el.classList.add('show');
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.remove('show'), 1800);
+    }
+
+    async function copyText(text, label) {
+      try {
+        await navigator.clipboard.writeText(text);
+        toast('Copied', label || 'Naar clipboard');
+      } catch (e) {
+        toast('Copy failed', e.message || 'Browser blocked clipboard');
+      }
+    }
+
+    function stripFrontMatter(md) {
+      const txt = md || '';
+      const cleaned = txt.startsWith('---') ? txt : txt.replace(/^\uFEFF/, '');
+      if (!cleaned.startsWith('---')) return txt;
+      const end = cleaned.indexOf('\\n---', 3);
+      if (end === -1) return txt;
+      const after = cleaned.indexOf('\\n', end + 4);
+      return after === -1 ? '' : cleaned.slice(after + 1);
+    }
+
+    function extractSections(md) {
+      const text = stripFrontMatter(md || '');
+      const lines = text.split('\\n');
+      const sections = [];
+      let current = { title: 'Top', level: 0, start: 0 };
+      const push = (end) => {
+        const content = lines.slice(current.start, end).join('\\n').trim();
+        if (content.length > 0) {
+          sections.push({ title: current.title, level: current.level, content });
+        }
+      };
+      for (let i = 0; i < lines.length; i++) {
+        const m = lines[i].match(/^(#{2,3})\\s+(.+)\\s*$/);
+        if (!m) continue;
+        push(i);
+        current = { title: m[2].trim(), level: m[1].length, start: i + 1 };
+      }
+      push(lines.length);
+
+      // Prefer real sections; if nothing found, single "All"
+      if (sections.length === 0) return [{ title: 'All', level: 0, content: text.trim() }];
+      return sections;
+    }
+
+    function extractFencedBlocks(md) {
+      const blocks = [];
+      const re = /```([a-zA-Z0-9_-]*)\\n([\\s\\S]*?)\\n```/g;
+      let m;
+      while ((m = re.exec(md)) !== null) {
+        const lang = (m[1] || '').trim();
+        const code = (m[2] || '').trimEnd();
+        if (code.trim().length) blocks.push({ lang, code });
+      }
+      return blocks;
+    }
+
+    async function fetchList() {
+      const resp = await fetch('/api/content', { cache: 'no-store' });
+      if (!resp.ok) throw new Error(`API error: ${resp.status}`);
+      const data = await resp.json();
+      state.files = Array.isArray(data.files) ? data.files : [];
+      state.lastListSignature = state.files.map(f => `${f.filename}:${f.modifiedAt}:${f.sizeBytes}`).join('|');
+      return state.files;
+    }
+
+    function renderStats() {
+      const total = state.files.length;
+      const draft = state.files.filter(f => f.status === 'draft').length;
+      const ready = state.files.filter(f => f.status === 'ready').length;
+      const posted = state.files.filter(f => f.status === 'posted').length;
+      document.getElementById('statTotal').textContent = total;
+      document.getElementById('statDraft').textContent = draft;
+      document.getElementById('statReady').textContent = ready;
+      document.getElementById('statPosted').textContent = posted;
+      setStatus(true, `Loaded ${total} file(s)`);
+    }
+
+    function sortedFilteredFiles() {
+      const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+      const status = document.getElementById('statusFilter').value;
+      const sort = document.getElementById('sortSelect').value;
+
+      let out = state.files.slice();
+      if (status !== 'all') out = out.filter(f => (f.status || 'draft') === status);
+      if (q) {
+        out = out.filter(f =>
+          (f.title || '').toLowerCase().includes(q) ||
+          (f.filename || '').toLowerCase().includes(q) ||
+          (f.preview || '').toLowerCase().includes(q)
+        );
+      }
+
+      const byIso = (a, b, key, dir) => {
+        const av = new Date(a[key] || 0).getTime();
+        const bv = new Date(b[key] || 0).getTime();
+        return dir === 'asc' ? av - bv : bv - av;
+      };
+
+      if (sort === 'createdAsc') out.sort((a, b) => byIso(a, b, 'createdAt', 'asc'));
+      else if (sort === 'createdDesc') out.sort((a, b) => byIso(a, b, 'createdAt', 'desc'));
+      else if (sort === 'modifiedAsc') out.sort((a, b) => byIso(a, b, 'modifiedAt', 'asc'));
+      else out.sort((a, b) => byIso(a, b, 'modifiedAt', 'desc'));
+
+      return out;
+    }
+
+    function renderList() {
+      const list = document.getElementById('fileList');
+      const files = sortedFilteredFiles();
+      document.getElementById('listCountChip').textContent = `${files.length} zichtbaar`;
+
+      list.innerHTML = files.map(f => {
+        const active = state.selected && state.selected.filename === f.filename ? 'active' : '';
+        return `
+          <div class="file-card ${active}" onclick="selectFile('${encodeURIComponent(f.filename)}')">
+            <div class="file-top">
+              <div style="min-width:0;">
+                <div class="file-title">${escapeHtml(f.title || f.filename)}</div>
+                <div class="file-meta">
+                  <span>${escapeHtml(f.filename)}</span>
+                  <span>•</span>
+                  <span>Created: ${escapeHtml(formatDate(f.createdAt))}</span>
+                </div>
+              </div>
+              <div>${statusChip(f.status)}</div>
+            </div>
+            <div class="preview">${escapeHtml((f.preview || '').slice(0, 520))}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function escapeHtml(s) {
+      return String(s || '')
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('\"', '&quot;')
+        .replaceAll(\"'\", '&#039;');
+    }
+
+    function openRaw() {
+      if (!state.selected) return;
+      const url = `/api/content/${encodeURIComponent(state.selected.filename)}`;
+      window.open(url, '_blank', 'noopener');
+    }
+
+    function copyAll() {
+      if (!state.selectedMarkdown) return;
+      copyText(stripFrontMatter(state.selectedMarkdown).trim(), `All: ${state.selected?.filename || ''}`);
+    }
+
+    function buildMarked() {
+      if (!window.marked) return null;
+      const renderer = new marked.Renderer();
+      renderer.image = (href, title, text) => {
+        const src = (href || '').trim();
+        const isAbs = /^https?:\\/\\//i.test(src) || /^data:/i.test(src) || src.startsWith('/');
+        const safe = isAbs ? src : `/content-asset/${encodeURI(src.replace(/^\\.\\//, ''))}`;
+        const t = title ? ` title=\"${escapeHtml(title)}\"` : '';
+        const alt = escapeHtml(text || '');
+        return `<img src=\"${safe}\" alt=\"${alt}\"${t} loading=\"lazy\" />`;
+      };
+      renderer.link = (href, title, text) => {
+        const h = (href || '').trim();
+        const t = title ? ` title=\"${escapeHtml(title)}\"` : '';
+        const rel = ' rel="noopener noreferrer"';
+        const target = ' target="_blank"';
+        return `<a href=\"${escapeHtml(h)}\"${t}${target}${rel}>${text}</a>`;
+      };
+
+      marked.setOptions({
+        gfm: true,
+        breaks: true,
+        renderer,
+        highlight(code, lang) {
+          if (!window.hljs) return code;
+          try {
+            if (lang && hljs.getLanguage(lang)) return hljs.highlight(code, { language: lang }).value;
+            return hljs.highlightAuto(code).value;
+          } catch {
+            return code;
+          }
+        }
+      });
+      return marked;
+    }
+
+    function attachCodeCopyButtons(container) {
+      const pres = container.querySelectorAll('pre');
+      pres.forEach(pre => {
+        if (pre.querySelector('.code-copy')) return;
+        const btn = document.createElement('button');
+        btn.className = 'code-copy';
+        btn.textContent = 'Copy';
+        btn.addEventListener('click', async (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const code = pre.querySelector('code')?.innerText || '';
+          await copyText(code.trimEnd(), 'Code block');
+        });
+        pre.appendChild(btn);
+      });
+    }
+
+    function renderSections(md) {
+      const sectionsEl = document.getElementById('sectionsList');
+      const sections = extractSections(md);
+      sectionsEl.innerHTML = sections.map((s, idx) => {
+        const snippet = (s.content || '').trim().slice(0, 200);
+        return `
+          <div class="section-item">
+            <div class="section-top">
+              <div class="section-title">${escapeHtml(s.title || `Section ${idx+1}`)}</div>
+              <button class="btn small" onclick="copySection(${idx})">📋 Copy</button>
+            </div>
+            <div class="section-snippet">${escapeHtml(snippet)}</div>
+          </div>
+        `;
+      }).join('');
+
+      state._sections = sections;
+    }
+
+    function copySection(idx) {
+      const s = state._sections?.[idx];
+      if (!s) return;
+      const blocks = extractFencedBlocks(s.content || '');
+      // If exactly one fenced block exists (common for caption/hashtags), copy that block.
+      if (blocks.length === 1) {
+        copyText(blocks[0].code.trim(), `${s.title} (block)`);
+        return;
+      }
+      copyText((s.content || '').trim(), s.title || 'Section');
+    }
+
+    async function selectFile(encodedFilename) {
+      const filename = decodeURIComponent(encodedFilename);
+      const resp = await fetch(`/api/content/${encodeURIComponent(filename)}`, { cache: 'no-store' });
+      if (!resp.ok) throw new Error(`API error: ${resp.status}`);
+      const data = await resp.json();
+      state.selected = data;
+      state.selectedMarkdown = data.markdown || '';
+
+      const qs = new URLSearchParams(location.search);
+      qs.set('file', filename);
+      history.replaceState(null, '', `${location.pathname}?${qs.toString()}`);
+
+      document.getElementById('detailTitle').textContent = data.title || data.filename || 'Post';
+      document.getElementById('detailSubtitle').textContent = data.filename || '';
+      document.getElementById('detailMeta').innerHTML = `
+        <span><strong style="color:var(--text-primary);">Created</strong>: ${escapeHtml(formatDate(data.createdAt))}</span>
+        <span>•</span>
+        <span><strong style="color:var(--text-primary);">Modified</strong>: ${escapeHtml(formatDate(data.modifiedAt))}</span>
+        <span>•</span>
+        <span><strong style="color:var(--text-primary);">Size</strong>: ${Math.round((data.sizeBytes || 0)/1024)} KB</span>
+      `;
+      document.getElementById('detailStatus').innerHTML = statusChip(data.status);
+
+      document.getElementById('copyAllBtn').disabled = !state.selectedMarkdown;
+      document.getElementById('openRawBtn').disabled = !data?.filename;
+
+      renderSections(state.selectedMarkdown);
+
+      const m = buildMarked();
+      const view = document.getElementById('markdownView');
+      if (!m) {
+        view.innerHTML = `<div style="padding:16px;color:var(--text-secondary);">Markdown renderer niet geladen (CDN blocked). Vendor <code>marked</code> + <code>highlight.js</code> lokaal in <code>agency/public/</code> voor offline gebruik.</div>`;
+        return;
+      }
+      view.innerHTML = marked.parse(state.selectedMarkdown);
+      attachCodeCopyButtons(view);
+
+      renderList();
+    }
+
+    async function refreshAll() {
+      try {
+        setStatus(true, 'Refreshing…');
+        await fetchList();
+        renderStats();
+        renderList();
+
+        // Refresh detail if open and file changed
+        const fileParam = new URLSearchParams(location.search).get('file');
+        if (fileParam) {
+          const selected = state.files.find(f => f.filename === fileParam);
+          if (selected && state.selected && selected.modifiedAt !== state.selected.modifiedAt) {
+            await selectFile(encodeURIComponent(fileParam));
+            toast('Updated', 'File refreshed from disk');
+          }
+        }
+      } catch (e) {
+        setStatus(false, `Offline: ${e.message}`);
+      }
+    }
+
+    function clearFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('statusFilter').value = 'all';
+      document.getElementById('sortSelect').value = 'createdDesc';
+      renderList();
+    }
+
+    function toggleAutoRefresh() {
+      state.autoRefresh = !state.autoRefresh;
+      document.getElementById('autoRefreshLabel').textContent = state.autoRefresh ? 'ON' : 'OFF';
+      if (state.autoRefresh) {
+        startAutoRefresh();
+        toast('Auto-refresh', 'Enabled');
+      } else {
+        stopAutoRefresh();
+        toast('Auto-refresh', 'Disabled');
+      }
+    }
+
+    function startAutoRefresh() {
+      stopAutoRefresh();
+      state.autoRefreshTimer = setInterval(async () => {
+        try {
+          const before = state.lastListSignature;
+          await fetchList();
+          if (before && before !== state.lastListSignature) {
+            renderStats();
+            renderList();
+          }
+        } catch {}
+      }, 15000);
+    }
+
+    function stopAutoRefresh() {
+      if (state.autoRefreshTimer) clearInterval(state.autoRefreshTimer);
+      state.autoRefreshTimer = null;
+    }
+
+    function toggleTheme() {
+      const root = document.documentElement;
+      const isDark = root.getAttribute('data-theme') === 'dark';
+      root.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      localStorage.setItem('theme', isDark ? 'light' : 'dark');
+      document.getElementById('themeBtn').textContent = isDark ? '🌙' : '☀️';
+    }
+
+    function loadTheme() {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        document.getElementById('themeBtn').textContent = '☀️';
+      } else {
+        document.documentElement.setAttribute('data-theme', 'light');
+        document.getElementById('themeBtn').textContent = '🌙';
+      }
+    }
+
+    async function init() {
+      loadTheme();
+      try {
+        await fetchList();
+        renderStats();
+        renderList();
+        const file = new URLSearchParams(location.search).get('file');
+        if (file) {
+          const exists = state.files.some(f => f.filename === file);
+          if (exists) await selectFile(encodeURIComponent(file));
+        }
+        if (state.autoRefresh) startAutoRefresh();
+      } catch (e) {
+        setStatus(false, `Offline: ${e.message}`);
+      }
+    }
+
+    window.selectFile = async (encoded) => {
+      try { await selectFile(encoded); } catch (e) { toast('Load failed', e.message); }
+    };
+    window.copySection = (idx) => copySection(idx);
+
+    init();
+  </script>
+</body>
+</html>
+

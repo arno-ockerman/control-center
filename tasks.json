@@ -1,11 +1,11 @@
 {
-  "lastSync": "2026-02-18T07:01:29.742302Z",
+  "lastSync": "2026-02-21T09:00:35.138Z",
   "team": [
     {
       "id": "jarvis",
       "name": "Jarvis",
       "role": "Agency Manager & Orchestrator",
-      "model": "Claude Sonnet 4.5",
+      "model": "Claude Opus 4 5",
       "status": "active",
       "avatar": "J",
       "color": "burgundy"
@@ -14,7 +14,7 @@
       "id": "mike",
       "name": "Mike",
       "role": "Coding Master",
-      "model": "Codex GPT 5.2",
+      "model": "Codex GPT 5.3",
       "status": "active",
       "avatar": "M",
       "color": "green"
@@ -23,7 +23,7 @@
       "id": "kate",
       "name": "Kate",
       "role": "Content Manager",
-      "model": "DeepSeek R1",
+      "model": "Gpt 5.3 Codex",
       "status": "idle",
       "avatar": "K",
       "color": "amber"
@@ -135,7 +135,7 @@
         "club-app",
         "priority-1"
       ],
-      "notes": "\ud83c\udfaf PRIORITY #1. Mike bezig met: Clerk auth + Schedule + Booking flow. Clerk key geconfigureerd.",
+      "notes": "🎯 PRIORITY #1. Mike bezig met: Clerk auth + Schedule + Booking flow. Clerk key geconfigureerd.",
       "estimatedHours": 60
     },
     {
@@ -214,6 +214,47 @@
     }
   ],
   "approvals": [],
+  "dailySuggestions": [
+    {
+      "id": "daily-022",
+      "title": "Instagram Content Calendar - Week 8 (26 feb - 2 mrt)",
+      "description": "Plan 3 posts voor deze week: 1x transformatie verhaal, 1x training tip, 1x community/challenge teaser. Include stories strategie.",
+      "column": "assigned",
+      "assignee": "kate",
+      "priority": "high",
+      "progress": 0,
+      "createdAt": "2026-02-22T06:50:00Z",
+      "tags": ["content", "instagram", "weekly-planning"],
+      "notes": "Zondag = perfecte dag voor weekplanning. Consistent content is key voor groei.",
+      "estimatedHours": 2
+    },
+    {
+      "id": "daily-023",
+      "title": "Meal Prep Planning Ma-Wo (High Protein)",
+      "description": "Plan 3 dagen meals: ½ veggies, ¼ protein (~25g), ¼ carbs. Geen carbs bij diner. High-protein afternoon snack.",
+      "column": "assigned",
+      "assignee": "jarvis",
+      "priority": "medium",
+      "progress": 0,
+      "createdAt": "2026-02-22T06:50:00Z",
+      "tags": ["nutrition", "meal-prep", "health"],
+      "notes": "Voorbereiding = succes. Arno's macro targets respecteren + Herbalife supplementen.",
+      "estimatedHours": 1
+    },
+    {
+      "id": "daily-024",
+      "title": "Multi-Club App: Progress Review & Next Milestone",
+      "description": "Check met Mike: MVP staat op 45%. Bepaal wat er deze week af moet om naar 70% te gaan. Clerk auth werkt?",
+      "column": "assigned",
+      "assignee": "jarvis",
+      "priority": "high",
+      "progress": 0,
+      "createdAt": "2026-02-22T06:50:00Z",
+      "tags": ["club-app", "review", "coordination"],
+      "notes": "Priority #1 project. Momentum vasthouden. Mike moet duidelijke targets hebben.",
+      "estimatedHours": 1
+    }
+  ],
   "stats": {
     "total": 12,
     "byColumn": {
@@ -224,8 +265,8 @@
       "done": 4
     },
     "pendingApprovals": 0,
-    "activeCronJobs": 8,
-    "recentMemories": 6
+    "activeCronJobs": 0,
+    "recentMemories": 5
   },
   "lastUpdated": "2026-02-17T08:15:00.000Z"
 }

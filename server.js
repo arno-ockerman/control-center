@@ -1,7 +1,7 @@
 import express from 'express';
 import cors from 'cors';
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
-import { join, dirname } from 'path';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, promises as fsp } from 'fs';
+import { join, dirname, resolve, extname } from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -11,6 +11,8 @@ const app = express();
 const PORT = process.env.PORT || 3333;
 const HOST = process.env.HOST || '0.0.0.0';
 const TASKS_FILE = join(__dirname, 'tasks.json');
+const PKB_URL = process.env.PKB_URL || 'http://localhost:3335';
+const CONTENT_DIR = process.env.CONTENT_DIR || join(__dirname, '..', 'content');
 
 // Middleware
 app.use(cors());
@@ -20,6 +22,78 @@ app.use(express.static(join(__dirname, 'public')));
 // Ensure public directory exists
 if (!existsSync(join(__dirname, 'public'))) {
   mkdirSync(join(__dirname, 'public'));
+}
+
+function safeResolveWithin(rootDir, relPath) {
+  const absPath = resolve(rootDir, relPath);
+  const rootWithSep = rootDir.endsWith('/') ? rootDir : `${rootDir}/`;
+  if (!absPath.startsWith(rootWithSep)) return null;
+  return absPath;
+}
+
+function isSafeMdFilename(filename) {
+  if (!filename) return false;
+  if (filename.includes('/') || filename.includes('\\')) return false;
+  if (filename.includes('\0')) return false;
+  if (filename.includes('..')) return false;
+  if (!filename.toLowerCase().endsWith('.md')) return false;
+  // Allow spaces + common punctuation in filenames, but avoid exotic/path-like chars.
+  return /^[a-zA-Z0-9._ -]+\.md$/i.test(filename);
+}
+
+async function readFileLimitedUtf8(filePath, maxBytes = 64 * 1024) {
+  const fileHandle = await fsp.open(filePath, 'r');
+  try {
+    const { size } = await fileHandle.stat();
+    const bytesToRead = Math.min(size, maxBytes);
+    const buffer = Buffer.alloc(bytesToRead);
+    const { bytesRead } = await fileHandle.read(buffer, 0, bytesToRead, 0);
+    return buffer.subarray(0, bytesRead).toString('utf8');
+  } finally {
+    await fileHandle.close();
+  }
+}
+
+function stripFrontMatter(md) {
+  const trimmed = md.startsWith('---') ? md : md.replace(/^\uFEFF/, '');
+  if (!trimmed.startsWith('---')) return md;
+  const end = trimmed.indexOf('\n---', 3);
+  if (end === -1) return md;
+  const after = trimmed.indexOf('\n', end + 4);
+  return after === -1 ? '' : trimmed.slice(after + 1);
+}
+
+function detectStatus(md) {
+  const text = md.toLowerCase();
+  // Quick frontmatter status: status: draft|ready|posted|published
+  const fm = md.startsWith('---') ? md.slice(0, md.indexOf('\n---', 3) + 4) : '';
+  const fmMatch = fm.match(/^\s*status\s*:\s*(draft|ready|posted|published)\s*$/im);
+  if (fmMatch) {
+    const v = fmMatch[1].toLowerCase();
+    if (v === 'published') return 'posted';
+    return v;
+  }
+
+  const statusLine = text.match(/^\s*\*\*status:\*\*\s*(.+)\s*$/im) || text.match(/^\s*status\s*:\s*(.+)\s*$/im);
+  const statusValue = statusLine?.[1] || '';
+
+  if (statusValue.includes('posted') || statusValue.includes('published') || statusValue.includes('gepost')) return 'posted';
+  if (statusValue.includes('ready') || statusValue.includes('klaar') || statusValue.includes('execute')) return 'ready';
+  if (statusValue.includes('draft') || statusValue.includes('wip') || statusValue.includes('concept')) return 'draft';
+
+  // Heuristic fallback
+  if (text.includes('✅ ready') || text.includes('ready to execute')) return 'ready';
+  return 'draft';
+}
+
+function buildPreview(md, maxLines = 6) {
+  const body = stripFrontMatter(md);
+  const lines = body
+    .split('\n')
+    .map(l => l.trimEnd())
+    .filter(l => l.trim().length > 0)
+    .slice(0, maxLines);
+  return lines.join('\n');
 }
 
 // Load tasks
@@ -160,7 +234,8 @@ app.get('/auth/google', async (req, res) => {
         'https://www.googleapis.com/auth/gmail.modify',
         'https://www.googleapis.com/auth/calendar'
       ],
-      prompt: 'consent'
+      prompt: 'consent',
+      redirect_uri: env.GOOGLE_REDIRECT_URI  // Explicit redirect_uri fix
     });
     
     res.redirect(authUrl);
@@ -474,6 +549,159 @@ app.post('/api/tasks', (req, res) => {
   } catch (error) {
     res.status(500).json({ error: error.message });
   }
+});
+
+// ─── CONTENT API ──────────────────────────────────────────────────────────────
+
+// List all content files
+app.get('/api/content', async (req, res) => {
+  try {
+    const entries = await fsp.readdir(CONTENT_DIR, { withFileTypes: true });
+    const mdFiles = entries
+      .filter(e => e.isFile() && e.name.toLowerCase().endsWith('.md'))
+      .map(e => e.name);
+
+    const files = await Promise.all(mdFiles.map(async (filename) => {
+      const absPath = safeResolveWithin(CONTENT_DIR, filename);
+      if (!absPath) return null;
+
+      const stat = await fsp.stat(absPath);
+      const createdAt = stat.birthtime && stat.birthtime.getTime() > 0 ? stat.birthtime : stat.ctime;
+      const modifiedAt = stat.mtime;
+
+      const head = await readFileLimitedUtf8(absPath, 96 * 1024);
+      const status = detectStatus(head);
+      const preview = buildPreview(head, 8);
+      const titleMatch = stripFrontMatter(head).match(/^\s*#\s+(.+)\s*$/m);
+      const title = titleMatch?.[1]?.trim() || filename.replace(/\.md$/i, '');
+
+      return {
+        filename,
+        title,
+        status,
+        preview,
+        createdAt: createdAt.toISOString(),
+        modifiedAt: modifiedAt.toISOString(),
+        sizeBytes: stat.size
+      };
+    }));
+
+    const cleaned = files.filter(Boolean);
+    cleaned.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+
+    res.set('Cache-Control', 'no-store');
+    res.json({ contentDir: CONTENT_DIR, files: cleaned });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
+
+// Get single file content
+app.get('/api/content/:filename', async (req, res) => {
+  try {
+    const filename = req.params.filename;
+    if (!isSafeMdFilename(filename)) {
+      return res.status(400).json({ error: 'Invalid filename' });
+    }
+
+    const absPath = safeResolveWithin(CONTENT_DIR, filename);
+    if (!absPath) return res.status(400).json({ error: 'Invalid path' });
+
+    const stat = await fsp.stat(absPath);
+    const createdAt = stat.birthtime && stat.birthtime.getTime() > 0 ? stat.birthtime : stat.ctime;
+    const modifiedAt = stat.mtime;
+
+    const markdown = await fsp.readFile(absPath, 'utf8');
+    const status = detectStatus(markdown);
+    const titleMatch = stripFrontMatter(markdown).match(/^\s*#\s+(.+)\s*$/m);
+    const title = titleMatch?.[1]?.trim() || filename.replace(/\.md$/i, '');
+
+    res.set('Cache-Control', 'no-store');
+    res.json({
+      filename,
+      title,
+      status,
+      createdAt: createdAt.toISOString(),
+      modifiedAt: modifiedAt.toISOString(),
+      sizeBytes: stat.size,
+      markdown
+    });
+  } catch (error) {
+    if (String(error?.code) === 'ENOENT') {
+      return res.status(404).json({ error: 'File not found' });
+    }
+    res.status(500).json({ error: error.message });
+  }
+});
+
+// Serve content assets (images/videos) referenced from markdown
+app.get('/content-asset/*', async (req, res) => {
+  try {
+    const relPath = req.params[0] || '';
+    const absPath = safeResolveWithin(CONTENT_DIR, relPath);
+    if (!absPath) return res.status(400).send('Invalid path');
+
+    const ext = extname(absPath).toLowerCase();
+    const allowed = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.avif', '.mp4', '.mov']);
+    if (!allowed.has(ext)) return res.status(415).send('Unsupported asset type');
+
+    res.set('Cache-Control', 'public, max-age=3600');
+    res.sendFile(absPath);
+  } catch (error) {
+    if (String(error?.code) === 'ENOENT') {
+      return res.status(404).send('Not found');
+    }
+    res.status(500).send('Error');
+  }
+});
+
+// ─── PKB PROXY ROUTES ─────────────────────────────────────────────────────────
+// Generic pass-through so frontend can call /api/pkb/* for any PKB endpoint.
+app.use('/api/pkb', async (req, res) => {
+  try {
+    const targetUrl = `${PKB_URL}/api${req.url}`;
+    const method = req.method.toUpperCase();
+    const headers = { Accept: 'application/json' };
+    const options = { method, headers };
+
+    if (method !== 'GET' && method !== 'HEAD') {
+      headers['Content-Type'] = 'application/json';
+      options.body = JSON.stringify(req.body || {});
+    }
+
+    const upstream = await fetch(targetUrl, options);
+    const contentType = upstream.headers.get('content-type') || '';
+    const raw = await upstream.text();
+
+    res.status(upstream.status);
+    if (contentType) {
+      res.set('Content-Type', contentType);
+    }
+
+    if (!raw) {
+      res.end();
+      return;
+    }
+
+    if (contentType.includes('application/json')) {
+      res.send(raw);
+      return;
+    }
+
+    res.send(raw);
+  } catch (e) {
+    res.status(503).json({ error: 'PKB server niet bereikbaar', details: e.message });
+  }
+});
+
+// Serve PKB page
+app.get('/pkb', (req, res) => {
+  res.sendFile(join(__dirname, 'public', 'pkb.html'));
+});
+
+// Serve Content page
+app.get('/content', (req, res) => {
+  res.sendFile(join(__dirname, 'public', 'content.html'));
 });
 
 // Health check

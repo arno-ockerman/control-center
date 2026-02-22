@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge Base – Make It Happen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;500;600&family=Red+Hat+Display:wght@400;500;600;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================
+       MAKE IT HAPPEN – Knowledge Base
+       Brand: Burgundy #620E06 | Green #425C59
+    ============================================ */
+    :root {
+      --primary:        #620E06;
+      --primary-light:  #8a2018;
+      --primary-dark:   #4a0b04;
+      --primary-glow:   rgba(98, 14, 6, 0.15);
+      --accent-green:   #425C59;
+      --accent-green-light: #526e6b;
+      --accent-amber:   #D5CBBA;
+      --bg-primary:     #FEFEFE;
+      --bg-secondary:   #F5F4F3;
+      --bg-card:        #FFFFFF;
+      --bg-hover:       #F0EFEE;
+      --border:         #E8E6E5;
+      --border-dark:    #D0CDCB;
+      --text-primary:   #000000;
+      --text-secondary: #4A4A4A;
+      --text-muted:     #A1A09D;
+      --shadow-sm:      0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md:      0 4px 12px rgba(0,0,0,0.08);
+      --shadow-lg:      0 8px 30px rgba(0,0,0,0.1);
+      --shadow-primary: 0 4px 20px rgba(98,14,6,0.25);
+      --transition:     0.2s ease;
+      --header-height:  72px;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary:     #0a0a0a;
+      --bg-secondary:   #111111;
+      --bg-card:        #151515;
+      --bg-hover:       #1a1a1a;
+      --border:         #252525;
+      --border-dark:    #333333;
+      --text-primary:   #FEFEFE;
+      --text-secondary: #B0B0B0;
+      --text-muted:     #A1A09D;
+      --shadow-sm:      0 1px 3px rgba(0,0,0,0.3);
+      --shadow-md:      0 4px 12px rgba(0,0,0,0.4);
+      --shadow-lg:      0 8px 30px rgba(0,0,0,0.5);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Red Hat Display', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* ── HEADER ─────────────────────────────── */
+    .header {
+      background: var(--bg-card);
+      height: var(--header-height);
+      border-bottom: 3px solid var(--primary);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-md);
+    }
+    .header-content {
+      max-width: 1400px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+    }
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: var(--primary);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-primary);
+    }
+    .logo svg { width: 28px; height: 28px; }
+    .brand-text h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 3px;
+      color: var(--text-primary);
+    }
+    .brand-text .tagline {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-link {
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      transition: var(--transition);
+      letter-spacing: 0.5px;
+    }
+    .nav-link:hover { background: var(--bg-hover); color: var(--text-primary); }
+    .nav-link.active {
+      background: var(--primary-glow);
+      color: var(--primary);
+      border: 1px solid rgba(98,14,6,0.2);
+    }
+    .theme-toggle {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-secondary);
+      cursor: pointer;
+      font-size: 16px;
+      display: flex; align-items: center; justify-content: center;
+      transition: var(--transition);
+    }
+    .theme-toggle:hover { border-color: var(--primary); }
+
+    /* ── STATUS BAR ──────────────────────────── */
+    .status-bar {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .status-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent-green);
+      animation: pulse 2s infinite;
+    }
+    .status-dot.offline { background: var(--primary); animation: none; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    .status-stat { display: flex; gap: 6px; }
+    .status-stat strong { color: var(--text-primary); font-weight: 700; }
+
+    /* ── MAIN LAYOUT ─────────────────────────── */
+    .main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 28px 24px;
+      display: grid;
+      grid-template-columns: 1fr 400px;
+      grid-template-rows: auto 1fr;
+      gap: 24px;
+    }
+
+    /* ── PAGE TITLE ──────────────────────────── */
+    .page-header {
+      grid-column: 1 / -1;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .page-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 48px;
+      letter-spacing: 4px;
+      line-height: 1;
+      color: var(--text-primary);
+    }
+    .page-title span { color: var(--primary); }
+    .page-subtitle {
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* ── CARDS / PANELS ──────────────────────── */
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .panel-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .panel-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px;
+      letter-spacing: 2px;
+      color: var(--text-primary);
+    }
+    .panel-badge {
+      background: var(--primary-glow);
+      color: var(--primary);
+      border: 1px solid rgba(98,14,6,0.2);
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .panel-body { padding: 20px; }
+
+    /* ── SEARCH ──────────────────────────────── */
+    .search-section { grid-column: 1 / -1; }
+    .search-container { position: relative; }
+    .search-input {
+      width: 100%;
+      padding: 16px 56px 16px 20px;
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      color: var(--text-primary);
+      font-family: 'Red Hat Display', sans-serif;
+      font-size: 16px;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+    .search-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px var(--primary-glow);
+    }
+    .search-input::placeholder { color: var(--text-muted); }
+    .search-btn {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px; height: 36px;
+      background: var(--primary);
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: var(--transition);
+    }
+    .search-btn:hover { background: var(--primary-light); }
+    .search-meta {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      min-height: 18px;
+    }
+
+    /* ── DOCUMENT LIST ───────────────────────── */
+    .docs-list { display: flex; flex-direction: column; gap: 12px; }
+    .doc-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: var(--transition);
+      position: relative;
+    }
+    .doc-card:hover { border-color: var(--primary); box-shadow: var(--shadow-md); }
+    .doc-card.search-result { border-left: 3px solid var(--primary); }
+    .doc-card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .doc-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text-primary);
+      flex: 1;
+    }
+    .doc-actions { display: flex; gap: 6px; flex-shrink: 0; }
+    .btn-delete {
+      width: 28px; height: 28px;
+      border: 1px solid var(--border);
+      background: var(--bg-secondary);
+      border-radius: 6px;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 13px;
+      display: flex; align-items: center; justify-content: center;
+      transition: var(--transition);
+    }
+    .btn-delete:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-glow); }
+    .doc-content {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .doc-footer { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .doc-category {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      background: var(--accent-green);
+      color: white;
+    }
+    .doc-category.general    { background: var(--text-muted); }
+    .doc-category.product    { background: var(--primary); }
+    .doc-category.business   { background: var(--accent-green); }
+    .doc-category.health     { background: #2E7D32; }
+    .doc-category.marketing  { background: #1565C0; }
+    .doc-category.training   { background: #6A1B9A; }
+    .doc-date {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .doc-score {
+      margin-left: auto;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* ── EMPTY STATE ─────────────────────────── */
+    .empty-state {
+      text-align: center;
+      padding: 48px 24px;
+      color: var(--text-muted);
+    }
+    .empty-state .icon { font-size: 48px; margin-bottom: 16px; }
+    .empty-state p { font-size: 15px; }
+    .empty-state small { font-size: 12px; margin-top: 6px; display: block; }
+
+    /* ── ADD DOCUMENT FORM ───────────────────── */
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 14px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-primary);
+      font-family: 'Red Hat Display', sans-serif;
+      font-size: 13px;
+      transition: var(--transition);
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-glow);
+    }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    /* ── BUTTONS ─────────────────────────────── */
+    .btn {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      font-family: 'Red Hat Display', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+      letter-spacing: 0.5px;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: var(--shadow-primary);
+      width: 100%;
+    }
+    .btn-primary:hover { background: var(--primary-light); transform: translateY(-1px); }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+    .btn-outline {
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+    /* ── TOAST NOTIFICATION ──────────────────── */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 18px;
+      box-shadow: var(--shadow-lg);
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 999;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s ease;
+      max-width: 320px;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+    .toast.success { border-left-color: var(--accent-green); }
+    .toast.error { border-left-color: var(--primary); }
+
+    /* ── SPINNER ─────────────────────────────── */
+    .spinner-wrap { display: flex; justify-content: center; padding: 40px; }
+    .spinner {
+      width: 32px; height: 32px;
+      border: 3px solid var(--border);
+      border-top-color: var(--primary);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── FILTER BAR ──────────────────────────── */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .filter-chip {
+      padding: 4px 12px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .filter-chip:hover, .filter-chip.active {
+      background: var(--primary-glow);
+      border-color: rgba(98,14,6,0.3);
+      color: var(--primary);
+    }
+
+    /* ── SCROLLBAR ───────────────────────────── */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border-dark); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+    /* ── RESPONSIVE ──────────────────────────── */
+    @media (max-width: 1024px) {
+      .main { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .main { padding: 16px; }
+      .page-title { font-size: 36px; }
+    }
+
+    /* ── VIEW TOGGLE ─────────────────────────── */
+    .view-tabs {
+      display: flex;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 16px;
+    }
+    .view-tab {
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -2px;
+      transition: var(--transition);
+    }
+    .view-tab.active { color: var(--primary); border-bottom-color: var(--primary); }
+    .view-tab:hover { color: var(--text-primary); }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-content">
+      <a class="brand" href="/">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" fill="white">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>MAKE IT HAPPEN</h1>
+          <span class="tagline">Knowledge Base</span>
+        </div>
+      </a>
+      <nav class="header-nav">
+        <a href="/" class="nav-link">📋 Dashboard</a>
+        <a href="/pkb" class="nav-link active">🧠 Knowledge Base</a>
+        <a href="/content" class="nav-link">✍️ Content</a>
+        <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- STATUS BAR -->
+  <div class="status-bar" id="statusBar">
+    <div class="status-dot" id="statusDot"></div>
+    <span id="statusText">Verbinden met PKB...</span>
+    <div class="status-stat"><strong id="statTotal">–</strong> documenten</div>
+    <div class="status-stat"><strong id="statIndexed">–</strong> geïndexeerd</div>
+    <div class="status-stat"><strong id="statCategories">–</strong> categorieën</div>
+  </div>
+
+  <!-- MAIN -->
+  <main class="main">
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+      <div>
+        <h2 class="page-title">KNOWLEDGE <span>BASE</span></h2>
+        <p class="page-subtitle">Doorzoek en beheer de kennisbank met semantische AI-zoekfunctie</p>
+      </div>
+    </div>
+
+    <!-- LEFT: SEARCH + DOCUMENTS -->
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+
+      <!-- SEARCH PANEL -->
+      <div class="panel">
+        <div class="panel-header">
+          <span class="panel-title">🔍 SEMANTISCH ZOEKEN</span>
+        </div>
+        <div class="panel-body">
+          <div class="search-container">
+            <input
+              type="text"
+              class="search-input"
+              id="searchInput"
+              placeholder="Zoek op betekenis, bijv. 'protein shakes voor gewichtsverlies'…"
+              onkeydown="if(event.key==='Enter') doSearch()"
+            />
+            <button class="search-btn" onclick="doSearch()" title="Zoeken">🔍</button>
+          </div>
+          <div class="search-meta" id="searchMeta">
+            Druk Enter of klik op 🔍 om te zoeken
+          </div>
+        </div>
+      </div>
+
+      <!-- DOCUMENTS PANEL -->
+      <div class="panel" style="flex: 1;">
+        <div class="panel-header">
+          <span class="panel-title">📚 DOCUMENTEN</span>
+          <span class="panel-badge" id="docCount">0</span>
+        </div>
+        <div class="panel-body">
+          <!-- FILTER BAR -->
+          <div class="filter-bar" id="filterBar">
+            <span class="filter-chip active" data-cat="" onclick="setFilter(this, '')">Alle</span>
+          </div>
+
+          <!-- VIEW TABS -->
+          <div class="view-tabs">
+            <div class="view-tab active" onclick="showView('all', this)">Alle documenten</div>
+            <div class="view-tab" onclick="showView('search', this)" id="searchTab">Zoekresultaten</div>
+          </div>
+
+          <!-- ALL DOCS VIEW -->
+          <div id="viewAll">
+            <div class="docs-list" id="docsList">
+              <div class="spinner-wrap"><div class="spinner"></div></div>
+            </div>
+          </div>
+
+          <!-- SEARCH RESULTS VIEW -->
+          <div id="viewSearch" style="display:none;">
+            <div class="docs-list" id="searchResults">
+              <div class="empty-state">
+                <div class="icon">🔍</div>
+                <p>Voer een zoekopdracht in om resultaten te zien</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: ADD DOCUMENT -->
+    <div>
+      <div class="panel" style="position: sticky; top: calc(var(--header-height) + 16px);">
+        <div class="panel-header">
+          <span class="panel-title">➕ DOCUMENT TOEVOEGEN</span>
+        </div>
+        <div class="panel-body">
+          <div class="form-group">
+            <label>Titel *</label>
+            <input type="text" id="docTitle" placeholder="Bijv. Formula 1 Shake Voordelen">
+          </div>
+          <div class="form-group">
+            <label>Categorie</label>
+            <select id="docCategory">
+              <option value="general">Algemeen</option>
+              <option value="product">Product</option>
+              <option value="business">Business</option>
+              <option value="health">Gezondheid</option>
+              <option value="marketing">Marketing</option>
+              <option value="training">Training</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Inhoud *</label>
+            <textarea id="docContent" placeholder="Beschrijf het document zo uitgebreid mogelijk. Dit wordt gebruikt voor de AI-zoekfunctie…"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Tags (komma-gescheiden)</label>
+            <input type="text" id="docTags" placeholder="bijv. proteïne, shake, gewichtsverlies">
+          </div>
+          <button class="btn btn-primary" id="addBtn" onclick="addDocument()">
+            🧠 Toevoegen & Indexeren
+          </button>
+          <p style="font-size:11px; color: var(--text-muted); text-align: center; margin-top: 10px;">
+            Document wordt geïndexeerd met AI-embeddings voor semantisch zoeken
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const API = '/api/pkb';
+    let allDocs = [];
+    let activeFilter = '';
+    let currentView = 'all';
+    let currentTheme = localStorage.getItem('theme') || 'light';
+    document.documentElement.setAttribute('data-theme', currentTheme);
+    updateThemeButton();
+
+    // ── THEME ───────────────────────────────────────────────────
+    function toggleTheme() {
+      currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', currentTheme);
+      localStorage.setItem('theme', currentTheme);
+      updateThemeButton();
+    }
+    function updateThemeButton() {
+      document.getElementById('themeBtn').textContent = currentTheme === 'light' ? '🌙' : '☀️';
+    }
+
+    // ── INIT ────────────────────────────────────────────────────
+    async function init() {
+      await Promise.all([loadStatus(), loadDocuments()]);
+    }
+
+    // ── STATUS ──────────────────────────────────────────────────
+    async function loadStatus() {
+      try {
+        const r = await fetch(`${API}/status`);
+        const d = await r.json();
+        document.getElementById('statusDot').classList.remove('offline');
+        document.getElementById('statusText').textContent = 'PKB Online';
+        document.getElementById('statTotal').textContent = d.database?.total_documents ?? 0;
+        document.getElementById('statIndexed').textContent = d.database?.indexed_documents ?? 0;
+        document.getElementById('statCategories').textContent = d.database?.categories ?? 0;
+      } catch {
+        document.getElementById('statusDot').classList.add('offline');
+        document.getElementById('statusText').textContent = 'PKB Offline';
+      }
+    }
+
+    // ── DOCUMENTS ───────────────────────────────────────────────
+    async function loadDocuments() {
+      try {
+        const r = await fetch(`${API}/documents?limit=100`);
+        const d = await r.json();
+        allDocs = d.documents || [];
+        document.getElementById('docCount').textContent = allDocs.length;
+        buildFilterBar(allDocs);
+        renderDocs(allDocs);
+      } catch (e) {
+        document.getElementById('docsList').innerHTML = `
+          <div class="empty-state">
+            <div class="icon">⚠️</div>
+            <p>Kon documenten niet laden</p>
+            <small>${e.message}</small>
+          </div>
+        `;
+      }
+    }
+
+    function buildFilterBar(docs) {
+      const cats = [...new Set(docs.map(d => d.category))].filter(Boolean);
+      const bar = document.getElementById('filterBar');
+      bar.innerHTML = `<span class="filter-chip ${activeFilter === '' ? 'active' : ''}" data-cat="" onclick="setFilter(this,'')">Alle</span>`;
+      cats.forEach(cat => {
+        const chip = document.createElement('span');
+        chip.className = 'filter-chip' + (activeFilter === cat ? ' active' : '');
+        chip.setAttribute('data-cat', cat);
+        chip.onclick = () => setFilter(chip, cat);
+        chip.textContent = cat.charAt(0).toUpperCase() + cat.slice(1);
+        bar.appendChild(chip);
+      });
+    }
+
+    function setFilter(el, cat) {
+      activeFilter = cat;
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      el.classList.add('active');
+      const filtered = cat ? allDocs.filter(d => d.category === cat) : allDocs;
+      renderDocs(filtered);
+    }
+
+    function renderDocs(docs) {
+      const list = document.getElementById('docsList');
+      if (!docs.length) {
+        list.innerHTML = `
+          <div class="empty-state">
+            <div class="icon">📭</div>
+            <p>Geen documenten gevonden</p>
+            <small>Voeg je eerste document toe via het formulier →</small>
+          </div>`;
+        return;
+      }
+      list.innerHTML = docs.map(doc => docCard(doc, false)).join('');
+    }
+
+    function docCard(doc, isSearch) {
+      const date = doc.created_at ? new Date(doc.created_at).toLocaleDateString('nl-BE') : '';
+      const tags = Array.isArray(doc.tags) && doc.tags.length
+        ? doc.tags.map(t => `<span style="font-size:10px; color: var(--text-muted); background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px;">${t}</span>`).join('')
+        : '';
+      const score = doc.score !== undefined ? `<span class="doc-score">⚡ ${(doc.score * 100).toFixed(0)}%</span>` : '';
+      const catClass = doc.category || 'general';
+      const safeId = JSON.stringify(String(doc.id ?? ''));
+      return `
+        <div class="doc-card ${isSearch ? 'search-result' : ''}">
+          <div class="doc-card-header">
+            <span class="doc-title">${escHtml(doc.title)}</span>
+            <div class="doc-actions">
+              <button class="btn-delete" onclick='deleteDoc(${safeId}, this)' title="Verwijderen">🗑</button>
+            </div>
+          </div>
+          <div class="doc-content">${escHtml(doc.content || '')}</div>
+          <div class="doc-footer">
+            <span class="doc-category ${catClass}">${doc.category || 'general'}</span>
+            ${tags}
+            <span class="doc-date">${date}</span>
+            ${score}
+          </div>
+        </div>
+      `;
+    }
+
+    // ── SEARCH ──────────────────────────────────────────────────
+    async function doSearch() {
+      const q = document.getElementById('searchInput').value.trim();
+      if (!q) { showView('all'); return; }
+
+      const meta = document.getElementById('searchMeta');
+      meta.textContent = '🔄 Zoeken...';
+
+      // Switch to search tab
+      showView('search');
+      document.getElementById('searchResults').innerHTML = `<div class="spinner-wrap"><div class="spinner"></div></div>`;
+
+      try {
+        const r = await fetch(`${API}/search?q=${encodeURIComponent(q)}&limit=10`);
+        const d = await r.json();
+        const results = d.results || [];
+        meta.textContent = `✅ ${results.length} resultaat${results.length !== 1 ? 'en' : ''} voor "${q}"`;
+
+        if (!results.length) {
+          document.getElementById('searchResults').innerHTML = `
+            <div class="empty-state">
+              <div class="icon">🔍</div>
+              <p>Geen resultaten voor "${escHtml(q)}"</p>
+              <small>Probeer andere zoekwoorden of voeg een nieuw document toe</small>
+            </div>`;
+          return;
+        }
+        document.getElementById('searchResults').innerHTML = results.map(doc => docCard(doc, true)).join('');
+      } catch (e) {
+        meta.textContent = `❌ Zoekfout: ${e.message}`;
+        document.getElementById('searchResults').innerHTML = `
+          <div class="empty-state">
+            <div class="icon">⚠️</div>
+            <p>Zoeken mislukt</p>
+            <small>${e.message}</small>
+          </div>`;
+      }
+    }
+
+    // ── VIEW TOGGLE ─────────────────────────────────────────────
+    function showView(view, el) {
+      currentView = view;
+      document.getElementById('viewAll').style.display = view === 'all' ? '' : 'none';
+      document.getElementById('viewSearch').style.display = view === 'search' ? '' : 'none';
+      document.querySelectorAll('.view-tab').forEach(t => t.classList.remove('active'));
+      if (el) el.classList.add('active');
+      else {
+        const tabs = document.querySelectorAll('.view-tab');
+        tabs[view === 'all' ? 0 : 1].classList.add('active');
+      }
+    }
+
+    // ── ADD DOCUMENT ─────────────────────────────────────────────
+    async function addDocument() {
+      const title = document.getElementById('docTitle').value.trim();
+      const content = document.getElementById('docContent').value.trim();
+      const category = document.getElementById('docCategory').value;
+      const tagsRaw = document.getElementById('docTags').value.trim();
+      const tags = tagsRaw ? tagsRaw.split(',').map(t => t.trim()).filter(Boolean) : [];
+
+      if (!title || !content) {
+        showToast('⚠️ Titel en inhoud zijn verplicht', 'error');
+        return;
+      }
+
+      const btn = document.getElementById('addBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Indexeren…';
+
+      try {
+        const r = await fetch(`${API}/ingest`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ title, content, category, tags }),
+        });
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.error || 'Onbekende fout');
+
+        showToast(`✅ "${title}" toegevoegd en geïndexeerd!`, 'success');
+        document.getElementById('docTitle').value = '';
+        document.getElementById('docContent').value = '';
+        document.getElementById('docTags').value = '';
+        document.getElementById('docCategory').value = 'general';
+        await loadDocuments();
+        await loadStatus();
+      } catch (e) {
+        showToast(`❌ Fout: ${e.message}`, 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🧠 Toevoegen & Indexeren';
+      }
+    }
+
+    // ── DELETE DOCUMENT ──────────────────────────────────────────
+    async function deleteDoc(id, btn) {
+      if (!confirm('Weet je zeker dat je dit document wilt verwijderen?')) return;
+      btn.textContent = '⏳';
+      btn.disabled = true;
+      try {
+        const r = await fetch(`${API}/documents/${id}`, { method: 'DELETE' });
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.error || 'Verwijderen mislukt');
+        showToast('🗑 Document verwijderd', 'success');
+        await loadDocuments();
+        await loadStatus();
+      } catch (e) {
+        showToast(`❌ ${e.message}`, 'error');
+        btn.textContent = '🗑';
+        btn.disabled = false;
+      }
+    }
+
+    // ── TOAST ────────────────────────────────────────────────────
+    function showToast(msg, type = 'success') {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.className = `toast ${type} show`;
+      setTimeout(() => t.classList.remove('show'), 3500);
+    }
+
+    // ── HELPERS ──────────────────────────────────────────────────
+    function escHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // ── BOOT ─────────────────────────────────────────────────────
+    init();
+  </script>
+</body>
+</html>
