@@ -3,1338 +3,555 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Make It Happen - AI Agency Dashboard</title>
+  <title>Make It Happen – Dashboard</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;500;600&family=Red+Hat+Display:wght@400;500;600;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    /* ============================================
-       MAKE IT HAPPEN - AI Agency Dashboard
-       Design by Steve • Gemini 3 Pro
-       Brand: Burgundy #620E06 | Green #425C59 | Amber #D5CBBA
-       ============================================ */
-    
     :root {
-      /* Brand Colors */
-      --primary: #620E06;
-      --primary-light: #8a2018;
-      --primary-dark: #4a0b04;
-      --primary-glow: rgba(98, 14, 6, 0.15);
-      
-      --accent-green: #425C59;
-      --accent-green-light: #526e6b;
-      --accent-amber: #D5CBBA;
-      --accent-amber-dark: #b8a898;
-      
-      /* Base Colors (60% - Light Mode) */
-      --bg-primary: #FEFEFE;
-      --bg-secondary: #F5F4F3;
-      --bg-card: #FFFFFF;
-      --bg-hover: #F0EFEE;
-      
-      --border: #E8E6E5;
-      --border-dark: #D0CDCB;
-      
-      --text-primary: #000000;
-      --text-secondary: #4A4A4A;
-      --text-muted: #A1A09D; /* Star Dust */
-      
-      /* Shadows */
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
-      --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
-      --shadow-lg: 0 8px 30px rgba(0,0,0,0.1);
-      --shadow-primary: 0 4px 20px rgba(98, 14, 6, 0.25);
-      
-      /* Transitions */
-      --transition: 0.2s ease;
-      
-      /* Layout */
-      --header-height: 72px;
-      --sidebar-width: 280px;
+      --primary: #620E06; --primary-light: #8a2018; --primary-dark: #4a0b04;
+      --primary-glow: rgba(98,14,6,0.12);
+      --accent-green: #425C59; --accent-green-light: #526e6b;
+      --accent-amber: #D5CBBA; --accent-amber-dark: #b8a898;
+      --bg-primary: #FEFEFE; --bg-secondary: #F5F4F3; --bg-card: #FFFFFF;
+      --bg-hover: #F0EFEE; --border: #E8E6E5; --border-dark: #D0CDCB;
+      --text-primary: #000; --text-secondary: #4A4A4A; --text-muted: #A1A09D;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,.08); --shadow-md: 0 4px 12px rgba(0,0,0,.08);
+      --shadow-lg: 0 8px 30px rgba(0,0,0,.1); --shadow-primary: 0 4px 20px rgba(98,14,6,.25);
+      --transition: .2s ease; --sidebar-w: 240px;
     }
-
-    /* Dark Mode */
     [data-theme="dark"] {
-      --bg-primary: #0a0a0a;
-      --bg-secondary: #111111;
-      --bg-card: #151515;
-      --bg-hover: #1a1a1a;
-      
-      --border: #252525;
-      --border-dark: #333333;
-      
-      --text-primary: #FEFEFE;
-      --text-secondary: #B0B0B0;
-      --text-muted: #A1A09D; /* Star Dust */
-      
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
-      --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
-      --shadow-lg: 0 8px 30px rgba(0,0,0,0.5);
+      --bg-primary: #0a0a0a; --bg-secondary: #111; --bg-card: #151515; --bg-hover: #1a1a1a;
+      --border: #252525; --border-dark: #333;
+      --text-primary: #fefefe; --text-secondary: #b0b0b0; --text-muted: #A1A09D;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,.3); --shadow-md: 0 4px 12px rgba(0,0,0,.4);
+      --shadow-lg: 0 8px 30px rgba(0,0,0,.5);
     }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Red Hat Display', sans-serif; background: var(--bg-secondary); color: var(--text-primary); min-height: 100vh; display: flex; }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    /* ─── SIDEBAR ───────────────────────────── */
+    .sidebar { width: var(--sidebar-w); background: var(--bg-card); border-right: 1px solid var(--border);
+      display: flex; flex-direction: column; position: fixed; left: 0; top: 0; bottom: 0; z-index: 200;
+      box-shadow: var(--shadow-sm); transition: transform .3s ease; }
+    .sidebar-brand { padding: 20px 16px; border-bottom: 3px solid var(--primary); display: flex; align-items: center; gap: 10px; }
+    .sidebar-logo { width: 40px; height: 40px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: var(--shadow-primary); }
+    .sidebar-logo svg { width: 22px; height: 22px; }
+    .sidebar-brand-text .name { font-family: 'Bebas Neue', sans-serif; font-size: 17px; letter-spacing: 2px; color: var(--primary); line-height: 1; }
+    .sidebar-brand-text .sub { font-size: 10px; color: var(--text-muted); margin-top: 2px; }
+    .sidebar-nav { flex: 1; padding: 16px 8px; overflow-y: auto; }
+    .nav-item { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 10px;
+      text-decoration: none; color: var(--text-secondary); font-weight: 600; font-size: 13px;
+      transition: var(--transition); margin-bottom: 2px; }
+    .nav-item:hover { background: var(--bg-secondary); color: var(--text-primary); }
+    .nav-item.active { background: var(--primary-glow); color: var(--primary); border-left: 3px solid var(--primary); }
+    .nav-item .icon { font-size: 18px; width: 24px; text-align: center; flex-shrink: 0; }
+    .sidebar-footer { padding: 16px; border-top: 1px solid var(--border); }
+    .theme-btn-side { width: 100%; padding: 10px; border: 1px solid var(--border); background: var(--bg-secondary); border-radius: 8px; cursor: pointer; font-size: 13px; color: var(--text-secondary); transition: var(--transition); }
+    .theme-btn-side:hover { border-color: var(--primary); color: var(--primary); }
 
-    body {
-      font-family: 'Red Hat Display', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg-secondary);
-      color: var(--text-primary);
-      min-height: 100vh;
-      line-height: 1.6;
-    }
+    /* ─── MAIN LAYOUT ───────────────────────── */
+    .main-wrapper { margin-left: var(--sidebar-w); flex: 1; display: flex; flex-direction: column; min-height: 100vh; }
+    .topbar { background: var(--bg-card); border-bottom: 3px solid var(--primary); height: 66px; position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow-md); }
+    .topbar-inner { max-width: 1400px; margin: 0 auto; height: 100%; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+    .brand-text h1 { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 3px; color: var(--primary); }
+    .brand-text .tagline { font-size: 11px; color: var(--text-muted); }
+    .topbar-right { display: flex; align-items: center; gap: 10px; }
+    .status-badge { display: flex; align-items: center; gap: 8px; padding: 7px 12px; background: rgba(66,92,89,.1); border: 1px solid var(--accent-green); border-radius: 20px; }
+    .status-dot { width: 7px; height: 7px; background: var(--accent-green); border-radius: 50%; animation: pulse 2s infinite; }
+    .status-dot.offline { background: var(--primary); animation: none; }
+    @keyframes pulse { 0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(66,92,89,.4)}50%{opacity:.8;box-shadow:0 0 0 5px rgba(66,92,89,0)} }
+    .status-text { font-size: 11px; font-weight: 600; color: var(--accent-green); text-transform: uppercase; letter-spacing: .5px; }
+    .hamburger { display: none; width: 38px; height: 38px; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-secondary); cursor: pointer; font-size: 18px; }
+    .overlay-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 199; }
+    .overlay-bg.active { display: block; }
 
-    /* ========== TYPOGRAPHY ========== */
-    .font-display { font-family: 'Bebas Neue', sans-serif; }
-    .font-subtitle { font-family: 'Playfair Display', serif; }
-    .font-accent { font-family: 'Caveat', cursive; }
-    .font-body { font-family: 'Red Hat Display', sans-serif; }
+    .main { max-width: 1400px; margin: 0 auto; padding: 24px; }
 
-    /* ========== HEADER ========== */
-    .header {
-      background: var(--bg-card);
-      height: var(--header-height);
-      border-bottom: 3px solid var(--primary);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: var(--shadow-md);
-    }
+    /* ─── BUTTONS ───────────────────────────── */
+    .btn { font-family: 'Red Hat Display', sans-serif; padding: 10px 18px; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; transition: var(--transition); display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+    .btn-primary { background: var(--primary); color: #fff; box-shadow: var(--shadow-primary); }
+    .btn-primary:hover { background: var(--primary-light); transform: translateY(-1px); }
+    .btn-secondary { background: var(--accent-green); color: #fff; }
+    .btn-secondary:hover { background: var(--accent-green-light); }
+    .btn-outline { background: var(--bg-card); color: var(--text-secondary); border: 1px solid var(--border); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-glow); }
+    .btn-sm { padding: 6px 12px; font-size: 11px; }
 
-    .header-content {
-      max-width: 1600px;
-      height: 100%;
-      margin: 0 auto;
-      padding: 0 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+    /* ─── BUSINESS COMMAND CENTER ───────────── */
+    .command-center { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+    .cc-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; text-decoration: none; color: inherit; transition: var(--transition); position: relative; overflow: hidden; }
+    .cc-card::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+    .cc-card.c-crm::after { background: var(--primary); }
+    .cc-card.c-sales::after { background: var(--accent-green); }
+    .cc-card.c-goals::after { background: var(--accent-amber-dark); }
+    .cc-card.c-habits::after { background: #4A90D9; }
+    .cc-card:hover { transform: translateY(-3px) scale(1.02); box-shadow: var(--shadow-lg); border-color: var(--primary); }
+    .cc-icon { font-size: 28px; margin-bottom: 10px; display: block; filter: grayscale(20%); transition: var(--transition); }
+    .cc-card:hover .cc-icon { filter: grayscale(0%) scale(1.1); }
+    .cc-val { font-family: 'Bebas Neue', sans-serif; font-size: 36px; line-height: 1; letter-spacing: 1px; }
+    .cc-val.c-crm { color: var(--primary); }
+    .cc-val.c-sales { color: var(--accent-green); }
+    .cc-val.c-goals { color: var(--accent-amber-dark); }
+    .cc-val.c-habits { color: #4A90D9; }
+    .cc-label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .8px; margin-top: 4px; }
+    .cc-sub { font-size: 12px; color: var(--text-secondary); margin-top: 6px; }
+    .cc-cta { font-size: 11px; color: var(--primary); font-weight: 600; margin-top: 8px; display: inline-flex; align-items: center; gap: 4px; }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
+    /* ─── BUSINESS WIDGETS ROW ──────────────── */
+    .widgets-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+    .widget { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+    .widget-header { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .widget-title { font-family: 'Bebas Neue', sans-serif; font-size: 15px; letter-spacing: 1.5px; }
+    .widget-body { padding: 14px 18px; }
 
-    .logo {
-      width: 48px;
-      height: 48px;
-      background: var(--primary);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: var(--shadow-primary);
-      position: relative;
-      overflow: hidden;
-    }
+    /* Follow-up items */
+    .fup-item { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .fup-item:last-child { border-bottom: none; }
+    .fup-avatar { width: 34px; height: 34px; border-radius: 8px; background: var(--primary); display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 14px; color: #fff; flex-shrink: 0; }
+    .fup-name { font-weight: 600; font-size: 13px; }
+    .fup-days { font-size: 11px; color: var(--primary); font-weight: 600; }
+    .fup-status { font-size: 11px; color: var(--text-muted); }
 
-    .logo::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, transparent 40%, rgba(255,255,255,0.1) 50%, transparent 60%);
-    }
+    /* PKB items */
+    .pkb-item { display: flex; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); cursor: pointer; }
+    .pkb-item:last-child { border-bottom: none; }
+    .pkb-item-icon { width: 32px; height: 32px; border-radius: 6px; background: var(--bg-secondary); display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; }
+    .pkb-item-title { font-size: 12px; font-weight: 600; color: var(--text-primary); line-height: 1.3; }
+    .pkb-item-meta { font-size: 10px; color: var(--text-muted); margin-top: 2px; }
 
-    .logo svg {
-      width: 28px;
-      height: 28px;
-      fill: white;
-    }
+    /* Habits mini */
+    .habit-mini { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+    .habit-mini:last-child { border-bottom: none; }
+    .habit-mini-check { width: 26px; height: 26px; border-radius: 6px; border: 2px solid var(--border); background: var(--bg-secondary); display: flex; align-items: center; justify-content:center; font-size: 13px; cursor: pointer; transition: var(--transition); flex-shrink: 0; }
+    .habit-mini-check.done { background: var(--accent-green); border-color: var(--accent-green); }
+    .habit-mini-name { font-size: 13px; font-weight: 500; flex: 1; }
+    .habit-mini-streak { font-size: 11px; color: var(--text-muted); }
 
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .brand-text h1 {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 26px;
-      font-weight: 400;
-      letter-spacing: 3px;
-      color: var(--primary);
-      line-height: 1;
-    }
-
-    .brand-text .tagline {
-      font-family: 'Red Hat Display', sans-serif;
-      color: var(--text-muted);
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 0.5px;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .status-badge {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 8px 14px;
-      background: rgba(66, 92, 89, 0.1);
-      border: 1px solid var(--accent-green);
-      border-radius: 20px;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      background: var(--accent-green);
-      border-radius: 50%;
-      animation: pulse 2s infinite;
-    }
-
-    .status-dot.offline {
-      background: var(--primary);
-      animation: none;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(66, 92, 89, 0.4); }
-      50% { opacity: 0.8; box-shadow: 0 0 0 6px rgba(66, 92, 89, 0); }
-    }
-
-    .status-text {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--accent-green);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .theme-toggle {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg-secondary);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 18px;
-      transition: var(--transition);
-    }
-
-    .theme-toggle:hover {
-      border-color: var(--primary);
-      background: var(--primary-glow);
-    }
-
-    /* ========== MAIN LAYOUT ========== */
-    .main {
-      max-width: 1600px;
-      margin: 0 auto;
-      padding: 24px;
-    }
-
-    /* ========== STATS BAR ========== */
-    .stats-bar {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-
-    .stat-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      transition: var(--transition);
-    }
-
-    .stat-card:hover {
-      border-color: var(--primary);
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .stat-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 22px;
-    }
-
+    /* ─── TASK STATS ────────────────────────── */
+    .stats-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+    .stat-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; display: flex; align-items: center; gap: 14px; transition: var(--transition); }
+    .stat-card:hover { border-color: var(--primary); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .stat-icon { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
     .stat-icon.burgundy { background: var(--primary-glow); }
-    .stat-icon.green { background: rgba(66, 92, 89, 0.1); }
-    .stat-icon.amber { background: rgba(213, 203, 186, 0.3); }
-
-    .stat-info {
-      flex: 1;
-    }
-
-    .stat-value {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 32px;
-      line-height: 1;
-      letter-spacing: 1px;
-    }
-
+    .stat-icon.green { background: rgba(66,92,89,.1); }
+    .stat-icon.amber { background: rgba(213,203,186,.3); }
+    .stat-value { font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 1; letter-spacing: 1px; }
     .stat-value.burgundy { color: var(--primary); }
     .stat-value.green { color: var(--accent-green); }
     .stat-value.amber { color: var(--accent-amber-dark); }
+    .stat-label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .8px; margin-top: 3px; }
 
-    .stat-label {
-      font-size: 12px;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-top: 4px;
-    }
+    /* ─── SECTION HEADER ────────────────────── */
+    .section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    .section-title { font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: 2px; display: flex; align-items: center; gap: 10px; }
+    .section-title::before { content: ''; width: 4px; height: 22px; background: var(--primary); border-radius: 2px; }
 
-    /* ========== TEAM SECTION ========== */
-    .team-section {
-      margin-bottom: 24px;
-    }
-
-    .section-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 16px;
-    }
-
-    .section-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 22px;
-      letter-spacing: 2px;
-      color: var(--text-primary);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .section-title::before {
-      content: '';
-      width: 4px;
-      height: 24px;
-      background: var(--primary);
-      border-radius: 2px;
-    }
-
-    .team-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-    }
-
-    .team-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      transition: var(--transition);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .team-card::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 0;
-      bottom: 0;
-      width: 4px;
-      background: var(--border);
-      transition: var(--transition);
-    }
-
-    .team-card.active::before {
-      background: var(--primary);
-    }
-
-    .team-card:hover {
-      border-color: var(--primary);
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .team-avatar {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 24px;
-      color: white;
-      position: relative;
-      flex-shrink: 0;
-    }
-
+    /* ─── TEAM ──────────────────────────────── */
+    .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .team-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; display: flex; align-items: center; gap: 14px; transition: var(--transition); position: relative; overflow: hidden; }
+    .team-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--border); transition: var(--transition); }
+    .team-card.active::before { background: var(--primary); }
+    .team-card:hover { border-color: var(--primary); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .team-avatar { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 22px; color: #fff; flex-shrink: 0; position: relative; }
     .team-avatar.jarvis { background: var(--primary); }
     .team-avatar.mike { background: var(--accent-green); }
+    .team-avatar.max { background: #E8760A; }
     .team-avatar.kate { background: var(--accent-amber-dark); color: var(--text-primary); }
+    .team-avatar.lisa { background: #7B61FF; }
+    .team-avatar.alex { background: #0E9999; }
     .team-avatar.steve { background: #4A90D9; }
+    .team-avatar .si { position: absolute; bottom: -2px; right: -2px; width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--bg-card); }
+    .si.active { background: var(--accent-green); } .si.idle { background: var(--text-muted); }
+    .team-name { font-family: 'Bebas Neue', sans-serif; font-size: 16px; letter-spacing: 1px; }
+    .team-role { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+    .team-model { font-size: 10px; color: var(--primary); font-weight: 600; display: inline-block; padding: 2px 6px; background: var(--primary-glow); border-radius: 4px; margin-top: 4px; }
 
-    .team-avatar .status-indicator {
-      position: absolute;
-      bottom: -2px;
-      right: -2px;
-      width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      border: 2px solid var(--bg-card);
-    }
-
-    .team-avatar .status-indicator.active { background: var(--accent-green); }
-    .team-avatar .status-indicator.idle { background: var(--text-muted); }
-
-    .team-info {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .team-name {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 18px;
-      letter-spacing: 1px;
-      color: var(--text-primary);
-    }
-
-    .team-role {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .team-model {
-      font-size: 11px;
-      color: var(--primary);
-      font-weight: 600;
-      margin-top: 4px;
-      display: inline-block;
-      padding: 2px 8px;
-      background: var(--primary-glow);
-      border-radius: 4px;
-    }
-
-    /* ========== KANBAN BOARD ========== */
-    .board-section {
-      margin-bottom: 24px;
-    }
-
-    .board-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 16px;
-    }
-
-    .board-actions {
-      display: flex;
-      gap: 10px;
-    }
-
-    .btn {
-      font-family: 'Red Hat Display', sans-serif;
-      padding: 10px 18px;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 13px;
-      transition: var(--transition);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: white;
-      box-shadow: var(--shadow-primary);
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-light);
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background: var(--accent-green);
-      color: white;
-    }
-
-    .btn-secondary:hover {
-      background: var(--accent-green-light);
-    }
-
-    .btn-outline {
-      background: var(--bg-card);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-    }
-
-    .btn-outline:hover {
-      border-color: var(--primary);
-      color: var(--primary);
-      background: var(--primary-glow);
-    }
-
-    .board {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 16px;
-    }
-
-    .column {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      min-height: 500px;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .column-header {
-      padding: 16px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .column-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 14px;
-      letter-spacing: 2px;
-      color: var(--text-secondary);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .column-title .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-    }
-
+    /* ─── KANBAN ─────────────────────────────── */
+    .board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .column { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; min-height: 400px; display: flex; flex-direction: column; }
+    .column-header { padding: 14px 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .column-title { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 2px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px; }
+    .column-title .dot { width: 7px; height: 7px; border-radius: 50%; }
     .column[data-column="backlog"] .dot { background: var(--text-muted); }
     .column[data-column="assigned"] .dot { background: var(--accent-amber-dark); }
     .column[data-column="in-progress"] .dot { background: var(--primary); }
     .column[data-column="review"] .dot { background: var(--accent-green); }
     .column[data-column="done"] .dot { background: #28a745; }
-
-    .column-count {
-      background: var(--bg-secondary);
-      color: var(--text-secondary);
-      padding: 4px 10px;
-      border-radius: 10px;
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .column[data-column="in-progress"] .column-count {
-      background: var(--primary);
-      color: white;
-    }
-
-    .column-tasks {
-      padding: 12px;
-      flex: 1;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    /* ========== TASK CARDS ========== */
-    .task-card {
-      background: var(--bg-secondary);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px;
-      cursor: pointer;
-      transition: var(--transition);
-    }
-
-    .task-card:hover {
-      border-color: var(--primary);
-      transform: translateX(4px);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .task-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
-      margin-bottom: 10px;
-    }
-
-    .task-title {
-      font-weight: 600;
-      font-size: 13px;
-      color: var(--text-primary);
-      line-height: 1.4;
-      flex: 1;
-    }
-
-    .task-priority {
-      font-size: 9px;
-      padding: 3px 8px;
-      border-radius: 4px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      flex-shrink: 0;
-    }
-
-    .task-priority.critical {
-      background: var(--primary);
-      color: white;
-      animation: criticalPulse 2s infinite;
-    }
-
-    @keyframes criticalPulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(98, 14, 6, 0.4); }
-      50% { box-shadow: 0 0 0 4px rgba(98, 14, 6, 0); }
-    }
-
-    .task-priority.high {
-      background: var(--primary);
-      color: white;
-    }
-
-    .task-priority.medium {
-      background: var(--accent-amber);
-      color: var(--text-primary);
-    }
-
-    .task-priority.low {
-      background: var(--accent-green);
-      color: white;
-    }
-
-    .task-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4px;
-      margin-bottom: 10px;
-    }
-
-    .task-tag {
-      font-size: 10px;
-      padding: 2px 6px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      color: var(--text-muted);
-    }
-
-    .task-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .task-assignee {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .avatar-sm {
-      width: 22px;
-      height: 22px;
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 10px;
-      font-weight: 700;
-      color: white;
-    }
-
-    .avatar-sm.jarvis { background: var(--primary); }
-    .avatar-sm.mike { background: var(--accent-green); }
-    .avatar-sm.kate { background: var(--accent-amber-dark); color: var(--text-primary); }
+    .column-count { background: var(--bg-secondary); color: var(--text-secondary); padding: 3px 9px; border-radius: 10px; font-size: 11px; font-weight: 700; }
+    .column[data-column="in-progress"] .column-count { background: var(--primary); color: #fff; }
+    .column-tasks { padding: 10px; flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+    .task-card { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 10px; padding: 12px; cursor: pointer; transition: var(--transition); }
+    .task-card:hover { border-color: var(--primary); transform: translateX(4px); box-shadow: var(--shadow-sm); }
+    .task-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+    .task-title { font-weight: 600; font-size: 12px; color: var(--text-primary); line-height: 1.4; flex: 1; }
+    .task-priority { font-size: 9px; padding: 2px 6px; border-radius: 4px; font-weight: 700; text-transform: uppercase; flex-shrink: 0; }
+    .task-priority.critical,.task-priority.high { background: var(--primary); color: #fff; }
+    .task-priority.medium { background: var(--accent-amber); color: var(--text-primary); }
+    .task-priority.low { background: var(--accent-green); color: #fff; }
+    .task-tags { display: flex; flex-wrap: wrap; gap: 3px; margin-bottom: 8px; }
+    .task-tag { font-size: 9px; padding: 2px 5px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 3px; color: var(--text-muted); }
+    .task-meta { display: flex; justify-content: space-between; align-items: center; }
+    .avatar-sm { width: 20px; height: 20px; border-radius: 5px; display: flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 700; color: #fff; }
+    .avatar-sm.jarvis { background: var(--primary); } .avatar-sm.mike { background: var(--accent-green); }
+    .avatar-sm.max { background: #E8760A; } .avatar-sm.kate { background: var(--accent-amber-dark); color: var(--text-primary); }
+    .avatar-sm.lisa { background: #7B61FF; } .avatar-sm.alex { background: #0E9999; }
     .avatar-sm.steve { background: #4A90D9; }
     .avatar-sm.unassigned { background: var(--text-muted); }
+    .task-progress { display: flex; align-items: center; gap: 6px; }
+    .progress-bar { width: 44px; height: 4px; background: var(--border); border-radius: 2px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--primary); border-radius: 2px; }
+    .progress-fill.complete { background: var(--accent-green); }
+    .progress-text { font-size: 9px; color: var(--text-muted); font-weight: 600; }
 
-    .assignee-name {
-      font-size: 11px;
-      color: var(--text-muted);
-    }
+    /* ─── BOTTOM ─────────────────────────────── */
+    .bottom-section { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 24px; }
+    .panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+    .panel-header { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .panel-title { font-family: 'Bebas Neue', sans-serif; font-size: 16px; letter-spacing: 2px; }
+    .panel-body { padding: 14px; }
+    .approval-item { display: flex; justify-content: space-between; align-items: center; padding: 12px; background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 10px; border-left: 4px solid var(--primary); margin-bottom: 8px; }
+    .approval-item:last-child { margin-bottom: 0; }
+    .approval-info h4 { font-weight: 600; font-size: 12px; color: var(--text-primary); margin-bottom: 3px; }
+    .approval-info p { font-size: 10px; color: var(--text-muted); }
+    .approval-actions { display: flex; gap: 6px; }
+    .btn-approve { background: var(--accent-green); color: #fff; border: none; border-radius: 6px; padding: 7px 12px; cursor: pointer; font-weight: 600; font-size: 11px; transition: var(--transition); }
+    .btn-approve:hover { background: var(--accent-green-light); }
+    .btn-reject { background: transparent; color: var(--primary); border: 1px solid var(--primary); border-radius: 6px; padding: 7px 12px; cursor: pointer; font-weight: 600; font-size: 11px; transition: var(--transition); }
+    .btn-reject:hover { background: var(--primary); color: #fff; }
+    .activity-item { display: flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .activity-item:last-child { border-bottom: none; }
+    .activity-icon { width: 30px; height: 30px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font-size: 13px; background: var(--bg-secondary); flex-shrink: 0; }
+    .activity-text { font-size: 12px; color: var(--text-primary); } .activity-text strong { color: var(--primary); }
+    .activity-time { font-size: 10px; color: var(--text-muted); margin-top: 2px; }
+    .empty-state { text-align: center; padding: 30px 20px; color: var(--text-muted); }
+    .empty-state .icon { font-size: 32px; margin-bottom: 8px; opacity: .5; }
+    .empty-state p { font-size: 12px; }
 
-    .task-progress {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    /* ─── FOOTER ─────────────────────────────── */
+    .footer { text-align: center; padding: 28px; margin-top: 30px; }
+    .footer-brand { font-family: 'Bebas Neue', sans-serif; font-size: 18px; letter-spacing: 4px; color: var(--text-muted); }
+    .footer-brand span { color: var(--primary); }
+    .footer-tagline { font-family: 'Caveat', cursive; font-size: 16px; color: var(--primary); margin-top: 4px; }
+    .footer-info { font-size: 10px; color: var(--text-muted); margin-top: 10px; }
 
-    .progress-bar {
-      width: 50px;
-      height: 4px;
-      background: var(--border);
-      border-radius: 2px;
-      overflow: hidden;
-    }
+    /* ─── FAB ────────────────────────────────── */
+    .fab { position: fixed; bottom: 28px; right: 28px; width: 52px; height: 52px; background: var(--primary); border: none; border-radius: 14px; color: #fff; font-size: 26px; cursor: pointer; box-shadow: var(--shadow-primary); transition: var(--transition); display: flex; align-items: center; justify-content: center; z-index: 99; }
+    .fab:hover { background: var(--primary-light); transform: scale(1.05) rotate(90deg); }
 
-    .progress-fill {
-      height: 100%;
-      background: var(--primary);
-      border-radius: 2px;
-      transition: width 0.3s ease;
-    }
+    /* ─── MODAL ──────────────────────────────── */
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5); backdrop-filter: blur(4px); z-index: 1000; align-items: center; justify-content: center; }
+    .modal-overlay.active { display: flex; }
+    .modal { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; max-width: 460px; width: 90%; max-height: 85vh; overflow-y: auto; box-shadow: var(--shadow-lg); }
+    .modal-header { padding: 18px 22px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .modal-header h2 { font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: 2px; }
+    .modal-close { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--border); background: var(--bg-secondary); color: var(--text-secondary); font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+    .modal-body { padding: 22px; }
+    .modal-footer { padding: 14px 22px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 10px; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .8px; margin-bottom: 6px; font-weight: 600; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 14px; background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 9px; color: var(--text-primary); font-family: 'Red Hat Display', sans-serif; font-size: 13px; transition: var(--transition); }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-glow); }
 
-    .progress-fill.complete {
-      background: var(--accent-green);
-    }
+    ::-webkit-scrollbar { width: 6px; } 
+    ::-webkit-scrollbar-track { background: var(--bg-secondary); }
+    ::-webkit-scrollbar-thumb { background: var(--border-dark); border-radius: 10px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+    .loading { display: flex; align-items: center; justify-content: center; padding: 30px; }
+    .spinner { width: 28px; height: 28px; border: 3px solid var(--border); border-top-color: var(--primary); border-radius: 50%; animation: spin .8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
 
-    .progress-text {
-      font-size: 10px;
-      color: var(--text-muted);
-      font-weight: 600;
-    }
+    /* ─── LIVE CLOCK ─────────────────────────── */
+    .topbar-clock { display: flex; flex-direction: column; align-items: flex-end; line-height: 1; padding: 4px 0; }
+    .topbar-time { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 2px; color: var(--text-primary); }
+    .topbar-date { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .8px; margin-top: 2px; }
+    @media(max-width:600px){ .topbar-clock { display: none; } }
 
-    /* ========== BOTTOM SECTION ========== */
-    .bottom-section {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-    }
+    /* ─── CHART PANEL ────────────────────────── */
+    .chart-panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+    .chart-panel .panel-header { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .chart-panel .panel-title { font-family: 'Bebas Neue', sans-serif; font-size: 16px; letter-spacing: 2px; }
+    .chart-panel .panel-body { padding: 14px 18px; display: flex; align-items: center; justify-content: center; gap: 24px; }
+    .chart-legend { display: flex; flex-direction: column; gap: 10px; min-width: 210px; }
+    .legend-item { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-secondary); }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .legend-label { flex: 1; min-width: 0; }
+    .legend-meta { display: flex; align-items: baseline; gap: 8px; margin-left: auto; padding-left: 12px; }
+    .legend-val { font-family: 'Bebas Neue', sans-serif; font-size: 18px; color: var(--text-primary); }
+    .legend-pct { font-size: 10px; color: var(--text-muted); min-width: 34px; text-align: right; }
+    .chart-summary { margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+    .summary-pill { padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-secondary); }
+    .summary-pill-label { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .8px; }
+    .summary-pill-value { margin-top: 4px; font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 1px; color: var(--text-primary); }
 
-    .panel {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-    }
+    /* ─── COUNTER ANIMATION ──────────────────── */
+    @keyframes countUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .counting { animation: countUp .4s ease forwards; }
 
-    .panel-header {
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+    @media(max-width:1300px){.board{grid-template-columns:repeat(3,1fr)}.command-center{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:1024px){.board{grid-template-columns:repeat(2,1fr)}.widgets-row{grid-template-columns:1fr 1fr}.team-grid{grid-template-columns:repeat(2,1fr)}.bottom-section{grid-template-columns:1fr 1fr!important}}
+    @media(max-width:768px){
+      .sidebar{transform:translateX(-100%)}.sidebar.open{transform:translateX(0)}.main-wrapper{margin-left:0}
+      .hamburger{display:flex!important}.command-center{grid-template-columns:repeat(2,1fr)}
+      .stats-bar{grid-template-columns:repeat(2,1fr)}.board{grid-template-columns:1fr}.widgets-row{grid-template-columns:1fr}
+      .team-grid{grid-template-columns:1fr}.bottom-section{grid-template-columns:1fr}.chart-panel .panel-body{flex-direction:column;align-items:stretch}.chart-legend{min-width:0}.chart-summary{grid-template-columns:1fr 1fr}
     }
-
-    .panel-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 18px;
-      letter-spacing: 2px;
-      color: var(--text-primary);
-    }
-
-    .panel-body {
-      padding: 16px;
-    }
-
-    /* Approvals */
-    .approval-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 14px;
-      background: var(--bg-secondary);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      border-left: 4px solid var(--primary);
-      margin-bottom: 10px;
-    }
-
-    .approval-item:last-child {
-      margin-bottom: 0;
-    }
-
-    .approval-info h4 {
-      font-weight: 600;
-      font-size: 13px;
-      color: var(--text-primary);
-      margin-bottom: 4px;
-    }
-
-    .approval-info p {
-      font-size: 11px;
-      color: var(--text-muted);
-    }
-
-    .approval-actions {
-      display: flex;
-      gap: 8px;
-    }
-
-    .btn-sm {
-      padding: 6px 12px;
-      font-size: 11px;
-    }
-
-    .btn-approve {
-      background: var(--accent-green);
-      color: white;
-      border: none;
-      border-radius: 6px;
-      padding: 8px 14px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 11px;
-      transition: var(--transition);
-    }
-
-    .btn-approve:hover {
-      background: var(--accent-green-light);
-    }
-
-    .btn-reject {
-      background: transparent;
-      color: var(--primary);
-      border: 1px solid var(--primary);
-      border-radius: 6px;
-      padding: 8px 14px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 11px;
-      transition: var(--transition);
-    }
-
-    .btn-reject:hover {
-      background: var(--primary);
-      color: white;
-    }
-
-    .empty-state {
-      text-align: center;
-      padding: 40px 20px;
-      color: var(--text-muted);
-    }
-
-    .empty-state .icon {
-      font-size: 36px;
-      margin-bottom: 10px;
-      opacity: 0.5;
-    }
-
-    .empty-state p {
-      font-size: 13px;
-    }
-
-    /* Activity */
-    .activity-item {
-      display: flex;
-      gap: 12px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .activity-item:last-child {
-      border-bottom: none;
-    }
-
-    .activity-icon {
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      background: var(--bg-secondary);
-      flex-shrink: 0;
-    }
-
-    .activity-content {
-      flex: 1;
-    }
-
-    .activity-text {
-      font-size: 13px;
-      color: var(--text-primary);
-    }
-
-    .activity-text strong {
-      color: var(--primary);
-    }
-
-    .activity-time {
-      font-size: 11px;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    /* ========== FLOATING ACTION BUTTON ========== */
-    .fab {
-      position: fixed;
-      bottom: 30px;
-      right: 30px;
-      width: 56px;
-      height: 56px;
-      background: var(--primary);
-      border: none;
-      border-radius: 16px;
-      color: white;
-      font-size: 28px;
-      cursor: pointer;
-      box-shadow: var(--shadow-primary);
-      transition: var(--transition);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 99;
-    }
-
-    .fab:hover {
-      background: var(--primary-light);
-      transform: scale(1.05) rotate(90deg);
-    }
-
-    /* ========== MODAL ========== */
-    .modal-overlay {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(0, 0, 0, 0.5);
-      backdrop-filter: blur(4px);
-      z-index: 1000;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .modal-overlay.active {
-      display: flex;
-    }
-
-    .modal {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      max-width: 480px;
-      width: 90%;
-      max-height: 85vh;
-      overflow-y: auto;
-      box-shadow: var(--shadow-lg);
-    }
-
-    .modal-header {
-      padding: 20px 24px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .modal-header h2 {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 22px;
-      letter-spacing: 2px;
-      color: var(--text-primary);
-    }
-
-    .modal-close {
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--bg-secondary);
-      color: var(--text-secondary);
-      font-size: 18px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: var(--transition);
-    }
-
-    .modal-close:hover {
-      border-color: var(--primary);
-      color: var(--primary);
-    }
-
-    .modal-body {
-      padding: 24px;
-    }
-
-    .form-group {
-      margin-bottom: 20px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 12px;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 8px;
-      font-weight: 600;
-    }
-
-    .form-group input,
-    .form-group select,
-    .form-group textarea {
-      width: 100%;
-      padding: 12px 16px;
-      background: var(--bg-secondary);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      color: var(--text-primary);
-      font-family: 'Red Hat Display', sans-serif;
-      font-size: 14px;
-      transition: var(--transition);
-    }
-
-    .form-group input:focus,
-    .form-group select:focus,
-    .form-group textarea:focus {
-      outline: none;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px var(--primary-glow);
-    }
-
-    .modal-footer {
-      padding: 16px 24px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: flex-end;
-      gap: 12px;
-    }
-
-    /* ========== FOOTER ========== */
-    .footer {
-      text-align: center;
-      padding: 30px;
-      margin-top: 40px;
-    }
-
-    .footer-brand {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 20px;
-      letter-spacing: 4px;
-      color: var(--text-muted);
-    }
-
-    .footer-brand span {
-      color: var(--primary);
-    }
-
-    .footer-tagline {
-      font-family: 'Caveat', cursive;
-      font-size: 18px;
-      color: var(--primary);
-      margin-top: 6px;
-    }
-
-    .footer-info {
-      font-size: 11px;
-      color: var(--text-muted);
-      margin-top: 12px;
-    }
-
-    /* ========== RESPONSIVE ========== */
-    @media (max-width: 1400px) {
-      .board {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    @media (max-width: 1024px) {
-      .board {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .team-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .bottom-section {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .header-content {
-        padding: 0 16px;
-      }
-      .main {
-        padding: 16px;
-      }
-      .board {
-        grid-template-columns: 1fr;
-      }
-      .team-grid {
-        grid-template-columns: 1fr;
-      }
-      .stats-bar {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .brand-text h1 {
-        font-size: 20px;
-        letter-spacing: 2px;
-      }
-      .brand-text .tagline {
-        display: none;
-      }
-      .fab {
-        bottom: 20px;
-        right: 20px;
-        width: 52px;
-        height: 52px;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .stats-bar {
-        grid-template-columns: 1fr;
-      }
-      .stat-card {
-        padding: 16px;
-      }
-      .stat-value {
-        font-size: 28px;
-      }
-    }
-
-    /* ========== SCROLLBAR ========== */
-    ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
-    }
-
-    ::-webkit-scrollbar-track {
-      background: transparent;
-    }
-
-    ::-webkit-scrollbar-thumb {
-      background: var(--border-dark);
-      border-radius: 3px;
-    }
-
-    ::-webkit-scrollbar-thumb:hover {
-      background: var(--text-muted);
-    }
-
-    /* ========== LOADING STATE ========== */
-    .loading {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 40px;
-    }
-
-    .spinner {
-      width: 32px;
-      height: 32px;
-      border: 3px solid var(--border);
-      border-top-color: var(--primary);
-      border-radius: 50%;
-      animation: spin 0.8s linear infinite;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
+    @media(max-width:480px){.command-center{grid-template-columns:1fr}.stats-bar{grid-template-columns:1fr}.main{padding:16px}.topbar-inner{padding:0 16px}.chart-summary{grid-template-columns:1fr}.legend-item{align-items:flex-start}}
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="header-content">
-      <div class="brand">
-        <div class="logo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="white" stroke="none"/>
-          </svg>
-        </div>
-        <div class="brand-text">
-          <h1>MAKE IT HAPPEN</h1>
-          <span class="tagline">AI Agency Dashboard</span>
-        </div>
-      </div>
-      <div class="header-actions">
-        <div class="status-badge" id="statusBadge">
-          <div class="status-dot" id="statusDot"></div>
-          <span class="status-text" id="statusText">Online</span>
-        </div>
-        <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode" id="themeBtn">🌙</button>
-        <a href="/pkb" style="text-decoration:none;">
-          <button class="btn btn-outline" style="display:flex;align-items:center;gap:6px;">🧠 Knowledge Base</button>
-        </a>
-        <a href="/content" style="text-decoration:none;">
-          <button class="btn btn-outline" style="display:flex;align-items:center;gap:6px;">✍️ Content</button>
-        </a>
-        <button class="btn btn-outline" onclick="showStandup()">📊 Standup</button>
+  <div class="overlay-bg" id="overlayBg" onclick="closeSidebar()"></div>
+  <!-- SIDEBAR -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-logo"><svg viewBox="0 0 24 24" fill="white"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+      <div class="sidebar-brand-text">
+        <div class="name">MAKE IT HAPPEN</div>
+        <div class="sub">Business Dashboard</div>
       </div>
     </div>
-  </header>
-
-  <main class="main">
-    <!-- Stats Bar -->
-    <div class="stats-bar">
-      <div class="stat-card">
-        <div class="stat-icon burgundy">📋</div>
-        <div class="stat-info">
-          <div class="stat-value" id="totalTasks">0</div>
-          <div class="stat-label">Totaal Taken</div>
-        </div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon burgundy">🔥</div>
-        <div class="stat-info">
-          <div class="stat-value burgundy" id="inProgress">0</div>
-          <div class="stat-label">In Progress</div>
-        </div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon amber">⏳</div>
-        <div class="stat-info">
-          <div class="stat-value amber" id="pendingApprovals">0</div>
-          <div class="stat-label">Goedkeuringen</div>
-        </div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon green">✓</div>
-        <div class="stat-info">
-          <div class="stat-value green" id="completed">0</div>
-          <div class="stat-label">Voltooid</div>
-        </div>
-      </div>
+    <div class="sidebar-nav">
+      <a href="/" class="nav-item active"><span class="icon">🏠</span> Dashboard</a>
+      <a href="/crm" class="nav-item"><span class="icon">👥</span> Clients</a>
+      <a href="/sales" class="nav-item"><span class="icon">💰</span> Sales</a>
+      <a href="/pkb" class="nav-item"><span class="icon">📚</span> Knowledge</a>
+      <a href="/content" class="nav-item"><span class="icon">📝</span> Content</a>
+      <a href="/approval" class="nav-item"><span class="icon">✅</span> Approval</a>
+      <a href="/goals" class="nav-item"><span class="icon">🎯</span> Goals</a>
     </div>
+    <div class="sidebar-footer">
+      <button class="theme-btn-side" onclick="toggleTheme()" id="themeBtn">🌙 Dark mode</button>
+    </div>
+  </nav>
 
-    <!-- Team Section -->
-    <section class="team-section">
-      <div class="section-header">
-        <h2 class="section-title">TEAM</h2>
+  <!-- MAIN WRAPPER -->
+  <div class="main-wrapper">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div style="display:flex;align-items:center;gap:12px">
+          <button class="hamburger" id="hamburger" onclick="openSidebar()">☰</button>
+          <div class="brand-text">
+            <h1>MAKE IT HAPPEN</h1>
+            <span class="tagline">Command Center</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-clock">
+            <div class="topbar-time" id="liveClock">--:--</div>
+            <div class="topbar-date" id="liveDate">--</div>
+          </div>
+          <div class="status-badge" id="statusBadge">
+            <div class="status-dot" id="statusDot"></div>
+            <span class="status-text" id="statusText">Online</span>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="showStandup()">📊 Standup</button>
+          <button class="btn btn-outline btn-sm" onclick="refreshData()">🔄</button>
+        </div>
       </div>
-      <div class="team-grid" id="teamGrid">
-        <!-- Team cards loaded dynamically -->
-      </div>
-    </section>
+    </header>
 
-    <!-- Kanban Board -->
-    <section class="board-section">
-      <div class="board-header">
+    <main class="main">
+      <!-- GREETING -->
+      <div style="margin-bottom: 24px;">
+        <h1 style="font-family: 'Bebas Neue', sans-serif; font-size: 32px; letter-spacing: 2px; color: var(--text-primary); margin: 0;">
+          <span id="greetingText">GOEDEMORGEN</span>, ARNO <span style="color: var(--primary);">🚀</span>
+        </h1>
+        <p style="font-size: 13px; color: var(--text-muted); margin-top: 4px; font-weight: 500;">Samen maken we het vandaag weer waar.</p>
+      </div>
+
+      <!-- BUSINESS COMMAND CENTER -->
+      <div class="command-center">
+        <a href="/crm" class="cc-card c-crm">
+          <span class="cc-icon">👥</span>
+          <div class="cc-val c-crm" id="cc-clients">0</div>
+          <div class="cc-label">Actieve Clients</div>
+          <div class="cc-sub" id="cc-followups">0 follow-ups vandaag</div>
+          <span class="cc-cta">Bekijk CRM →</span>
+        </a>
+        <a href="/sales" class="cc-card c-sales">
+          <span class="cc-icon">💰</span>
+          <div class="cc-val c-sales" id="cc-revenue">€0</div>
+          <div class="cc-label">Omzet Deze Maand</div>
+          <div class="cc-sub" id="cc-salescount">0 sales</div>
+          <span class="cc-cta">Bekijk Sales →</span>
+        </a>
+        <a href="/goals" class="cc-card c-goals">
+          <span class="cc-icon">🎯</span>
+          <div class="cc-val c-goals" id="cc-goals">0%</div>
+          <div class="cc-label">Gem. Goal Progress</div>
+          <div class="cc-sub" id="cc-goalscount">0 actieve doelen</div>
+          <span class="cc-cta">Bekijk Goals →</span>
+        </a>
+        <a href="/goals" class="cc-card c-habits">
+          <span class="cc-icon">✅</span>
+          <div class="cc-val c-habits" id="cc-habits">0/0</div>
+          <div class="cc-label">Habits Vandaag</div>
+          <div class="cc-sub">Daily consistency</div>
+          <span class="cc-cta">Log habits →</span>
+        </a>
+      </div>
+
+      <!-- BUSINESS WIDGETS -->
+      <div class="widgets-row">
+        <!-- Follow-ups widget -->
+        <div class="widget">
+          <div class="widget-header">
+            <span class="widget-title">🔔 FOLLOW-UPS NODIG</span>
+            <a href="/crm" class="btn btn-sm btn-outline">Alle →</a>
+          </div>
+          <div class="widget-body" id="followupsWidget">
+            <div class="empty-state"><div class="icon">✅</div><p>Geen follow-ups nodig!</p></div>
+          </div>
+        </div>
+
+        <!-- Recent PKB widget -->
+        <div class="widget">
+          <div class="widget-header">
+            <span class="widget-title">📚 RECENTE KENNIS</span>
+            <a href="/pkb" class="btn btn-sm btn-outline">Alle →</a>
+          </div>
+          <div class="widget-body" id="pkbWidget">
+            <div class="empty-state"><div class="icon">📚</div><p>Nog geen entries</p></div>
+          </div>
+        </div>
+
+        <!-- Habits mini widget -->
+        <div class="widget">
+          <div class="widget-header">
+            <span class="widget-title">💪 HABITS VANDAAG</span>
+            <a href="/goals" class="btn btn-sm btn-outline">Alle →</a>
+          </div>
+          <div class="widget-body" id="habitsWidget">
+            <div class="empty-state"><div class="icon">💪</div><p>Geen habits geconfigureerd</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AGENT TASK STATS -->
+      <div class="stats-bar">
+        <div class="stat-card">
+          <div class="stat-icon burgundy">📋</div>
+          <div><div class="stat-value" id="totalTasks">0</div><div class="stat-label">Agent Taken</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon burgundy">🔥</div>
+          <div><div class="stat-value burgundy" id="inProgress">0</div><div class="stat-label">In Progress</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon amber">⏳</div>
+          <div><div class="stat-value amber" id="pendingApprovals">0</div><div class="stat-label">Goedkeuringen</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon green">✓</div>
+          <div><div class="stat-value green" id="completed">0</div><div class="stat-label">Voltooid</div></div>
+        </div>
+      </div>
+
+      <!-- TEAM SECTION -->
+      <div class="section-header"><h2 class="section-title">AI TEAM</h2></div>
+      <div class="team-grid" id="teamGrid"></div>
+
+      <!-- KANBAN BOARD -->
+      <div class="section-header" style="margin-bottom:16px">
         <h2 class="section-title">TAKEN OVERZICHT</h2>
-        <div class="board-actions">
-          <button class="btn btn-outline" onclick="refreshData()">🔄 Vernieuwen</button>
-          <button class="btn btn-primary" onclick="showNewTask()">+ Nieuwe Taak</button>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-outline btn-sm" onclick="refreshData()">🔄 Vernieuwen</button>
+          <button class="btn btn-primary btn-sm" onclick="showNewTask()" title="Sneltoets: N">+ Nieuwe Taak <span style="opacity:.6;font-size:9px;margin-left:2px">[N]</span></button>
         </div>
       </div>
-
       <div class="board" id="board">
         <div class="column" data-column="backlog">
-          <div class="column-header">
-            <span class="column-title"><span class="dot"></span> BACKLOG</span>
-            <span class="column-count" id="count-backlog">0</span>
-          </div>
+          <div class="column-header"><span class="column-title"><span class="dot"></span> BACKLOG</span><span class="column-count" id="count-backlog">0</span></div>
           <div class="column-tasks" id="tasks-backlog"></div>
         </div>
         <div class="column" data-column="assigned">
-          <div class="column-header">
-            <span class="column-title"><span class="dot"></span> TOEGEWEZEN</span>
-            <span class="column-count" id="count-assigned">0</span>
-          </div>
+          <div class="column-header"><span class="column-title"><span class="dot"></span> TOEGEWEZEN</span><span class="column-count" id="count-assigned">0</span></div>
           <div class="column-tasks" id="tasks-assigned"></div>
         </div>
         <div class="column" data-column="in-progress">
-          <div class="column-header">
-            <span class="column-title"><span class="dot"></span> BEZIG</span>
-            <span class="column-count" id="count-in-progress">0</span>
-          </div>
+          <div class="column-header"><span class="column-title"><span class="dot"></span> BEZIG</span><span class="column-count" id="count-in-progress">0</span></div>
           <div class="column-tasks" id="tasks-in-progress"></div>
         </div>
         <div class="column" data-column="review">
-          <div class="column-header">
-            <span class="column-title"><span class="dot"></span> REVIEW</span>
-            <span class="column-count" id="count-review">0</span>
-          </div>
+          <div class="column-header"><span class="column-title"><span class="dot"></span> REVIEW</span><span class="column-count" id="count-review">0</span></div>
           <div class="column-tasks" id="tasks-review"></div>
         </div>
         <div class="column" data-column="done">
-          <div class="column-header">
-            <span class="column-title"><span class="dot"></span> VOLTOOID</span>
-            <span class="column-count" id="count-done">0</span>
-          </div>
+          <div class="column-header"><span class="column-title"><span class="dot"></span> VOLTOOID</span><span class="column-count" id="count-done">0</span></div>
           <div class="column-tasks" id="tasks-done"></div>
         </div>
       </div>
-    </section>
 
-    <!-- Bottom Section -->
-    <div class="bottom-section">
-      <!-- Approvals Panel -->
-      <div class="panel">
-        <div class="panel-header">
-          <h3 class="panel-title">GOEDKEURINGEN</h3>
+      <!-- BOTTOM PANELS -->
+      <div class="bottom-section">
+        <!-- Task Distribution Chart -->
+        <div class="chart-panel">
+          <div class="panel-header"><h3 class="panel-title">📊 TAAK VERDELING</h3></div>
+          <div class="panel-body">
+            <canvas id="taskDonut" width="130" height="130" style="flex-shrink:0"></canvas>
+            <div class="chart-legend" id="chartLegend">
+              <div class="legend-item"><span class="legend-dot" style="background:var(--text-muted)"></span><span class="legend-label">Backlog</span><span class="legend-meta"><span class="legend-val" id="leg-backlog">0</span><span class="legend-pct" id="leg-backlog-pct">0%</span></span></div>
+              <div class="legend-item"><span class="legend-dot" style="background:var(--accent-amber-dark)"></span><span class="legend-label">Toegewezen</span><span class="legend-meta"><span class="legend-val" id="leg-assigned">0</span><span class="legend-pct" id="leg-assigned-pct">0%</span></span></div>
+              <div class="legend-item"><span class="legend-dot" style="background:var(--primary)"></span><span class="legend-label">Bezig</span><span class="legend-meta"><span class="legend-val" id="leg-inprogress">0</span><span class="legend-pct" id="leg-inprogress-pct">0%</span></span></div>
+              <div class="legend-item"><span class="legend-dot" style="background:var(--accent-green)"></span><span class="legend-label">Review</span><span class="legend-meta"><span class="legend-val" id="leg-review">0</span><span class="legend-pct" id="leg-review-pct">0%</span></span></div>
+              <div class="legend-item"><span class="legend-dot" style="background:#28a745"></span><span class="legend-label">Voltooid</span><span class="legend-meta"><span class="legend-val" id="leg-done">0</span><span class="legend-pct" id="leg-done-pct">0%</span></span></div>
+              <div class="chart-summary">
+                <div class="summary-pill">
+                  <div class="summary-pill-label">Completion rate</div>
+                  <div class="summary-pill-value" id="chartCompletionRate">0%</div>
+                </div>
+                <div class="summary-pill">
+                  <div class="summary-pill-label">Actieve queue</div>
+                  <div class="summary-pill-value" id="chartActiveQueue">0</div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="panel-body" id="approvalsList">
-          <div class="empty-state">
-            <div class="icon">✓</div>
-            <p>Geen openstaande goedkeuringen</p>
+        <div class="panel">
+          <div class="panel-header"><h3 class="panel-title">GOEDKEURINGEN</h3></div>
+          <div class="panel-body" id="approvalsList">
+            <div class="empty-state"><div class="icon">✓</div><p>Geen openstaande goedkeuringen</p></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-header"><h3 class="panel-title">RECENTE ACTIVITEIT</h3></div>
+          <div class="panel-body" id="activityList">
+            <div class="empty-state"><div class="icon">📝</div><p>Geen recente activiteit</p></div>
           </div>
         </div>
       </div>
+    </main>
 
-      <!-- Recent Activity Panel -->
-      <div class="panel">
-        <div class="panel-header">
-          <h3 class="panel-title">RECENTE ACTIVITEIT</h3>
-        </div>
-        <div class="panel-body" id="activityList">
-          <div class="empty-state">
-            <div class="icon">📝</div>
-            <p>Geen recente activiteit</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
+    <footer class="footer">
+      <div class="footer-brand">MAKE IT <span>HAPPEN</span></div>
+      <div class="footer-tagline">Redefine your limits</div>
+      <div class="footer-info">Dashboard v2.1 • Auto-refresh 30s • Sneltoets [N] = nieuwe taak • <span id="lastUpdate">--:--</span></div>
+    </footer>
+  </div>
 
-  <footer class="footer">
-    <div class="footer-brand">MAKE IT <span>HAPPEN</span></div>
-    <div class="footer-tagline">Redefine your limits</div>
-    <div class="footer-info">
-      AI Agency Dashboard • Auto-refresh elke 30s • 
-      <span id="lastUpdate">--:--</span>
-    </div>
-  </footer>
-
-  <!-- Floating Action Button -->
+  <!-- FAB -->
   <button class="fab" onclick="showNewTask()" title="Nieuwe Taak">+</button>
 
-  <!-- New Task Modal -->
+  <!-- NEW TASK MODAL -->
   <div class="modal-overlay" id="newTaskModal">
     <div class="modal">
-      <div class="modal-header">
-        <h2>NIEUWE TAAK</h2>
-        <button class="modal-close" onclick="closeModal('newTaskModal')">×</button>
-      </div>
+      <div class="modal-header"><h2>NIEUWE TAAK</h2><button class="modal-close" onclick="closeModal('newTaskModal')">×</button></div>
       <div class="modal-body">
-        <div class="form-group">
-          <label>Titel</label>
-          <input type="text" id="taskTitle" placeholder="Beschrijf de taak...">
-        </div>
-        <div class="form-group">
-          <label>Beschrijving</label>
-          <textarea id="taskDescription" rows="3" placeholder="Optionele details..."></textarea>
-        </div>
+        <div class="form-group"><label>Titel</label><input type="text" id="taskTitle" placeholder="Beschrijf de taak..."></div>
+        <div class="form-group"><label>Beschrijving</label><textarea id="taskDescription" rows="3" placeholder="Optionele details..."></textarea></div>
         <div class="form-group">
           <label>Toewijzen aan</label>
           <select id="taskAssignee">
             <option value="unassigned">-- Niet toegewezen --</option>
-            <option value="jarvis">Jarvis (Agency Manager)</option>
-            <option value="mike">Mike (Coding Master)</option>
-            <option value="kate">Kate (Content Manager)</option>
-            <option value="steve">Steve (UI/UX Designer)</option>
+            <option value="jarvis">🤖 Jarvis (Agency Manager)</option>
+            <option value="mike">👨‍💻 Mike (Web Developer)</option>
+            <option value="max">📱 Max (Mobile Developer)</option>
+            <option value="kate">🎨 Kate (Marketing & Content)</option>
+            <option value="lisa">📱 Lisa (App Store Optimizer)</option>
+            <option value="alex">🔍 Alex (Growth & Research)</option>
+            <option value="steve">🎯 Steve (Dashboard/UI)</option>
           </select>
         </div>
         <div class="form-group">
@@ -1354,47 +571,172 @@
     </div>
   </div>
 
-  <!-- Standup Modal -->
+  <!-- STANDUP MODAL -->
   <div class="modal-overlay" id="standupModal">
     <div class="modal">
-      <div class="modal-header">
-        <h2>DAGELIJKSE STANDUP</h2>
-        <button class="modal-close" onclick="closeModal('standupModal')">×</button>
-      </div>
-      <div class="modal-body" id="standupContent">
-        <div class="loading"><div class="spinner"></div></div>
-      </div>
+      <div class="modal-header"><h2>DAGELIJKSE STANDUP</h2><button class="modal-close" onclick="closeModal('standupModal')">×</button></div>
+      <div class="modal-body" id="standupContent"><div class="loading"><div class="spinner"></div></div></div>
     </div>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <script>
-    const API_BASE = '/api';
+    const API = '/api';
     let currentTheme = localStorage.getItem('theme') || 'light';
 
-    // Initialize theme
+    /* ── LIVE CLOCK ─────────────────────────── */
+    (function startClock() {
+      const NL_DAYS = ['Zondag','Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag'];
+      const NL_MONTHS = ['Jan','Feb','Mrt','Apr','Mei','Jun','Jul','Aug','Sep','Okt','Nov','Dec'];
+      function tick() {
+        const now = new Date();
+        const h = String(now.getHours()).padStart(2,'0');
+        const m = String(now.getMinutes()).padStart(2,'0');
+        const s = String(now.getSeconds()).padStart(2,'0');
+        document.getElementById('liveClock').textContent = `${h}:${m}:${s}`;
+        document.getElementById('liveDate').textContent =
+          `${NL_DAYS[now.getDay()]} ${now.getDate()} ${NL_MONTHS[now.getMonth()]}`;
+
+        // Update greeting based on hour
+        const hour = now.getHours();
+        let greeting = 'GOEDEMORGEN';
+        if (hour >= 12) greeting = 'GOEDEMIDDAG';
+        if (hour >= 18) greeting = 'GOEDENAVOND';
+        if (hour >= 23 || hour < 5) greeting = 'GOEDENACHT';
+        const gEl = document.getElementById('greetingText');
+        if (gEl && gEl.textContent !== greeting) gEl.textContent = greeting;
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+
+    /* ── ANIMATED COUNTER ───────────────────── */
+    function animateValue(el, start, end, duration) {
+      if (start === end) { el.textContent = end; return; }
+      const range = end - start;
+      const startTime = performance.now();
+      function step(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
+        const current = Math.round(start + range * eased);
+        el.textContent = current;
+        if (progress < 1) requestAnimationFrame(step);
+        else el.textContent = end;
+      }
+      requestAnimationFrame(step);
+    }
+
+    function setCounterValue(el, val, prefix, suffix) {
+      prefix = prefix || '';
+      suffix = suffix || '';
+      const prev = el.dataset.prevVal ? parseInt(el.dataset.prevVal) : 0;
+      el.dataset.prevVal = val;
+      if (prefix || suffix) {
+        el.textContent = `${prefix}${val}${suffix}`;
+      } else {
+        animateValue(el, prev, val, 600);
+      }
+      el.classList.remove('counting');
+      void el.offsetWidth; // reflow
+      el.classList.add('counting');
+    }
+
+    /* ── DONUT CHART ────────────────────────── */
+    let taskChart = null;
+    function renderDonut(counts) {
+      const ctx = document.getElementById('taskDonut').getContext('2d');
+      const data = [counts.backlog||0, counts.assigned||0, counts['in-progress']||0, counts.review||0, counts.done||0];
+      const total = data.reduce((a,b)=>a+b,0);
+      const pct = value => total ? `${Math.round((value / total) * 100)}%` : '0%';
+      const activeQueue = (counts.assigned||0) + (counts['in-progress']||0) + (counts.review||0);
+      const completionRate = total ? `${Math.round(((counts.done||0) / total) * 100)}%` : '0%';
+
+      // Update legend counts
+      document.getElementById('leg-backlog').textContent = counts.backlog||0;
+      document.getElementById('leg-assigned').textContent = counts.assigned||0;
+      document.getElementById('leg-inprogress').textContent = counts['in-progress']||0;
+      document.getElementById('leg-review').textContent = counts.review||0;
+      document.getElementById('leg-done').textContent = counts.done||0;
+      document.getElementById('leg-backlog-pct').textContent = pct(counts.backlog||0);
+      document.getElementById('leg-assigned-pct').textContent = pct(counts.assigned||0);
+      document.getElementById('leg-inprogress-pct').textContent = pct(counts['in-progress']||0);
+      document.getElementById('leg-review-pct').textContent = pct(counts.review||0);
+      document.getElementById('leg-done-pct').textContent = pct(counts.done||0);
+      document.getElementById('chartCompletionRate').textContent = completionRate;
+      document.getElementById('chartActiveQueue').textContent = activeQueue;
+
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const colors = ['#A1A09D','#b8a898','#620E06','#425C59','#28a745'];
+
+      if (taskChart) {
+        taskChart.data.datasets[0].data = data;
+        taskChart.update('active');
+        return;
+      }
+
+      taskChart = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Backlog','Toegewezen','Bezig','Review','Voltooid'],
+          datasets: [{
+            data,
+            backgroundColor: colors,
+            borderColor: isDark ? '#151515' : '#ffffff',
+            borderWidth: 3,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          cutout: '72%',
+          animation: { animateRotate: true, duration: 700 },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: ctx => ` ${ctx.label}: ${ctx.raw} (${total?Math.round(ctx.raw/total*100):0}%)`
+              }
+            }
+          }
+        }
+      });
+
+      // Center text plugin
+      Chart.register({
+        id: 'centerText',
+        beforeDraw(chart) {
+          const { width, height, ctx } = chart;
+          const total = chart.data.datasets[0].data.reduce((a,b)=>a+b,0);
+          ctx.save();
+          ctx.font = `bold ${Math.round(height/6)}px "Bebas Neue", sans-serif`;
+          ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--text-primary').trim()||'#000';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(total, width/2, height/2 - 8);
+          ctx.font = `${Math.round(height/14)}px "Red Hat Display", sans-serif`;
+          ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--text-muted').trim()||'#999';
+          ctx.fillText('taken', width/2, height/2 + 14);
+          ctx.restore();
+        }
+      });
+    }
     document.documentElement.setAttribute('data-theme', currentTheme);
     updateThemeButton();
 
-    function toggleTheme() {
-      currentTheme = currentTheme === 'light' ? 'dark' : 'light';
-      document.documentElement.setAttribute('data-theme', currentTheme);
-      localStorage.setItem('theme', currentTheme);
-      updateThemeButton();
-    }
+    function toggleTheme(){currentTheme=currentTheme==='light'?'dark':'light';document.documentElement.setAttribute('data-theme',currentTheme);localStorage.setItem('theme',currentTheme);updateThemeButton()}
+    function updateThemeButton(){const btn=document.getElementById('themeBtn');btn.textContent=currentTheme==='light'?'🌙 Dark mode':'☀️ Light mode'}
+    function openSidebar(){document.getElementById('sidebar').classList.add('open');document.getElementById('overlayBg').classList.add('active')}
+    function closeSidebar(){document.getElementById('sidebar').classList.remove('open');document.getElementById('overlayBg').classList.remove('active')}
 
-    function updateThemeButton() {
-      const btn = document.getElementById('themeBtn');
-      btn.textContent = currentTheme === 'light' ? '🌙' : '☀️';
-    }
-
-    // Fetch and render data
     async function refreshData() {
       try {
-        const [tasksData, health] = await Promise.all([
-          fetch(`${API_BASE}/tasks`).then(r => r.json()),
-          fetch(`${API_BASE}/health`).then(r => r.json()).catch(() => ({ status: 'offline' }))
+        const [tasksData, summary, habits, health] = await Promise.all([
+          fetch(`${API}/tasks`).then(r=>r.json()),
+          fetch(`${API}/dashboard/summary`).then(r=>r.json()).catch(()=>({})),
+          fetch(`${API}/habits`).then(r=>r.json()).catch(()=>[]),
+          fetch(`${API}/health`).then(r=>r.json()).catch(()=>({status:'offline'}))
         ]);
-        
+
         renderBoard(tasksData);
         renderTeam(tasksData.team || []);
         updateMetrics(tasksData.stats || {});
@@ -1402,322 +744,269 @@
         renderActivity(tasksData.tasks || []);
         updateStatus(health.status === 'ok');
         updateLastUpdate();
+
+        // Business widgets
+        if (summary.clients) {
+          document.getElementById('cc-clients').textContent = summary.clients.active || 0;
+          document.getElementById('cc-followups').textContent = `${summary.followUps?.count || 0} follow-ups nodig`;
+        }
+        if (summary.revenue) {
+          document.getElementById('cc-revenue').textContent = `€${Number(summary.revenue.thisMonth||0).toFixed(0)}`;
+          document.getElementById('cc-salescount').textContent = `${summary.revenue.count || 0} sales`;
+        }
+        if (summary.goals) {
+          document.getElementById('cc-goals').textContent = `${summary.goals.avgProgress || 0}%`;
+          document.getElementById('cc-goalscount').textContent = `${summary.goals.active || 0} actieve doelen`;
+        }
+        if (habits.length) {
+          const checked = habits.filter(h=>h.checkedToday).length;
+          document.getElementById('cc-habits').textContent = `${checked}/${habits.length}`;
+          renderHabitsWidget(habits);
+        }
+        renderFollowUpsWidget(summary.followUps?.items || []);
+        renderPkbWidget(summary.recentPkb || []);
       } catch (err) {
-        console.error('Error fetching data:', err);
+        console.error('Error:', err);
         updateStatus(false);
       }
     }
 
-    function updateStatus(online) {
-      const dot = document.getElementById('statusDot');
-      const text = document.getElementById('statusText');
-      if (online) {
-        dot.classList.remove('offline');
-        text.textContent = 'Online';
-        text.style.color = 'var(--accent-green)';
-      } else {
-        dot.classList.add('offline');
-        text.textContent = 'Offline';
-        text.style.color = 'var(--primary)';
+    function renderFollowUpsWidget(items) {
+      const el = document.getElementById('followupsWidget');
+      if (!items.length) {
+        el.innerHTML = '<div class="empty-state"><div class="icon">✅</div><p>Geen follow-ups nodig!</p></div>';
+        return;
       }
+      el.innerHTML = items.map(c => {
+        const initials = c.name.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();
+        const days = c.daysSinceContact;
+        return `<div class="fup-item">
+          <div class="fup-avatar">${initials}</div>
+          <div style="flex:1">
+            <div class="fup-name">${c.name}</div>
+            <div class="fup-status">${c.status} ${c.nextAction ? '• ' + c.nextAction : ''}</div>
+          </div>
+          <div class="fup-days">${days === null ? 'Nooit' : days + 'd'}</div>
+        </div>`;
+      }).join('');
     }
 
-    function updateLastUpdate() {
-      const now = new Date();
-      document.getElementById('lastUpdate').textContent = 
-        now.toLocaleTimeString('nl-BE', { hour: '2-digit', minute: '2-digit' });
+    function renderPkbWidget(items) {
+      const el = document.getElementById('pkbWidget');
+      if (!items.length) {
+        el.innerHTML = '<div class="empty-state"><div class="icon">📚</div><p>Nog geen entries</p></div>';
+        return;
+      }
+      const ICONS = {youtube:'▶️', link:'🔗', note:'📝', article:'📰'};
+      el.innerHTML = items.map(e => `
+        <div class="pkb-item" onclick="window.location='/pkb'">
+          <div class="pkb-item-icon">${ICONS[e.type]||'📝'}</div>
+          <div>
+            <div class="pkb-item-title">${e.title}</div>
+            <div class="pkb-item-meta">${e.category} • ${new Date(e.created).toLocaleDateString('nl-BE',{day:'2-digit',month:'short'})}</div>
+          </div>
+        </div>`).join('');
     }
+
+    function renderHabitsWidget(habits) {
+      const el = document.getElementById('habitsWidget');
+      if (!habits.length) {
+        el.innerHTML = '<div class="empty-state"><div class="icon">💪</div><p>Geen habits</p></div>';
+        return;
+      }
+      el.innerHTML = habits.map(h => `
+        <div class="habit-mini">
+          <div class="habit-mini-check ${h.checkedToday?'done':''}" onclick="toggleHabitHome('${h.id}')">${h.checkedToday?'✅':''}</div>
+          <span class="habit-mini-name">${h.icon||'⭐'} ${h.name}</span>
+          <span class="habit-mini-streak">${h.streak>0?'🔥'+h.streak:''}</span>
+        </div>`).join('');
+    }
+
+    async function toggleHabitHome(id) {
+      await fetch(`${API}/habits/${id}/check`, {method:'POST'}).catch(()=>{});
+      refreshData();
+    }
+
+    function updateStatus(online){
+      const dot=document.getElementById('statusDot'), text=document.getElementById('statusText');
+      if(online){dot.classList.remove('offline');text.textContent='Online';text.style.color='var(--accent-green)'}
+      else{dot.classList.add('offline');text.textContent='Offline';text.style.color='var(--primary)'}
+    }
+
+    function updateLastUpdate(){document.getElementById('lastUpdate').textContent=new Date().toLocaleTimeString('nl-BE',{hour:'2-digit',minute:'2-digit'})}
 
     function renderTeam(team) {
       const grid = document.getElementById('teamGrid');
-      
       if (!team.length) {
-        // Fallback team
         team = [
-          { id: 'jarvis', name: 'Jarvis', role: 'Agency Manager', model: 'Claude Sonnet 4.5', status: 'active', avatar: 'J' },
-          { id: 'mike', name: 'Mike', role: 'Coding Master', model: 'Codex GPT 5.2', status: 'active', avatar: 'M' },
-          { id: 'kate', name: 'Kate', role: 'Content Manager', model: 'DeepSeek R1', status: 'idle', avatar: 'K' },
-          { id: 'steve', name: 'Steve', role: 'UI/UX Designer', model: 'Gemini 3 Pro', status: 'active', avatar: 'S' }
+          {id:'jarvis',name:'Jarvis',role:'Agency Manager',model:'Claude Opus 4.6',status:'active',avatar:'J'},
+          {id:'mike',name:'Mike',role:'Web Developer',model:'Codex GPT 5.3',status:'active',avatar:'M'},
+          {id:'max',name:'Max',role:'Mobile Developer',model:'Codex GPT 5.3',status:'active',avatar:'X'},
+          {id:'kate',name:'Kate',role:'Marketing & Content',model:'Claude Opus 4.6',status:'idle',avatar:'K'},
+          {id:'lisa',name:'Lisa',role:'App Store Optimizer',model:'Claude Opus 4.6',status:'idle',avatar:'L'},
+          {id:'alex',name:'Alex',role:'Growth & Research',model:'Gemini 2.5 Pro',status:'active',avatar:'A'},
+          {id:'steve',name:'Steve',role:'Dashboard / UI',model:'Gemini 3.1 Pro',status:'active',avatar:'S'}
         ];
       }
-
-      grid.innerHTML = team.map(member => `
-        <div class="team-card ${member.status === 'active' ? 'active' : ''}">
-          <div class="team-avatar ${member.id}">
-            ${member.avatar || member.name[0]}
-            <span class="status-indicator ${member.status}"></span>
+      grid.innerHTML = team.map(m => `
+        <div class="team-card ${m.status==='active'?'active':''}">
+          <div class="team-avatar ${m.id}">${m.avatar||m.name[0]}<span class="si ${m.status}"></span></div>
+          <div>
+            <div class="team-name">${m.name}</div>
+            <div class="team-role">${m.role}</div>
+            <span class="team-model">${m.model}</span>
           </div>
-          <div class="team-info">
-            <div class="team-name">${member.name}</div>
-            <div class="team-role">${member.role}</div>
-            <span class="team-model">${member.model}</span>
-          </div>
-        </div>
-      `).join('');
+        </div>`).join('');
     }
 
     function renderBoard(data) {
-      const columns = ['backlog', 'assigned', 'in-progress', 'review', 'done'];
+      const columns = ['backlog','assigned','in-progress','review','done'];
       const tasks = data.tasks || [];
-      
+      const colCounts = {};
       columns.forEach(col => {
         const container = document.getElementById(`tasks-${col}`);
         const colTasks = tasks.filter(t => t.column === col);
-        
+        colCounts[col] = colTasks.length;
         document.getElementById(`count-${col}`).textContent = colTasks.length;
-        
-        if (colTasks.length === 0) {
-          container.innerHTML = '<div class="empty-state" style="padding: 20px; font-size: 12px;"><p>Geen taken</p></div>';
+        if (!colTasks.length) {
+          container.innerHTML = '<div class="empty-state" style="padding:16px;font-size:11px"><p>Geen taken</p></div>';
           return;
         }
-        
         container.innerHTML = colTasks.map(task => {
-          const tags = (task.tags || []).slice(0, 3).map(t => 
-            `<span class="task-tag">${t}</span>`
-          ).join('');
-          
-          const assigneeInitial = task.assignee === 'unassigned' ? '?' : task.assignee[0].toUpperCase();
-          const progressClass = task.progress >= 100 ? 'complete' : '';
-          
+          const tags = (task.tags||[]).slice(0,3).map(t=>`<span class="task-tag">${t}</span>`).join('');
+          const init = task.assignee==='unassigned'?'?':task.assignee[0].toUpperCase();
+          const pct = task.progress || 0;
           return `
             <div class="task-card" onclick="showTask('${task.id}')">
               <div class="task-header">
                 <span class="task-title">${task.title}</span>
                 <span class="task-priority ${task.priority}">${task.priority}</span>
               </div>
-              ${tags ? `<div class="task-tags">${tags}</div>` : ''}
+              ${tags?`<div class="task-tags">${tags}</div>`:''}
               <div class="task-meta">
-                <div class="task-assignee">
-                  <div class="avatar-sm ${task.assignee}">${assigneeInitial}</div>
-                  <span class="assignee-name">${task.assignee}</span>
+                <div style="display:flex;align-items:center;gap:6px">
+                  <div class="avatar-sm ${task.assignee}">${init}</div>
+                  <span style="font-size:10px;color:var(--text-muted)">${task.assignee}</span>
                 </div>
                 <div class="task-progress">
-                  <div class="progress-bar">
-                    <div class="progress-fill ${progressClass}" style="width: ${task.progress || 0}%"></div>
-                  </div>
-                  <span class="progress-text">${task.progress || 0}%</span>
+                  <div class="progress-bar"><div class="progress-fill${pct>=100?' complete':''}" style="width:${pct}%"></div></div>
+                  <span class="progress-text">${pct}%</span>
                 </div>
               </div>
-            </div>
-          `;
+            </div>`;
         }).join('');
+      });
+      // Feed counts into donut chart (acts as fallback if stats.byColumn is empty)
+      if (Object.values(colCounts).some(v => v > 0)) {
+        renderDonut(colCounts);
+      }
+    }
+
+    function updateMetrics(stats){
+      const byCol = stats.byColumn || {};
+      setCounterValue(document.getElementById('totalTasks'), stats.total||0);
+      setCounterValue(document.getElementById('inProgress'), byCol['in-progress']||0);
+      setCounterValue(document.getElementById('pendingApprovals'), stats.pendingApprovals||0);
+      setCounterValue(document.getElementById('completed'), byCol['done']||0);
+
+      // Render donut with distribution
+      renderDonut({
+        backlog: byCol['backlog']||0,
+        assigned: byCol['assigned']||0,
+        'in-progress': byCol['in-progress']||0,
+        review: byCol['review']||0,
+        done: byCol['done']||0
       });
     }
 
-    function updateMetrics(stats) {
-      document.getElementById('totalTasks').textContent = stats.total || 0;
-      document.getElementById('inProgress').textContent = (stats.byColumn && stats.byColumn['in-progress']) || 0;
-      document.getElementById('pendingApprovals').textContent = stats.pendingApprovals || 0;
-      document.getElementById('completed').textContent = (stats.byColumn && stats.byColumn['done']) || 0;
-    }
-
-    function renderApprovals(approvals) {
-      const pending = approvals.filter(a => a.status === 'pending');
-      const container = document.getElementById('approvalsList');
-      
-      if (pending.length === 0) {
-        container.innerHTML = `
-          <div class="empty-state">
-            <div class="icon">✓</div>
-            <p>Geen openstaande goedkeuringen</p>
-          </div>
-        `;
-        return;
-      }
-      
-      container.innerHTML = pending.map(a => `
+    function renderApprovals(approvals){
+      const pending=approvals.filter(a=>a.status==='pending');
+      const el=document.getElementById('approvalsList');
+      if(!pending.length){el.innerHTML=`<div class="empty-state"><div class="icon">✓</div><p>Geen openstaande goedkeuringen</p></div>`;return}
+      el.innerHTML=pending.map(a=>`
         <div class="approval-item">
-          <div class="approval-info">
-            <h4>${a.title}</h4>
-            <p>Door ${a.requestedBy} • ${formatTime(a.requestedAt)}</p>
-          </div>
+          <div class="approval-info"><h4>${a.title}</h4><p>Door ${a.requestedBy} • ${formatTime(a.requestedAt)}</p></div>
           <div class="approval-actions">
-            <button class="btn-approve" onclick="approve('${a.id}')">✓ Goedkeuren</button>
-            <button class="btn-reject" onclick="reject('${a.id}')">Afwijzen</button>
+            <button class="btn-approve" onclick="approve('${a.id}')">✓</button>
+            <button class="btn-reject" onclick="reject('${a.id}')">✗</button>
           </div>
-        </div>
-      `).join('');
+        </div>`).join('');
     }
 
-    function renderActivity(tasks) {
-      const container = document.getElementById('activityList');
-      
-      // Get recently updated tasks
-      const recentTasks = tasks
-        .filter(t => t.updatedAt || t.completedAt)
-        .sort((a, b) => new Date(b.updatedAt || b.completedAt) - new Date(a.updatedAt || a.completedAt))
-        .slice(0, 5);
-      
-      if (recentTasks.length === 0) {
-        container.innerHTML = `
-          <div class="empty-state">
-            <div class="icon">📝</div>
-            <p>Geen recente activiteit</p>
+    function renderActivity(tasks){
+      const el=document.getElementById('activityList');
+      const recent=tasks.filter(t=>t.updatedAt||t.completedAt).sort((a,b)=>new Date(b.updatedAt||b.completedAt)-new Date(a.updatedAt||a.completedAt)).slice(0,5);
+      if(!recent.length){el.innerHTML=`<div class="empty-state"><div class="icon">📝</div><p>Geen recente activiteit</p></div>`;return}
+      el.innerHTML=recent.map(t=>{
+        const icon=t.column==='done'?'✅':t.column==='in-progress'?'🔥':'📋';
+        const action=t.column==='done'?'voltooid':t.column==='in-progress'?'bezig met':'bijgewerkt';
+        return`<div class="activity-item">
+          <div class="activity-icon">${icon}</div>
+          <div>
+            <div class="activity-text"><strong>${t.assignee}</strong> ${action} "${t.title}"</div>
+            <div class="activity-time">${formatTime(t.updatedAt||t.completedAt)}</div>
           </div>
-        `;
-        return;
-      }
-      
-      container.innerHTML = recentTasks.map(task => {
-        const icon = task.column === 'done' ? '✅' : task.column === 'in-progress' ? '🔥' : '📋';
-        const action = task.column === 'done' ? 'voltooid' : task.column === 'in-progress' ? 'bezig met' : 'bijgewerkt';
-        const time = formatTime(task.updatedAt || task.completedAt);
-        
-        return `
-          <div class="activity-item">
-            <div class="activity-icon">${icon}</div>
-            <div class="activity-content">
-              <div class="activity-text"><strong>${task.assignee}</strong> ${action} "${task.title}"</div>
-              <div class="activity-time">${time}</div>
-            </div>
-          </div>
-        `;
+        </div>`;
       }).join('');
     }
 
-    function formatTime(dateStr) {
-      if (!dateStr) return '';
-      const date = new Date(dateStr);
-      const now = new Date();
-      const diff = Math.floor((now - date) / 1000 / 60);
-      if (diff < 1) return 'Zojuist';
-      if (diff < 60) return `${diff}m geleden`;
-      if (diff < 1440) return `${Math.floor(diff/60)}u geleden`;
+    function formatTime(d){
+      if(!d)return'';const date=new Date(d);const now=new Date();
+      const diff=Math.floor((now-date)/1000/60);
+      if(diff<1)return'Zojuist';if(diff<60)return`${diff}m geleden`;
+      if(diff<1440)return`${Math.floor(diff/60)}u geleden`;
       return date.toLocaleDateString('nl-BE');
     }
 
-    // Modals
-    function showNewTask() {
-      document.getElementById('newTaskModal').classList.add('active');
-      document.getElementById('taskTitle').focus();
+    // MODALS
+    function showNewTask(){document.getElementById('newTaskModal').classList.add('active');document.getElementById('taskTitle').focus()}
+    function closeModal(id){document.getElementById(id).classList.remove('active')}
+    document.addEventListener('keydown',e=>{
+      if(e.key==='Escape')document.querySelectorAll('.modal-overlay.active').forEach(m=>m.classList.remove('active'));
+      // 'n' → new task (only when not typing in an input/textarea)
+      if(e.key==='n' && !['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){
+        e.preventDefault();showNewTask();
+      }
+    })
+    document.querySelectorAll('.modal-overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.classList.remove('active')}))
+
+    async function createTask(){
+      const title=document.getElementById('taskTitle').value.trim();
+      if(!title){alert('Vul een titel in');return}
+      const task={title,description:document.getElementById('taskDescription').value,assignee:document.getElementById('taskAssignee').value,priority:document.getElementById('taskPriority').value};
+      try{
+        await fetch(`${API}/tasks`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(task)});
+        document.getElementById('taskTitle').value='';document.getElementById('taskDescription').value='';
+        document.getElementById('taskAssignee').value='unassigned';document.getElementById('taskPriority').value='medium';
+        closeModal('newTaskModal');refreshData();
+      }catch(err){console.error(err);alert('Fout bij aanmaken taak')}
     }
 
-    function closeModal(id) {
-      document.getElementById(id).classList.remove('active');
-    }
-
-    // Close modal on escape key
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        document.querySelectorAll('.modal-overlay.active').forEach(m => m.classList.remove('active'));
-      }
-    });
-
-    // Close modal on overlay click
-    document.querySelectorAll('.modal-overlay').forEach(overlay => {
-      overlay.addEventListener('click', (e) => {
-        if (e.target === overlay) overlay.classList.remove('active');
-      });
-    });
-
-    async function createTask() {
-      const title = document.getElementById('taskTitle').value.trim();
-      if (!title) {
-        alert('Vul een titel in');
-        return;
-      }
-      
-      const task = {
-        title,
-        description: document.getElementById('taskDescription').value,
-        assignee: document.getElementById('taskAssignee').value,
-        priority: document.getElementById('taskPriority').value
-      };
-      
-      try {
-        await fetch(`${API_BASE}/tasks`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(task)
-        });
-        
-        // Clear form
-        document.getElementById('taskTitle').value = '';
-        document.getElementById('taskDescription').value = '';
-        document.getElementById('taskAssignee').value = 'unassigned';
-        document.getElementById('taskPriority').value = 'medium';
-        
-        closeModal('newTaskModal');
-        refreshData();
-      } catch (err) {
-        console.error('Error creating task:', err);
-        alert('Fout bij aanmaken taak');
-      }
-    }
-
-    async function showStandup() {
+    async function showStandup(){
       document.getElementById('standupModal').classList.add('active');
-      const content = document.getElementById('standupContent');
-      content.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
-      
-      try {
-        const standup = await fetch(`${API_BASE}/standup`).then(r => r.json());
-        
-        content.innerHTML = `
-          <div style="margin-bottom: 24px;">
-            <h4 style="font-family: 'Bebas Neue'; font-size: 16px; letter-spacing: 1px; color: var(--primary); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
-              <span style="font-size: 18px;">✅</span> VOLTOOID VANDAAG
-            </h4>
-            ${standup.completed.length 
-              ? standup.completed.map(t => `<p style="color: var(--text-secondary); font-size: 13px; margin-bottom: 6px; padding-left: 26px;">• ${t.title}</p>`).join('') 
-              : '<p style="color: var(--text-muted); font-size: 13px; padding-left: 26px;">Nog niets voltooid</p>'}
-          </div>
-          <div style="margin-bottom: 24px;">
-            <h4 style="font-family: 'Bebas Neue'; font-size: 16px; letter-spacing: 1px; color: var(--accent-green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
-              <span style="font-size: 18px;">🔥</span> IN PROGRESS
-            </h4>
-            ${standup.inProgress.length 
-              ? standup.inProgress.map(t => `<p style="color: var(--text-secondary); font-size: 13px; margin-bottom: 6px; padding-left: 26px;">• ${t.title} <span style="color: var(--text-muted);">(${t.assignee})</span></p>`).join('') 
-              : '<p style="color: var(--text-muted); font-size: 13px; padding-left: 26px;">Niets in progress</p>'}
-          </div>
-          <div>
-            <h4 style="font-family: 'Bebas Neue'; font-size: 16px; letter-spacing: 1px; color: var(--accent-amber-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
-              <span style="font-size: 18px;">⏳</span> WACHT OP GOEDKEURING
-            </h4>
-            ${standup.pendingApproval.length 
-              ? standup.pendingApproval.map(t => `<p style="color: var(--text-secondary); font-size: 13px; margin-bottom: 6px; padding-left: 26px;">• ${t.title}</p>`).join('') 
-              : '<p style="color: var(--text-muted); font-size: 13px; padding-left: 26px;">Geen openstaande goedkeuringen</p>'}
-          </div>
-        `;
-      } catch (err) {
-        content.innerHTML = '<p style="color: var(--primary); text-align: center; padding: 20px;">Fout bij laden van standup</p>';
-      }
+      const content=document.getElementById('standupContent');
+      content.innerHTML='<div class="loading"><div class="spinner"></div></div>';
+      try{
+        const s=await fetch(`${API}/standup`).then(r=>r.json());
+        content.innerHTML=`
+          <div style="margin-bottom:20px"><h4 style="font-family:'Bebas Neue';letter-spacing:1px;color:var(--primary);margin-bottom:10px;font-size:15px">✅ VOLTOOID VANDAAG</h4>
+          ${s.completed.length?s.completed.map(t=>`<p style="color:var(--text-secondary);font-size:13px;margin-bottom:5px;padding-left:20px">• ${t.title}</p>`).join(''):'<p style="color:var(--text-muted);font-size:13px;padding-left:20px">Nog niets voltooid</p>'}</div>
+          <div style="margin-bottom:20px"><h4 style="font-family:'Bebas Neue';letter-spacing:1px;color:var(--accent-green);margin-bottom:10px;font-size:15px">🔥 IN PROGRESS</h4>
+          ${s.inProgress.length?s.inProgress.map(t=>`<p style="color:var(--text-secondary);font-size:13px;margin-bottom:5px;padding-left:20px">• ${t.title} <span style="color:var(--text-muted)">(${t.assignee})</span></p>`).join(''):'<p style="color:var(--text-muted);font-size:13px;padding-left:20px">Niets</p>'}</div>
+          <div><h4 style="font-family:'Bebas Neue';letter-spacing:1px;color:var(--accent-amber-dark);margin-bottom:10px;font-size:15px">⏳ WACHT OP GOEDKEURING</h4>
+          ${s.pendingApproval.length?s.pendingApproval.map(t=>`<p style="color:var(--text-secondary);font-size:13px;margin-bottom:5px;padding-left:20px">• ${t.title}</p>`).join(''):'<p style="color:var(--text-muted);font-size:13px;padding-left:20px">Geen</p>'}</div>`;
+      }catch(e){content.innerHTML='<p style="color:var(--primary);text-align:center;padding:20px">Fout bij laden</p>'}
     }
 
-    async function approve(id) {
-      try {
-        await fetch(`${API_BASE}/approvals/${id}/approve`, { method: 'POST' });
-        refreshData();
-      } catch (err) {
-        console.error('Error approving:', err);
-      }
+    async function approve(id){await fetch(`${API}/approvals/${id}/approve`,{method:'POST'});refreshData()}
+    async function reject(id){
+      const reason=prompt('Reden voor afwijzing:');
+      if(reason!==null){await fetch(`${API}/approvals/${id}/reject`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({reason})});refreshData()}
     }
+    function showTask(id){console.log('Task clicked:',id)}
 
-    async function reject(id) {
-      const reason = prompt('Reden voor afwijzing:');
-      if (reason !== null) {
-        try {
-          await fetch(`${API_BASE}/approvals/${id}/reject`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ reason })
-          });
-          refreshData();
-        } catch (err) {
-          console.error('Error rejecting:', err);
-        }
-      }
-    }
-
-    function showTask(id) {
-      // TODO: Implement task detail modal
-      console.log('Task clicked:', id);
-    }
-
-    // Initialize
+    // INIT
     refreshData();
-    
-    // Auto-refresh every 30 seconds
     setInterval(refreshData, 30000);
   </script>
 </body>
